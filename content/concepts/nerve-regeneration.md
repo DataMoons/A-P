@@ -68,11 +68,10 @@ Cut or crushed peripheral nerve → distal axon degenerates → loss of movement
 > [!question]- Why does a wide gap between cut nerve ends lower the chance of recovery?
 > Tissue grows into the gap, and axon sprouts can't find the regeneration tube.
 
-## Textbook pages
-- Ch. 13: pp. 497–498
-
 ## Related pages
+- [[brain-injuries-and-disorders]]
 - [[cns-vs-pns-axon-regeneration]]
 - [[nerves]]
 - [[peripheral-nervous-system]]
 - [[sciatic-nerve]]
+- [[spinal-cord-injuries]]

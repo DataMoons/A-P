@@ -40,19 +40,19 @@ The optic nerve is the cable that carries what the eye sees to the brain. It is 
 2. Through the **optic canal** of the skull
 3. **Optic chiasma:** fibers from the medial (nasal) half of each retina cross to the opposite side; fibers from the lateral (temporal) half stay on the same side
 4. **Optic tracts:** each carries fibers from the same-side lateral retina and the opposite-side medial retina, so each tract carries one whole half of the visual field (the left tract carries the right visual field, and vice versa)
-5. **Lateral geniculate nuclei** of the thalamus
-6. **Optic radiation** through the internal capsule → **primary visual cortex** in the occipital lobe
+5. **Lateral geniculate nuclei** of the [[thalamus]]
+6. **Optic radiation** through the internal capsule → **primary visual cortex** in the [[occipital-lobe]]
 
-Some optic tract fibers branch to the midbrain's superior colliculi (visual reflexes that control the extrinsic eye muscles), and fibers from melanopsin-containing ganglion cells go to the pretectal nuclei (pupillary light reflexes) and the suprachiasmatic nucleus of the hypothalamus (daily biorhythms) (p. 575). The full pathway is on visual pathway.
+Some optic tract fibers branch to the midbrain's superior colliculi (visual reflexes that control the extrinsic eye muscles), and fibers from melanopsin-containing ganglion cells go to the pretectal nuclei (pupillary light reflexes) and the suprachiasmatic nucleus of the hypothalamus (daily biorhythms) (p. 575). The full pathway is on [[visual-pathway]].
 
 **Testing** (Table 13.2, p. 500): vision with an eye chart, visual field testing, and an ophthalmoscope view of the fundus to check for papilledema.
 
 ## Location & relationships
-- Leaves the back of the eye at the optic disc, passing through the sclera and choroid (eye tunics); begins as the axons of the retina's ganglion cells
+- Leaves the back of the [[eye]] at the optic disc, passing through the sclera and choroid ([[eye-tunics]]); begins as the axons of the [[retina]]'s ganglion cells
 - Runs through the optic canal to the optic chiasma, on the underside of the brain; the hypothalamus extends back from the optic chiasma to the mammillary bodies (p. 448). Past the chiasma the fibers are called optic tracts
 - One of the 12 pairs of [[cranial-nerves]]; attaches to the forebrain (p. 498)
-- Pathway and processing: visual pathway, visual processing
-- Related: photoreceptors, thalamus, occipital lobe
+- Pathway and processing: [[visual-pathway]], [[visual-processing]]
+- Related: [[photoreceptors]], [[thalamus]], [[occipital-lobe]]
 
 ## Function
 Carries visual information (action potentials from the retina's ganglion cells) to the brain: to the thalamus and visual cortex for seeing, and to midbrain and hypothalamic centers for eye reflexes, pupil reflexes, and daily rhythms.
@@ -67,7 +67,7 @@ Carries visual information (action potentials from the retina's ganglion cells) 
 - **Optic nerve damage:** the nerve is destroyed → no signals from that eye → blindness in the eye it serves; loss of one optic nerve also removes 3-D (depth) vision and peripheral vision on that side (pp. 500, 575).
 - **Damage past the chiasma** (optic tract, thalamus, or visual cortex): part of the pathway fails → part or all of the *opposite* half of the visual field is lost (anopsias). Example: a stroke in the left visual cortex blinds the right half of the visual field (pp. 500, 575).
 - **Papilledema:** the optic disc swells; it is looked for with an ophthalmoscope as part of testing nerve II (p. 500).
-- **Glaucoma:** blocked aqueous humor drainage → pressure in the eye rises and compresses the retina and optic nerve → blindness unless detected and treated early; late signs are halos around lights and blurred vision (p. 563). See eye chambers and humors.
+- **Glaucoma:** blocked aqueous humor drainage → pressure in the eye rises and compresses the retina and optic nerve → blindness unless detected and treated early; late signs are halos around lights and blurred vision (p. 563). See [[eye-chambers-and-humors]].
   - Intraocular pressure exam should be done yearly after age 40 (Textbook, pp. 553–563).
   - Treatment: most often eye drops that increase aqueous humor drainage or decrease its production; laser therapy or surgery can also help (Textbook, pp. 553–563).
 - **Blind spot:** not a disorder, but the optic disc is a weak spot in the eye wall because the sclera doesn't reinforce it (p. 561).
@@ -103,10 +103,14 @@ Carries visual information (action potentials from the retina's ganglion cells) 
 > [!question]- Why does the textbook say the optic nerve is really a brain tract?
 > It develops as an outgrowth of the brain (the stalk of the optic vesicle from the diencephalon).
 
-## Textbook pages
-- Ch. 13: pp. 498–500
-- Ch. 15: pp. 559–561, 563; pp. 572–575; p. 595
-- Ch. 12: pp. 448, 452
-
 ## Related pages
 - [[cranial-nerves]]
+- [[eye]]
+- [[eye-chambers-and-humors]]
+- [[eye-tunics]]
+- [[occipital-lobe]]
+- [[photoreceptors]]
+- [[retina]]
+- [[thalamus]]
+- [[visual-pathway]]
+- [[visual-processing]]

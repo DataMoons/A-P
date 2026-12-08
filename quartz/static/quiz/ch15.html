@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quiz: Ch. 15 terms · A&amp;P Study Wiki</title>
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#faf8f8,#161618);--panel:light-dark(#f0eeee,#1f1f22);--line:light-dark(#e5e5e5,#393639);
+--ink:light-dark(#2b2b2b,#ebebec);--mute:light-dark(#4e4e4e,#d4d4d4);--sub:light-dark(#727272,#7f7f7f);
+--accent:light-dark(#284b63,#7b97aa);--ok:light-dark(#1f7a3d,#6fd08f);--bad:light-dark(#b3261e,#ff8f80);
+--hl:light-dark(rgba(143,159,169,.15),rgba(143,159,169,.15))}
+:root[saved-theme=light]{color-scheme:light}:root[saved-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--accent)}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+main{max-width:760px;margin:0 auto;padding:28px 18px 80px}
+.crumb{font-size:15px;color:var(--sub)}.crumb a{color:var(--sub)}
+h1{font-size:clamp(28px,5vw,38px);line-height:1.15;margin:6px 0 10px}
+.note{color:var(--sub);font-size:14px}
+.qset{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:18px 0 22px;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.qset label{display:flex;flex-direction:column;font-size:14px;color:var(--sub);gap:4px}
+select,input{height:44px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:0 10px;font-size:16px}
+.btn{height:44px;padding:0 18px;border-radius:8px;border:1px solid var(--accent);background:var(--accent);color:var(--bg);cursor:pointer;font-weight:600}
+.btn.ghost{background:transparent;color:var(--accent)}
+.qmeta{display:flex;justify-content:space-between;font-size:14px;color:var(--sub)}
+.meter{height:6px;background:var(--line);border-radius:3px;margin:6px 0 14px;overflow:hidden}.meter i{display:block;height:100%;background:var(--accent)}
+.qcard{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--panel)}
+.k{font-size:14px;color:var(--sub);font-weight:600}
+.prompt{font-size:20px;margin:8px 0 16px;line-height:1.4}
+.opts{display:grid;gap:8px}
+.opt{text-align:left;padding:12px 14px;min-height:48px;border:1px solid var(--line);border-radius:10px;background:var(--bg);cursor:pointer;line-height:1.35}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt.right{border-color:var(--ok);box-shadow:inset 4px 0 var(--ok)}.opt.wrong{border-color:var(--bad);box-shadow:inset 4px 0 var(--bad)}
+.typein{display:flex;flex-wrap:wrap;gap:8px}.typein input{flex:1;min-width:200px}
+.fb{display:none;margin-top:16px;padding:12px 14px;border-radius:10px;background:var(--bg);border:1px solid var(--line)}
+.fb.on{display:block}.fb.ok{border-color:var(--ok)}.fb.no{border-color:var(--bad)}
+.fb b{display:block;margin-bottom:4px}.fb.ok b{color:var(--ok)}.fb.no b{color:var(--bad)}
+.done{text-align:center}.big{font-size:52px;font-weight:700;line-height:1.1}
+.missed{text-align:left;margin:14px 0}.missed li{margin:6px 0}
+.btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:12px}
+</style>
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('saved-theme',t)}catch(e){}</script>
+</head>
+<body>
+<main>
+<div class="crumb"><a href="../../">A&amp;P Study Wiki</a> › Ch. 15 › Quiz</div>
+<h1>Quiz: Ch. 15 terms</h1>
+<p>Built from the <span id="count"></span> terms on the <a href="../../study/ch15-terms">Ch. 15 term list</a>. Each answer links to the page that explains it.</p>
+<div class="qset">
+ <label>Topic<select id="qs"><option value="all">All topics</option></select></label>
+ <label>Question type<select id="qm"><option value="mixed">Mixed</option><option value="mc">Multiple choice</option><option value="type">Type the term</option></select></label>
+ <label>Length<select id="qn"><option>10</option><option>20</option><option value="999">All</option></select></label>
+ <button class="btn" id="qgo">Start</button>
+</div>
+<div id="qa" aria-live="polite"></div>
+<p class="note" id="best"></p>
+</main>
+<script>
+const CH="15";
+const CARDS=[{"term": "Palpebrae", "aka": ["eyelids"], "def": "The eyelids, skin-covered folds that protect the eye and spread tears over it when they blink", "section": "Accessory eye structures", "page": "structures/accessory-eye-structures"}, {"term": "Medial and lateral canthi", "def": "The inner and outer corners of the eye, where the upper and lower eyelids meet", "section": "Accessory eye structures", "page": "structures/accessory-eye-structures"}, {"term": "Conjunctiva", "def": "A thin, transparent mucous membrane that lines the eyelids and covers the white of the eye, producing mucus that keeps the eye moist", "section": "Accessory eye structures", "page": "structures/accessory-eye-structures"}, {"term": "Lacrimal apparatus", "def": "The tear-making and tear-draining system: a gland plus ducts, canaliculi, a sac, and a duct that empties into the nasal cavity", "section": "Accessory eye structures", "page": "structures/lacrimal-apparatus"}, {"term": "Lacrimal gland", "def": "The structure in the superolateral orbit that produces the eye's protective, cleansing fluid", "section": "Accessory eye structures", "page": "structures/accessory-eye-structures"}, {"term": "Lacrimal secretion", "def": "Tears: a dilute saline solution with mucus, antibodies, and an antibacterial enzyme that cleans, moistens, and protects the eye", "section": "Accessory eye structures", "page": "structures/accessory-eye-structures"}, {"term": "Lacrimal sac", "def": "The pouch in the medial orbit that collects tears from the canaliculi and passes them to the nasal cavity's drainage duct", "section": "Accessory eye structures", "page": "structures/accessory-eye-structures"}, {"term": "Nasolacrimal duct", "def": "The passage that carries tears from the collecting sac in the medial orbit down into the nose (why your nose runs when you cry)", "section": "Accessory eye structures", "page": "structures/accessory-eye-structures"}, {"term": "Lysozyme", "def": "An enzyme in tears that destroys bacteria", "section": "Accessory eye structures", "page": "structures/accessory-eye-structures"}, {"term": "Extrinsic eye muscles", "def": "The six straplike muscles (four rectus and two oblique) that arise from the orbit's walls, move the eyeball, and hold it in place", "section": "Accessory eye structures", "page": "structures/extrinsic-eye-muscles"}, {"term": "Fibrous tunic", "def": "The outermost layer of the eyeball, made of dense connective tissue; includes the sclera and cornea", "section": "Tunics of the eyeball", "page": "structures/eye-tunics"}, {"term": "Sclera", "def": "The opaque white posterior part of the outer layer; protects and shapes the eyeball and anchors the extrinsic muscles", "section": "Tunics of the eyeball", "page": "structures/eye-tunics"}, {"term": "Cornea", "def": "The clear, avascular anterior part of the outer layer that lets light in and is the eye's main light-bending surface", "section": "Tunics of the eyeball", "page": "structures/cornea"}, {"term": "Vascular tunic", "def": "The pigmented middle layer of the eyeball (the uvea), made of the choroid, ciliary body, and iris", "section": "Tunics of the eyeball", "page": "structures/eye-tunics"}, {"term": "Choroid", "def": "The dark brown, blood-vessel-rich posterior part of the middle layer; nourishes the other layers and absorbs light to prevent scattering", "section": "Tunics of the eyeball", "page": "structures/choroid"}, {"term": "Ciliary body", "def": "A ring of smooth muscle and secretory processes around the lens; changes lens shape and makes aqueous humor", "section": "Tunics of the eyeball", "page": "structures/ciliary-body"}, {"term": "Iris", "def": "The colored, doughnut-shaped part of the middle layer that controls how much light enters the eye", "section": "Tunics of the eyeball", "page": "structures/iris"}, {"term": "Pupil", "def": "The round central opening in the iris that light passes through", "section": "Tunics of the eyeball", "page": "structures/eye-tunics"}, {"term": "Sensory tunic (retina)", "def": "The innermost layer of the eyeball, with an outer pigmented layer and an inner neural layer containing photoreceptors", "section": "Tunics of the eyeball", "page": "structures/eye-tunics"}, {"term": "Pigmented layer", "def": "The outer single cell layer of the retina; absorbs light, stores vitamin A, and recycles photoreceptor parts", "section": "Tunics of the eyeball", "page": "structures/eye-tunics"}, {"term": "Neural layer", "def": "The inner, transparent layer of the retina containing photoreceptors, bipolar cells, and ganglion cells", "section": "Tunics of the eyeball", "page": "structures/eye-tunics"}, {"term": "Photoreceptors", "def": "The light-sensitive cells of the retina (rods and cones) that convert light into electrical signals", "section": "Retina and photoreceptors", "page": "structures/photoreceptors"}, {"term": "Rods", "def": "Photoreceptors for dim light and peripheral vision; very sensitive, give gray-tone, fuzzy images", "section": "Retina and photoreceptors", "page": "comparisons/rods-vs-cones"}, {"term": "Cones", "def": "Photoreceptors for bright light, sharp vision, and color; three types, densest in the fovea", "section": "Retina and photoreceptors", "page": "comparisons/rods-vs-cones"}, {"term": "Optic disc", "def": "The weak spot at the back of the retina where ganglion cell axons exit the eyeball; it has no photoreceptors, causing a blind spot", "section": "Retina and photoreceptors", "page": "structures/retina"}, {"term": "Blind spot", "def": "The gap in vision at the optic disc, caused by the lack of photoreceptors there", "section": "Retina and photoreceptors", "page": "structures/retina"}, {"term": "Macula lutea", "def": "The oval region of the retina lateral to the blind spot, containing mostly cones, with the fovea at its center", "section": "Retina and photoreceptors", "page": "structures/retina"}, {"term": "Fovea centralis", "def": "A tiny pit in the center of the macula that contains only cones; the area of sharpest vision", "section": "Retina and photoreceptors", "page": "structures/retina"}, {"term": "Vitreous segment", "aka": ["posterior segment"], "def": "The larger posterior cavity of the eye, behind the lens", "section": "Chambers, humors, and lens", "page": "structures/eye-chambers-and-humors"}, {"term": "Vitreous humor", "def": "The clear gel in the posterior cavity; transmits light, supports the lens, holds the retina in place, and helps maintain pressure", "section": "Chambers, humors, and lens", "page": "structures/eye-chambers-and-humors"}, {"term": "Aqueous segment", "aka": ["anterior segment"], "def": "The anterior cavity of the eye, in front of the lens, divided by the iris into two chambers", "section": "Chambers, humors, and lens", "page": "structures/eye-chambers-and-humors"}, {"term": "Anterior chamber", "def": "The space between the cornea and the iris", "section": "Chambers, humors, and lens", "page": "structures/eye-chambers-and-humors"}, {"term": "Posterior chamber", "def": "The space between the iris and the lens", "section": "Chambers, humors, and lens", "page": "structures/eye-chambers-and-humors"}, {"term": "Aqueous humor", "def": "The watery fluid of the anterior cavity; made by the ciliary processes, it nourishes the lens and cornea, maintains eye pressure, and drains through the scleral venous sinus", "section": "Chambers, humors, and lens", "page": "structures/eye-chambers-and-humors"}, {"term": "Lens", "def": "A clear, flexible, biconvex disc behind the iris that changes shape to focus light on the retina", "section": "Chambers, humors, and lens", "page": "structures/lens"}, {"term": "Optic chiasma", "def": "The X-shaped crossing where fibers from the medial side of each eye cross to the opposite side of the brain", "section": "Visual pathway", "page": "concepts/visual-pathway"}, {"term": "Olfactory epithelium", "def": "The yellow-tinged patch of tissue in the roof of the nasal cavity that holds the smell receptors", "section": "Smell and taste", "page": "structures/olfactory-epithelium"}, {"term": "Olfactory receptor cells", "aka": ["olfactory sensory neurons", "olfactory receptors"], "def": "Bipolar neurons in the nasal roof whose cilia, coated with mucus, bind odor molecules; they last about 30 to 60 days before stem cells replace them (Textbook, pp. 575–585)", "section": "Smell and taste", "page": "structures/olfactory-epithelium"}, {"term": "Taste buds", "def": "Flask-shaped clusters of 50 to 100 cells (gustatory epithelial cells and basal stem cells), mostly on the tongue's papillae, that sense dissolved chemicals in food", "section": "Smell and taste", "page": "structures/taste-buds"}, {"term": "Lingual papillae", "def": "Peg-like projections of the tongue's mucosa that make it slightly rough; the fungiform, vallate, and foliate kinds carry most of the taste buds (a fourth kind, filiform, has none; general knowledge)", "section": "Smell and taste", "page": "structures/taste-buds"}, {"term": "Five basic tastes", "def": "Sweet, sour, salty, bitter, and umami", "section": "Smell and taste", "page": "concepts/taste"}, {"term": "Auricle", "aka": ["pinna"], "def": "The visible outer ear (pinna), a shell-shaped flap of elastic cartilage covered with skin that funnels sound into the ear canal", "section": "Outer and middle ear", "page": "structures/outer-ear"}, {"term": "Helix", "def": "The rolled outer rim of the external ear", "section": "Outer and middle ear", "page": "structures/outer-ear"}, {"term": "Lobule", "aka": ["earlobe"], "def": "The fleshy, cartilage-free bottom part of the external ear (the earlobe)", "section": "Outer and middle ear", "page": "structures/outer-ear"}, {"term": "External auditory meatus", "aka": ["external acoustic meatus", "ear canal"], "def": "The short, curved ear canal from the outer ear to the eardrum, lined with hairs and wax glands", "section": "Outer and middle ear", "page": "structures/outer-ear"}, {"term": "Tympanic membrane", "aka": ["eardrum"], "def": "The thin, cone-shaped membrane between the outer and middle ear that vibrates when sound waves strike it (the eardrum)", "section": "Outer and middle ear", "page": "structures/outer-ear"}, {"term": "Tympanic cavity", "def": "The small, air-filled, mucosa-lined space of the middle ear inside the temporal bone", "section": "Outer and middle ear", "page": "structures/middle-ear"}, {"term": "Ossicles", "aka": ["auditory ossicles"], "def": "The three tiny bones of the middle ear, the malleus (hammer), incus (anvil), and stapes (stirrup), that carry vibrations from the eardrum to the oval window", "section": "Outer and middle ear", "page": "structures/ossicles"}, {"term": "Auditory tube", "aka": ["pharyngotympanic tube", "eustachian tube"], "def": "The passage linking the middle ear cavity to the nasopharynx; it equalizes air pressure on both sides of the eardrum (textbook name: pharyngotympanic tube)", "section": "Outer and middle ear", "page": "structures/middle-ear"}, {"term": "Labyrinth", "def": "The inner ear: a maze of bony channels in the temporal bone (vestibule, semicircular canals, and cochlea) filled with perilymph, with a membranous series of sacs and ducts suspended inside, filled with endolymph", "section": "Inner ear", "page": "structures/inner-ear"}, {"term": "Vestibule", "def": "The central egg-shaped cavity of the bony inner ear; its saccule and utricle sense head position and straight-line movement (static equilibrium)", "section": "Inner ear", "page": "structures/vestibule"}, {"term": "Semicircular canals", "def": "Three bony loops at right angles to each other in the inner ear that sense rotation of the head (dynamic equilibrium)", "section": "Inner ear", "page": "structures/semicircular-canals"}, {"term": "Cochlea", "def": "The snail-shaped, spiraling bony chamber of the inner ear that contains the receptor organ for hearing", "section": "Inner ear", "page": "structures/cochlea"}, {"term": "Scala vestibuli", "aka": ["scala vestibule"], "def": "The upper perilymph-filled channel of the cochlea, starting at the oval window", "section": "Inner ear", "page": "structures/cochlea"}, {"term": "Scala tympani", "def": "The lower perilymph-filled channel of the cochlea, ending at the round window", "section": "Inner ear", "page": "structures/cochlea"}, {"term": "Scala media", "def": "The middle channel of the cochlea (the cochlear duct), filled with endolymph; contains the spiral organ", "section": "Inner ear", "page": "structures/cochlea"}, {"term": "Spiral organ (of Corti)", "aka": ["organ of corti"], "def": "The receptor organ for hearing, resting on the basilar membrane in the cochlear duct; its hair cells turn vibrations into nerve impulses", "section": "Inner ear", "page": "structures/spiral-organ"}, {"term": "Hair cells", "def": "The receptor cells of hearing and balance; bending their stereocilia opens ion channels and starts nerve impulses", "section": "Inner ear", "page": "structures/hair-cells"}];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const SECS=[...new Set(CARDS.map(c=>c.section))];
+const norm=s=>s.toLowerCase().replace(/['’]/g,'').replace(/\(.*?\)/g,'').replace(/[^a-z0-9/ ]/g,' ').replace(/\s+/g,' ').trim();
+// Accepted answers: the term, each name in parentheses, each side of a slash
+// ("common fibular/peroneal nerve" -> "common fibular nerve", "common peroneal nerve"),
+// and any listed alternate names (c.aka).
+const variants=c=>{const v=new Set();const add=x=>{x=norm(x);if(x)v.add(x)};
+ const names=[c.term.replace(/\(([^)]*)\)/g,''),...(c.term.match(/\(([^)]*)\)/g)||[]).map(x=>x.slice(1,-1)),...(c.aka||[])];
+ names.forEach(n=>{add(n);const m=norm(n).match(/^(.*?)(\S+)\/(\S+)(.*)$/);if(m){add(m[1]+m[2]+m[4]);add(m[1]+m[3]+m[4])}});
+ return[...v]};
+// Compare word by word, ignoring plurals, and allow leaving off a final "nerve".
+const IRR={ganglia:'ganglion',stimuli:'stimulus'};
+const sing=w=>IRR[w]?IRR[w]:/(ss|us)$/.test(w)?w:/(s|x|ch|sh)es$/.test(w)?w.slice(0,-2):w.endsWith('s')?w.slice(0,-1):w;
+const key=s=>s.split(' ').map(sing).join(' ');
+const same=(v,a)=>{v=key(v);a=key(a);return v===a||v.replace(/ nerve$/,'')===a.replace(/ nerve$/,'')};
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const link=c=>c.page?`<a href="../../${c.page}">Read the page</a>`:`<a href="../../study/ch${CH}-terms">See the term list</a>`;
+let Q=null;
+$('#count').textContent=CARDS.length;
+$('#qs').insertAdjacentHTML('beforeend',SECS.map(s=>`<option>${esc(s)}</option>`).join(''));
+const pref=store.get('ap-quiz-'+CH,{sec:'all',mode:'mixed',n:10});
+$('#qs').value=SECS.includes(pref.sec)?pref.sec:'all';$('#qm').value=pref.mode;$('#qn').value=String(pref.n);
+$('#qgo').onclick=()=>start();
+function showBest(){const b=store.get('ap-best-'+CH,{});const e=Object.entries(b);
+ $('#best').textContent=e.length?'Best scores in this browser: '+e.map(([k,v])=>`${k} ${v}%`).join(', '):'Your best score for each topic is kept in this browser only.'}
+function start(pool){
+ const sec=$('#qs').value,mode=$('#qm').value,n=+$('#qn').value;store.set('ap-quiz-'+CH,{sec,mode,n});
+ const deck=pool||CARDS.filter(c=>sec==='all'||c.section===sec);
+ Q={items:shuf(deck).slice(0,n).map(c=>({c,kind:mode==='mixed'?(Math.random()<.6?'mc':'type'):mode,dir:Math.random()<.5})),i:0,right:0,missed:[],label:pool?'Missed terms':(sec==='all'?'All topics':sec)};
+ ask()}
+function ask(){
+ const qa=$('#qa');if(Q.i>=Q.items.length)return finish();
+ const it=Q.items[Q.i],c=it.c,pct=Q.i/Q.items.length*100;let body;
+ if(it.kind==='mc'){
+  const sameSec=CARDS.filter(x=>x!==c&&x.section===c.section),other=CARDS.filter(x=>x!==c&&x.section!==c.section);
+  const opts=shuf([c,...shuf(sameSec).concat(shuf(other)).slice(0,3)]);
+  body=`<div class="k">${it.dir?'Which term matches this definition?':'Which definition matches this term?'}</div><div class="prompt">${esc(it.dir?c.def:c.term)}</div><div class="opts">${opts.map(o=>`<button class="opt" data-ok="${o===c?1:0}">${esc(it.dir?o.term:o.def)}</button>`).join('')}</div>`;
+ }else body=`<div class="k">Type the term</div><div class="prompt">${esc(c.def)}</div><form class="typein" id="tf"><input id="ti" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Your answer" aria-label="Your answer"><button class="btn">Check</button><button type="button" class="btn ghost" id="skip">Show me</button></form>`;
+ qa.innerHTML=`<div class="qmeta"><span>Question ${Q.i+1} of ${Q.items.length}</span><span>${Q.right} right</span></div><div class="meter"><i style="width:${pct}%"></i></div><div class="qcard">${body}<div class="fb" id="fb"></div></div>`;
+ if(it.kind==='mc')qa.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{qa.querySelectorAll('.opt').forEach(x=>{x.disabled=true;if(x.dataset.ok==='1')x.classList.add('right')});if(b.dataset.ok!=='1')b.classList.add('wrong');feedback(b.dataset.ok==='1')});
+ else{const ti=$('#ti');ti.focus({preventScroll:true});
+  $('#tf').onsubmit=e=>{e.preventDefault();if(ti.disabled)return;const a=norm(ti.value);if(!a)return;ti.disabled=true;feedback(variants(c).some(v=>same(v,a)))};
+  $('#skip').onclick=()=>{if(!ti.disabled){ti.disabled=true;feedback(false)}}}
+}
+function feedback(ok){
+ const c=Q.items[Q.i].c;if(ok)Q.right++;else Q.missed.push(c);
+ const fb=$('#fb');fb.className='fb on '+(ok?'ok':'no');
+ fb.innerHTML=`<b>${ok?'Correct.':'Not quite.'}</b><strong>${esc(c.term)}</strong>: ${esc(c.def)}<br>${link(c)}<div style="margin-top:12px"><button class="btn" id="nx">${Q.i+1<Q.items.length?'Next question':'See score'}</button></div>`;
+ $('#nx').onclick=()=>{Q.i++;ask()};$('#nx').focus({preventScroll:true});
+}
+function finish(){
+ const pct=Math.round(Q.right/Q.items.length*100);const b=store.get('ap-best-'+CH,{});if(!(b[Q.label]>=pct)){b[Q.label]=pct;store.set('ap-best-'+CH,b)}showBest();
+ const m=Q.missed;
+ $('#qa').innerHTML=`<div class="qcard done"><div class="k">Round finished</div><div class="big">${Q.right}/${Q.items.length}</div><p>${pct}% on ${esc(Q.label)}</p>${m.length?`<div class="missed"><b>Review these:</b><ul>${m.map(c=>`<li><strong>${esc(c.term)}</strong>: ${esc(c.def)} · ${link(c)}</li>`).join('')}</ul></div>`:'<p>No misses. Try a longer round or another topic.</p>'}<div class="btns">${m.length?'<button class="btn" id="rm">Retry the ones I missed</button>':''}<button class="btn ghost" id="ra">New round</button></div></div>`;
+ if($('#rm'))$('#rm').onclick=()=>start(m);$('#ra').onclick=()=>start();
+}
+showBest();start();
+</script>
+</body>
+</html>

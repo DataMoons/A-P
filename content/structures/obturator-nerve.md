@@ -60,9 +60,6 @@ Adducts the thigh; sensation from the inner thigh and the hip and knee joints.
 - The sources describe obturator symptoms only as part of lumbar root compression; they don't describe an injury of the obturator nerve on its own.
 - Page 517 lists the obturator with the sciatic branches as serving the back of the knee, while Table 13.5 just says the obturator supplies the knee joint; the parent page [[nerve-plexuses]] notes the same point.
 
-## Textbook pages
-- Ch. 13: pp. 512–513, 515; p. 517
-
 ## Related pages
 - [[femoral-nerve]]
 - [[nerve-plexuses]]

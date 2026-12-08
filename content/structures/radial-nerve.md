@@ -66,9 +66,6 @@ Extends the elbow, supinates the forearm, extends the hand and fingers, and abdu
 > [!question]- Name three actions the radial nerve controls.
 > Elbow extension, forearm supination, and extension of the hand and fingers (also thumb abduction).
 
-## Textbook pages
-- Ch. 13: pp. 510–512; p. 526
-
 ## Related pages
 - [[axillary-nerve]]
 - [[dermatomes]]

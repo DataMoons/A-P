@@ -57,9 +57,6 @@ Motor to the flexor muscles of the anterior arm; sensory from the skin of the la
 ## Open questions
 - The sources give no clinical example of musculocutaneous nerve injury. Add a source if needed.
 
-## Textbook pages
-- Ch. 13: pp. 510–512
-
 ## Related pages
 - [[axillary-nerve]]
 - [[dermatomes]]

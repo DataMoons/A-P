@@ -26,8 +26,8 @@ The phrenic nerve arises from the ventral rami of C₃, C₄, and C₅ as part o
 Begins deep in the neck within the cervical plexus, then descends through the thorax to the diaphragm.
 - A branch of the cervical plexus: [[nerve-plexuses]]
 - Formed from ventral rami of [[spinal-nerves]] C₃–C₅ (only ventral rami form plexuses; see [[roots-vs-rami]])
-- High cervical cord damage: spinal cord injuries
-- The breathing rhythm itself is generated in the medulla oblongata (with the pons; see brain stem), which also has a hiccup center; the phrenic nerve carries the commands out to the muscle. This brain–nerve link is my summary, not a statement from the sources.
+- High cervical cord damage: [[spinal-cord-injuries]]
+- The breathing rhythm itself is generated in the [[medulla-oblongata]] (with the pons; see [[brain-stem]]), which also has a hiccup center; the phrenic nerve carries the commands out to the muscle. This brain–nerve link is my summary, not a statement from the sources.
 
 ## Function
 Contracts the diaphragm for breathing (motor) and carries sensation from it (sensory).
@@ -65,11 +65,11 @@ Contracts the diaphragm for breathing (motor) and carries sensation from it (sen
 ## Open questions
 - The sources say the phrenic nerve carries sensory fibers from the diaphragm but don't say what that sensation is used for (for example, referred pain). Figure 13.3 (p. 496) maps referred pain from the "lungs and diaphragm" to the skin but doesn't name the nerve.
 
-## Textbook pages
-- Ch. 13: p. 496; pp. 509–510, 515; p. 517
-
 ## Related pages
+- [[brain-stem]]
+- [[medulla-oblongata]]
 - [[nerve-plexuses]]
 - [[peripheral-nervous-system]]
 - [[roots-vs-rami]]
+- [[spinal-cord-injuries]]
 - [[spinal-nerves]]

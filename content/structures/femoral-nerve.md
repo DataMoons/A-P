@@ -67,9 +67,6 @@ Flexes the thigh and extends the leg at the knee; sensation from the front of th
 > [!question]- A herniated lumbar disc causes trouble walking and numbness of the front of the thigh. Which nerve's roots are likely involved?
 > The femoral nerve (lumbar plexus roots).
 
-## Textbook pages
-- Ch. 13: pp. 512–513; pp. 517, 522
-
 ## Related pages
 - [[dermatomes]]
 - [[muscle-spindle]]

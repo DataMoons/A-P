@@ -65,9 +65,6 @@ Dorsiflexes the foot and extends the toes; sensation from the front and side of 
 > [!question]- Name two muscles the common fibular nerve supplies.
 > Any two of: tibialis anterior, the fibular muscles, the toe extensors, and the short head of biceps femoris.
 
-## Textbook pages
-- Ch. 13: pp. 514–515
-
 ## Related pages
 - [[nerve-plexuses]]
 - [[peripheral-nervous-system]]

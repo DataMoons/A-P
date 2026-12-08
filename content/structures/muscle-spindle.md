@@ -43,7 +43,7 @@ Either way, the sensory neurons fire faster.
 Inside skeletal muscles, among the extrafusal fibers (in the perimysium); especially in limb muscles (Table 13.1).
 - Starts the stretch reflex: [[spinal-reflexes]], built on the [[reflex-arc]]
 - Its partner proprioceptor, which senses tension instead: [[tendon-organ]]; side by side in [[stretch-vs-tendon-reflex]]
-- Length and speed signals also reach higher centers, mainly through the dorsal white columns, and the cerebellum and cerebral cortex use them (p. 520, 523)
+- Length and speed signals also reach higher centers, mainly through the dorsal white columns, and the [[cerebellum]] and cerebral cortex use them (p. 520, 523)
 - Most proprioceptors are tonic (slow to adapt): [[phasic-vs-tonic-receptors]]
 
 ## Function
@@ -85,16 +85,15 @@ Stretch reflexes test the whole spindle circuit: receptor, sensory neuron, cord,
 > [!question]- Which spindle endings respond to how fast a muscle is stretched?
 > The anulospiral (primary) endings, which respond to both rate and degree of stretch.
 
-## Textbook pages
-- Ch. 13: pp. 492–493; pp. 520–524
-
 ## Related pages
+- [[cerebellum]]
 - [[dorsal-root-ganglion]]
 - [[femoral-nerve]]
 - [[general-sensory-receptors]]
 - [[motor-control-levels]]
 - [[neuromuscular-junction]]
 - [[phasic-vs-tonic-receptors]]
+- [[primary-somatosensory-cortex]]
 - [[reflex-arc]]
 - [[sensory-receptors]]
 - [[spinal-reflexes]]

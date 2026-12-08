@@ -77,17 +77,18 @@ Together they provide touch, pressure, vibration, temperature, pain, itch, and p
 ## Open questions
 - Muscle spindle and tendon organ reflexes are covered on pp. 520–524, in a later scan.
 
-## Textbook pages
-- Ch. 13: pp. 491–493
-
 ## Related pages
 - [[a-delta-vs-c-fibers]]
 - [[muscle-spindle]]
 - [[pain]]
 - [[peripheral-nervous-system]]
 - [[phasic-vs-tonic-receptors]]
+- [[primary-somatosensory-cortex]]
 - [[sensory-processing]]
 - [[sensory-receptors]]
 - [[spinal-reflexes]]
 - [[stretch-vs-tendon-reflex]]
 - [[tendon-organ]]
+- [[accessory-eye-structures]]
+- [[cornea]]
+- [[equilibrium-pathway]]

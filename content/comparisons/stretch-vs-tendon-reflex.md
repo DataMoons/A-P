@@ -37,9 +37,6 @@ Stretch → *shorten back*. Tension → *let go*.
 > [!question]- What does the antagonist do during a tendon reflex?
 > It contracts (reciprocal activation).
 
-## Textbook pages
-- Ch. 13: pp. 520–524
-
 ## Related pages
 - [[general-sensory-receptors]]
 - [[muscle-spindle]]

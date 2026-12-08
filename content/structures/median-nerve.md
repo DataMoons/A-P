@@ -67,9 +67,6 @@ Pronates the forearm, flexes the hand and fingers, and opposes the thumb. With t
 ## Open questions
 - The textbook refers to p. 234 for more on carpal tunnel syndrome; that page isn't in the wiki's sources, so the page doesn't describe the carpal tunnel itself.
 
-## Textbook pages
-- Ch. 13: pp. 510–512
-
 ## Related pages
 - [[axillary-nerve]]
 - [[dermatomes]]

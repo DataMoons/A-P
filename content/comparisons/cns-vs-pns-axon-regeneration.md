@@ -38,10 +38,9 @@ Ask which support cell is present: Schwann cells (PNS) help regrowth; oligodendr
 > The cell body must remain intact.
 
 ## Related (Chapter 12)
-- Chapter 12 (CNS) links: spinal cord injuries, brain injuries and disorders
-
-## Textbook pages
-- Ch. 13: pp. 497–498
+- Chapter 12 (CNS) links: [[spinal-cord-injuries]], [[brain-injuries-and-disorders]]
 
 ## Related pages
+- [[brain-injuries-and-disorders]]
 - [[nerve-regeneration]]
+- [[spinal-cord-injuries]]

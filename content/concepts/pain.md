@@ -43,7 +43,7 @@ Pain is the body's alarm for damage. It comes in two waves: a quick, sharp pain,
 ## Location & relationships
 From nociceptors in tissues and organs, through the dorsal horn and spinothalamic tract, to the brain; descending control from the midbrain and brain stem.
 - Related: [[sensory-receptors]], [[general-sensory-receptors]], [[sensory-processing]], [[a-delta-vs-c-fibers]], [[phasic-vs-tonic-receptors]]
-- Chapter 12 (CNS) links: the spinothalamic tracts in spinal cord pathways, the periaqueductal gray in the brain stem
+- Chapter 12 (CNS) links: the spinothalamic tracts in [[spinal-cord-pathways]], the periaqueductal gray in the [[brain-stem]]
 
 ## Function
 Warns of actual or impending tissue damage and motivates protective action.
@@ -80,13 +80,16 @@ Warns of actual or impending tissue damage and motivates protective action.
 > [!question]- What is the difference between pain threshold and pain tolerance?
 > Threshold is the intensity at which pain is first felt, and is about the same in everyone; tolerance is how much pain a person can bear, and varies widely.
 
-## Textbook pages
-- Ch. 13: pp. 495–496
-
 ## Related pages
 - [[a-delta-vs-c-fibers]]
+- [[brain-stem]]
+- [[cns-clinical-terms]]
 - [[general-sensory-receptors]]
+- [[midbrain]]
 - [[phasic-vs-tonic-receptors]]
 - [[pns-clinical-terms]]
 - [[sensory-processing]]
 - [[sensory-receptors]]
+- [[spinal-cord-gray-and-white-matter]]
+- [[spinal-cord-pathways]]
+- [[visceral-reflexes]]

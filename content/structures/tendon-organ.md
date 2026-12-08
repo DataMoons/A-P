@@ -22,7 +22,7 @@ A tendon organ is a tension sensor in a tendon, close to where the muscle joins 
 ## Precise explanation
 Tendon organs are proprioceptors near the muscle–tendon junction; Each is a bundle of collagen fibers inside a layered capsule, with sensory endings coiled between and around the fibers. When a contracting muscle stretches the tendon, the fibers squeeze the nerve endings, activating them (p. 493).
 
-**The tendon reflex (p. 524, Figure 13.18):** when muscle tension rises a lot, tendon organs fire → impulses travel to the spinal cord and to the cerebellum → in the cord, motor neurons to the contracting muscle are inhibited, and motor neurons to its antagonist are activated (reciprocal activation) → the muscle relaxes as its antagonist contracts. This is polysynaptic and produces the opposite effect of the stretch reflex (Textbook, pp. 517–527).
+**The tendon reflex (p. 524, Figure 13.18):** when muscle tension rises a lot, tendon organs fire → impulses travel to the spinal cord and to the [[cerebellum]] → in the cord, motor neurons to the contracting muscle are inhibited, and motor neurons to its antagonist are activated (reciprocal activation) → the muscle relaxes as its antagonist contracts. This is polysynaptic and produces the opposite effect of the stretch reflex (Textbook, pp. 517–527).
 
 ## Location & relationships
 In tendons, near the junction with the muscle; drawn next to a [[muscle-spindle]] in Figure 13.16.
@@ -59,13 +59,12 @@ Reports muscle tension to the cord and cerebellum, and through the tendon reflex
 ## Open questions
 - The sources describe what tendon organs do but name no clinical condition specific to them.
 
-## Textbook pages
-- Ch. 13: pp. 492–493; pp. 520, 524
-
 ## Related pages
+- [[cerebellum]]
 - [[dorsal-root-ganglion]]
 - [[general-sensory-receptors]]
 - [[muscle-spindle]]
+- [[primary-somatosensory-cortex]]
 - [[reflex-arc]]
 - [[sensory-receptors]]
 - [[spinal-reflexes]]

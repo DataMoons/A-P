@@ -28,7 +28,7 @@ This mirrors the areas served by the [[nerve-plexuses]]. Adjacent dermatomes ove
 - Served by cutaneous branches of [[spinal-nerves]]
 - Overlap and plexus wiring: [[nerve-plexuses]]
 - The face is served instead by the trigeminal nerve: [[cranial-nerves]]
-- Chapter 12 (CNS) links: spinal cord injuries
+- Chapter 12 (CNS) links: [[spinal-cord-injuries]]
 
 ## Key numbers
 - All spinal nerves except C₁ serve dermatomes (Textbook, pp. 507–516)
@@ -59,9 +59,6 @@ This mirrors the areas served by the [[nerve-plexuses]]. Adjacent dermatomes ove
 > [!question]- Which nerves supply most of the posterior lower limb's skin?
 > The sacral nerves.
 
-## Textbook pages
-- Ch. 13: p. 516; p. 517
-
 ## Related pages
 - [[axillary-nerve]]
 - [[cranial-nerves]]
@@ -72,5 +69,8 @@ This mirrors the areas served by the [[nerve-plexuses]]. Adjacent dermatomes ove
 - [[peripheral-nervous-system]]
 - [[radial-nerve]]
 - [[sciatic-nerve]]
+- [[spinal-cord]]
+- [[spinal-cord-gray-and-white-matter]]
+- [[spinal-cord-injuries]]
 - [[spinal-nerves]]
 - [[ulnar-nerve]]

@@ -27,7 +27,7 @@ The PNS includes all neural structures outside the brain and spinal cord: sensor
 ## Location & relationships
 Everywhere outside the skull and vertebral canal; nerves thread through virtually every part of the body.
 - Related: [[sensory-receptors]], [[general-sensory-receptors]], [[sensory-processing]], [[nerves]], [[cranial-nerves]], [[spinal-nerves]], [[nerve-plexuses]], [[dermatomes]], [[nerve-regeneration]], [[motor-endings]], [[reflex-arc]], [[spinal-reflexes]]
-- Chapter 12 (CNS) links: spinal cord, and the hypothalamus as the main integrator of the autonomic nervous system
+- Chapter 12 (CNS) links: [[spinal-cord]], and the [[hypothalamus]] as the main integrator of the autonomic nervous system
 
 ## Function
 - Gathers sensory input from the body and the outside world.
@@ -56,17 +56,16 @@ Everywhere outside the skull and vertebral canal; nerves thread through virtuall
 > [!question]- Which two divisions make up the autonomic nervous system?
 > Sympathetic and parasympathetic.
 
-## Textbook pages
-- Ch. 13: pp. 489–490; p. 497, via [[nerves]]; p. 526; p. 527
-
 ## Related pages
 - [[axillary-nerve]]
+- [[cns-development-and-aging]]
 - [[common-fibular-nerve]]
 - [[cranial-nerves]]
 - [[dermatomes]]
 - [[dorsal-root-ganglion]]
 - [[femoral-nerve]]
 - [[general-sensory-receptors]]
+- [[hypothalamus]]
 - [[median-nerve]]
 - [[motor-endings]]
 - [[musculocutaneous-nerve]]
@@ -81,7 +80,10 @@ Everywhere outside the skull and vertebral canal; nerves thread through virtuall
 - [[sciatic-nerve]]
 - [[sensory-processing]]
 - [[sensory-receptors]]
+- [[spinal-cord]]
 - [[spinal-nerves]]
 - [[spinal-reflexes]]
 - [[tibial-nerve]]
 - [[ulnar-nerve]]
+- [[autonomic-nervous-system]]
+- [[somatic-vs-autonomic-nervous-system]]
