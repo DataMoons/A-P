@@ -31,6 +31,14 @@ QUIZ_DIR = REPO / "quartz" / "static" / "quiz"
 QUIZ_TEMPLATE = REPO / "scripts" / "quiz-template.html"
 
 PAGE_FOLDERS = ["concepts", "structures", "comparisons"]
+# Never published, whatever their frontmatter says: condensed textbook chapters
+# (vault-only; they follow the book too closely) and any page marked `private: true`.
+PRIVATE_FOLDERS = {"chapters", "sources", "raw"}
+
+
+def is_private(path, fm, wiki):
+    rel = path.relative_to(wiki).parts
+    return (bool(rel) and rel[0] in PRIVATE_FOLDERS) or str(fm.get("private", "")).strip().lower() in {"true", "yes"}
 FOLDER_NAMES = {"concepts": "Concepts", "structures": "Structures", "comparisons": "Comparisons"}
 CHAPTER_NAMES = {
     12: "Central nervous system",
@@ -462,6 +470,8 @@ def main():
     for folder in PAGE_FOLDERS:
         for p in sorted((wiki / folder).glob("*.md")):
             fm = parse_frontmatter(split_frontmatter(p.read_text(encoding="utf-8"))[0])
+            if is_private(p, fm, wiki):
+                continue
             try:
                 ch = int(str(fm.get("chapter", "")).strip())
             except ValueError:
@@ -475,7 +485,10 @@ def main():
     # Titles for every vault page, so unpublished links read nicely as plain text.
     titles = {}
     for p in wiki.rglob("*.md"):
-        h = first_h1(split_frontmatter(p.read_text(encoding="utf-8"))[1])
+        fm, body = split_frontmatter(p.read_text(encoding="utf-8"))
+        if is_private(p, parse_frontmatter(fm), wiki) and not p.parts[-2] == "sources":
+            continue  # links to private pages show the bare page name, not its title
+        h = first_h1(body)
         if h:
             titles[p.stem] = h
 
