@@ -39,6 +39,15 @@ CHAPTER_NAMES = {
     15: "Special senses",
 }
 # Frontmatter keys that stay on the site. Everything else (checked, sources, related, ...) is dropped.
+# Other accepted names in the quiz, where the course term list and the textbook differ.
+QUIZ_ALIASES = {
+    "Meissner's corpuscles": ["tactile corpuscles"],
+    "Pacinian corpuscles": ["lamellar corpuscles"],
+    "Golgi tendon organs": ["tendon organs"],
+    "Magnitude detection": ["magnitude estimation"],
+    "Spatial detection": ["spatial discrimination"],
+    "Naked/free (nonencapsulated) nerve endings": ["free nerve endings", "naked nerve endings"],
+}
 DROP_TAGS = {"course-objective"}  # vault bookkeeping, meaningless on the site
 KEEP_KEYS = {"type", "unit", "chapter", "tags", "updated"}
 
@@ -344,6 +353,8 @@ def main():
             pg = card_page(c, published)
             c["page"] = (pages[pg][0] + "/" + pg) if pg in pages else None
             del c["see"]
+            if c["term"] in QUIZ_ALIASES:
+                c["aka"] = QUIZ_ALIASES[c["term"]]
         decks[ch] = cards
         deck_js = json.dumps(cards, ensure_ascii=False).replace("</", "<\\/")
         quiz = QUIZ_TEMPLATE.read_text(encoding="utf-8").replace("__CH__", str(ch)).replace("__CARDS__", deck_js)
