@@ -35,10 +35,10 @@ Inside the cord, the sensory axons from these neurons take different routes: som
 On each dorsal root, just outside the spinal cord and just before the roots join to form the spinal nerve. Figure 12.31a shows it inside the vertebra, lateral to the cord and its meninges.
 - Part of the [[peripheral-nervous-system]]: the roots belong to the PNS, not the spinal cord (Ch. 12, p. 474)
 - Sits on the root of a [[spinal-nerves|spinal nerve]]; roots and branches side by side: [[roots-vs-rami]]
-- Feeds the dorsal horn and dorsal white columns of the spinal cord (see spinal cord gray and white matter)
-- First-order neurons of the spinal cord pathways
+- Feeds the dorsal horn and dorsal white columns of the [[spinal-cord]] (see [[spinal-cord-gray-and-white-matter]])
+- First-order neurons of the [[spinal-cord-pathways]]
 - The sensory neuron of a spinal [[reflex-arc]], carrying signals from [[sensory-receptors]] such as the [[muscle-spindle]] and [[tendon-organ]]
-- Built from neural crest: cns development and aging
+- Built from neural crest: [[cns-development-and-aging]]
 
 ## Function
 Houses the cell bodies of the sensory neurons that carry impulses from receptors in the body (below the head) into the spinal cord. It is the one place along the dorsal root where sensory neurons' cell bodies sit; the fibers pass through to the cord on one side and out to the body on the other.
@@ -76,17 +76,20 @@ Houses the cell bodies of the sensory neurons that carry impulses from receptors
 ## Open questions
 - The sources don't describe the shape of dorsal root ganglion neurons (for example, whether they are unipolar) or any disorder that targets the ganglion itself, such as a viral infection. Add a source if these are needed.
 
-## Textbook pages
-- Ch. 12: pp. 473–474, 476, 482
-- Ch. 13: p. 495; p. 497; p. 508; p. 527
-
 ## Related pages
+- [[cns-development-and-aging]]
 - [[muscle-spindle]]
 - [[nerves]]
 - [[peripheral-nervous-system]]
 - [[pns-clinical-terms]]
+- [[primary-somatosensory-cortex]]
 - [[reflex-arc]]
 - [[roots-vs-rami]]
 - [[sensory-receptors]]
+- [[spinal-cord]]
+- [[spinal-cord-gray-and-white-matter]]
+- [[spinal-cord-pathways]]
 - [[spinal-nerves]]
 - [[tendon-organ]]
+- [[sympathetic-trunk]]
+- [[visceral-reflexes]]

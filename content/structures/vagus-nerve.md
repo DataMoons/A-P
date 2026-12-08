@@ -25,14 +25,14 @@ The vagus nerve is the "wanderer": the only cranial nerve that leaves the head a
 - **Laryngeal branches**: serve nearly all the muscles of the larynx (voice box)
 
 ## Precise explanation
-**Course.** The vagus nerves are the only cranial nerves that extend beyond the head and neck. Each arises from the medulla oblongata, exits the skull through the jugular foramen, and descends through the neck into the thorax and abdomen (p. 505). The medulla's nuclei include the dorsal motor nucleus of the vagus (Figure 12.15c, p. 453).
+**Course.** The vagus nerves are the only cranial nerves that extend beyond the head and neck. Each arises from the [[medulla-oblongata]], exits the skull through the jugular foramen, and descends through the neck into the thorax and abdomen (p. 505). The medulla's nuclei include the dorsal motor nucleus of the vagus (Figure 12.15c, p. 453).
 
 **Fiber types** (Table 13.2, p. 505). The vagus is mixed:
 - **Motor:** nearly all its motor fibers are parasympathetic, to the heart, lungs, and abdominal organs, where they help regulate heart rate, breathing, and digestion. The exception is somatic motor fibers to the skeletal muscles of the pharynx and larynx (swallowing and voice).
 - **Sensory:** from thoracic and abdominal organs, aortic arch baroreceptors (blood pressure), carotid and aortic body chemoreceptors (blood gases), taste buds of the epiglottis, a small skin area of the external ear, and proprioceptors in the larynx and pharynx.
 - In the cranial nerve summary it is marked sensory (taste), motor, and parasympathetic (Figure 13.6b, p. 499).
 
-**Parasympathetic role** (pp. 536–537). The cranial part of the parasympathetic division uses nerves III, VII, IX, and X. III, VII, and IX supply all the parasympathetic innervation of the head; the vagus is far more widespread. Together the two vagus nerves carry about 90% of all preganglionic parasympathetic fibers in the body.
+**Parasympathetic role** (pp. 536–537). The cranial part of the [[parasympathetic-division]] uses nerves III, VII, IX, and X. III, VII, and IX supply all the parasympathetic innervation of the head; the vagus is far more widespread. Together the two vagus nerves carry about 90% of all preganglionic parasympathetic fibers in the body.
 - Vagal preganglionic axons come mostly from the **dorsal motor nuclei** of the medulla and synapse in **terminal ganglia**, usually **intramural ganglia** in the walls of the target organ. So the preganglionic fibers are long and the postganglionic fibers very short.
 - In the thorax, vagal branches pass through the **cardiac plexus** (fibers that slow the heart), the **pulmonary plexus** (lung airways), and the **esophageal plexus** (esophagus and part of the stomach).
 - At the esophagus the fibers form the **anterior and posterior vagal trunks**, which ride the esophagus into the abdomen, pass through the abdominal aortic plexus, and branch to the liver, gallbladder, stomach, small intestine, pancreas, and proximal half of the large intestine. (The sacral part, S₂–S₄, serves the distal large intestine and pelvic organs.)
@@ -40,17 +40,17 @@ The vagus nerve is the "wanderer": the only cranial nerve that leaves the head a
 
 **Effects on organs** (Table 14.5, p. 546; p. 545). Parasympathetic stimulation slows the heart, constricts the bronchioles, increases digestive tract motility and secretion (relaxing sphincters so food moves through), stimulates gland secretion, and contracts the gallbladder. Parasympathetic tone normally dominates the heart and digestive tract smooth muscle: it slows the heart and sets the normal activity level of the digestive tract, and the sympathetic division can override it during stress.
 
-**Sensory role in reflexes.** Many visceral sensory fibers travel with the vagus's parasympathetic fibers and monitor the organs it serves (p. 542). Most sensory impulses for the brain stem's autonomic reflexes (heart rate, blood vessel diameter, GI activity) reach the brain stem through vagal afferents (p. 547; visceral reflexes).
+**Sensory role in reflexes.** Many visceral sensory fibers travel with the vagus's parasympathetic fibers and monitor the organs it serves (p. 542). Most sensory impulses for the brain stem's autonomic reflexes (heart rate, blood vessel diameter, GI activity) reach the brain stem through vagal afferents (p. 547; [[visceral-reflexes]]).
 
-**Taste** (p. 580). The vagus carries taste from the few taste buds in the epiglottis and lower pharynx; VII and IX carry taste from the tongue. All three synapse in the solitary nucleus of the medulla, then the thalamus, then the gustatory cortex in the insula. See taste.
+**Taste** (p. 580). The vagus carries taste from the few taste buds in the epiglottis and lower pharynx; VII and IX carry taste from the tongue. All three synapse in the solitary nucleus of the medulla, then the thalamus, then the gustatory cortex in the insula. See [[taste]].
 
 **Testing** (p. 505): tested with nerve IX (uvula position, gag and swallowing reflexes, speaking, and coughing).
 
 ## Location & relationships
 - Attaches to the medulla oblongata (pp. 452–453); exits the skull through the jugular foramen with IX and XI (the accessory nerve's former "cranial rootlets" are now counted as part of the vagus, p. 506)
 - Descends through the neck into the thorax (cardiac, pulmonary, and esophageal plexuses) and abdomen (vagal trunks on the esophagus)
-- One of the 12 pairs of [[cranial-nerves]]; the largest contributor to the parasympathetic division of the autonomic nervous system
-- Related: sympathetic vs parasympathetic, visceral reflexes, taste, ans clinical terms
+- One of the 12 pairs of [[cranial-nerves]]; the largest contributor to the [[parasympathetic-division]] of the [[autonomic-nervous-system]]
+- Related: [[sympathetic-vs-parasympathetic]], [[visceral-reflexes]], [[taste]], [[ans-clinical-terms]]
 
 ## Function
 - Parasympathetic "rest and digest" control of the heart (slows it), lungs (narrows airways), and digestive organs (motility and secretion)
@@ -104,11 +104,12 @@ The vagus nerve is the "wanderer": the only cranial nerve that leaves the head a
 > [!question]- Which part of the large intestine does the vagus supply?
 > The proximal half; the sacral parasympathetic fibers serve the distal half.
 
-## Textbook pages
-- Ch. 13: pp. 498–499, 505–506
-- Ch. 14: pp. 536–537, 542; pp. 545–547; p. 549
-- Ch. 15: p. 580
-- Ch. 12: pp. 452–453; p. 462
-
 ## Related pages
+- [[ans-clinical-terms]]
+- [[autonomic-nervous-system]]
 - [[cranial-nerves]]
+- [[medulla-oblongata]]
+- [[parasympathetic-division]]
+- [[sympathetic-vs-parasympathetic]]
+- [[taste]]
+- [[visceral-reflexes]]

@@ -45,9 +45,6 @@ Look at the hand: drooping wrist = radial; can't make an "OK" pinch = median; cl
 > [!question]- Describe claw hand and name the nerve.
 > Little and ring fingers hyperextended at the knuckles and flexed at the distal joints; ulnar nerve.
 
-## Textbook pages
-- Ch. 13: pp. 510, 512
-
 ## Related pages
 - [[median-nerve]]
 - [[nerve-plexuses]]

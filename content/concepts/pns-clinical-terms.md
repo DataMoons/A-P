@@ -41,7 +41,7 @@ The chapter's "Related Clinical Terms" box: words you'll hear on the unit for ne
 - Trigeminal neuralgia: [[cranial-nerves]]
 - Absent stretch reflexes in diabetes and neurosyphilis: [[spinal-reflexes]]
 - Pain and analgesia: [[pain]]
-- Chapter 12 (CNS) links: cns clinical terms; tabes dorsalis involves the dorsal column tracts in spinal cord pathways
+- Chapter 12 (CNS) links: [[cns-clinical-terms]]; tabes dorsalis involves the dorsal column tracts in [[spinal-cord-pathways]]
 
 ## Clinical connection
 - Ischemia (inadequate blood supply) to peripheral nerves most commonly causes tingling or numbness in the area affected (Textbook, pp. 517–527).
@@ -62,12 +62,13 @@ The chapter's "Related Clinical Terms" box: words you'll hear on the unit for ne
 > [!question]- What is paresthesia?
 > An abnormal sensation, such as burning, numbness, or tingling, without a stimulus.
 
-## Textbook pages
-- Ch. 13: pp. 526–527
-
 ## Related pages
+- [[cns-clinical-terms]]
 - [[cranial-nerves]]
 - [[dorsal-root-ganglion]]
 - [[pain]]
 - [[sciatic-nerve]]
+- [[spinal-cord-pathways]]
 - [[spinal-reflexes]]
+- [[special-senses-clinical-terms]]
+- [[ans-clinical-terms]]

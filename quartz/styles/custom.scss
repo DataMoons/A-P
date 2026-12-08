@@ -127,3 +127,12 @@ a.quick {
   font-size: 0.9rem;
   color: var(--gray);
 }
+
+.home-sub {
+  margin: 1.25rem 0 0.5rem;
+  font-size: 1.05rem;
+}
+
+a.quick.quiz {
+  border-left: 4px solid var(--secondary);
+}

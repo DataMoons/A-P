@@ -61,9 +61,6 @@ Flexes the hand and fingers, and (with the median nerve) adducts and abducts the
 > [!question]- Why does hitting the "funny bone" make the little finger tingle?
 > The ulnar nerve is superficial where it passes behind the medial epicondyle, and it carries sensation from the medial (little finger) side of the hand.
 
-## Textbook pages
-- Ch. 13: pp. 510–512
-
 ## Related pages
 - [[axillary-nerve]]
 - [[dermatomes]]

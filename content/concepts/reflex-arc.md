@@ -64,9 +64,6 @@ Rapid, predictable responses that protect the body and keep posture and visceral
 > [!question]- What's the difference between a monosynaptic and a polysynaptic reflex?
 > Monosynaptic has a single synapse between sensory and motor neuron; polysynaptic has interneurons in between.
 
-## Textbook pages
-- Ch. 13: p. 519; p. 528
-
 ## Related pages
 - [[dorsal-root-ganglion]]
 - [[motor-control-levels]]
@@ -75,5 +72,9 @@ Rapid, predictable responses that protect the body and keep posture and visceral
 - [[neuromuscular-junction]]
 - [[peripheral-nervous-system]]
 - [[sensory-receptors]]
+- [[spinal-cord]]
+- [[spinal-cord-gray-and-white-matter]]
 - [[spinal-reflexes]]
 - [[tendon-organ]]
+- [[equilibrium-pathway]]
+- [[visceral-reflexes]]

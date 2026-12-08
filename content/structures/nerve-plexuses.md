@@ -127,9 +127,6 @@ Redistribute fibers so each limb muscle gets supply from more than one spinal ne
 > [!question]- A patient has footdrop after a tight leg cast. Which nerve?
 > The common fibular nerve, compressed at the head and neck of the fibula.
 
-## Textbook pages
-- Ch. 13: pp. 509–515; p. 517
-
 ## Related pages
 - [[axillary-nerve]]
 - [[common-fibular-nerve]]

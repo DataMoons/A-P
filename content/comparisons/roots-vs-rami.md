@@ -37,15 +37,16 @@ Ask whether it's before or after the spinal nerve. Before (medial) = root, one-w
 > Only ventral rami.
 
 ## Related (Chapter 12)
-- Chapter 12 (CNS) links: spinal cord gray and white matter
+- Chapter 12 (CNS) links: [[spinal-cord-gray-and-white-matter]]
 
 ## Open questions
-- **Conflict between chapters:** Ch. 13 says rami communicantes attach to the thoracic ventral rami. Ch. 14 says white rami communicantes are found only at T₁–L₂, while gray rami communicantes leave sympathetic trunk ganglia at every level, cervical through sacral (pp. 539, 541; see sympathetic trunk). Ch. 13 may be simplifying. Both claims kept.
-
-## Textbook pages
-- Ch. 13: pp. 508–509
+- **Conflict between chapters:** Ch. 13 says rami communicantes attach to the thoracic ventral rami. Ch. 14 says white rami communicantes are found only at T₁–L₂, while gray rami communicantes leave sympathetic trunk ganglia at every level, cervical through sacral (pp. 539, 541; see [[sympathetic-trunk]]). Ch. 13 may be simplifying. Both claims kept.
 
 ## Related pages
 - [[dorsal-root-ganglion]]
 - [[phrenic-nerve]]
+- [[spinal-cord]]
+- [[spinal-cord-gray-and-white-matter]]
 - [[spinal-nerves]]
+- [[sympathetic-division]]
+- [[sympathetic-trunk]]

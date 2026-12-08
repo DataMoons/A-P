@@ -44,7 +44,7 @@ Nerves run throughout the body outside the CNS; ganglia sit along them.
 - Part of the [[peripheral-nervous-system]]
 - Repair after injury: [[nerve-regeneration]]
 - The 12 pairs from the brain: [[cranial-nerves]]
-- Chapter 12 (CNS) links: meninges (the CNS's coverings, vs. nerve wrappings), basal nuclei (why they're called nuclei, not ganglia)
+- Chapter 12 (CNS) links: [[meninges]] (the CNS's coverings, vs. nerve wrappings), [[basal-nuclei]] (why they're called nuclei, not ganglia)
 
 ## Function
 Carry sensory information to the CNS and motor commands from it. The wrappings protect and support the axons and carry their blood supply.
@@ -70,12 +70,11 @@ Inside out, "End Per Epi": endoneurium (each fiber), perineurium (each bundle), 
 > [!question]- What kind of cell bodies are in the dorsal root ganglia?
 > Sensory neuron cell bodies.
 
-## Textbook pages
-- Ch. 13: p. 496; p. 497
-
 ## Related pages
+- [[basal-nuclei]]
 - [[cranial-nerves]]
 - [[dorsal-root-ganglion]]
+- [[meninges]]
 - [[nerve-regeneration]]
 - [[peripheral-nervous-system]]
 - [[spinal-nerves]]

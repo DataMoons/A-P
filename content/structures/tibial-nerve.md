@@ -67,9 +67,6 @@ Plantar flexes the foot, flexes the toes, runs the intrinsic foot muscles, and h
 > [!question]- What skin does the tibial nerve supply?
 > The posterior leg (calf) and the sole of the foot.
 
-## Textbook pages
-- Ch. 13: pp. 514–515
-
 ## Related pages
 - [[common-fibular-nerve]]
 - [[nerve-plexuses]]

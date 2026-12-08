@@ -65,9 +65,6 @@ Through its branches: flexes the leg (hamstrings), moves the foot and ankle (pla
 > [!question]- Why does a cut sciatic nerve cause footdrop?
 > The muscles that dorsiflex the foot (common fibular part) are paralyzed, so the foot hangs in plantar flexion.
 
-## Textbook pages
-- Ch. 13: pp. 514–515; p. 517
-
 ## Related pages
 - [[common-fibular-nerve]]
 - [[dermatomes]]

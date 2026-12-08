@@ -36,8 +36,7 @@ Toes down = normal (in adults). Big toe up and toes fanned = Babinski.
 > [!question]- Why do infants show Babinski's sign?
 > Their nervous systems aren't fully myelinated yet.
 
-## Textbook pages
-- Ch. 13: pp. 525–526
-
 ## Related pages
+- [[primary-motor-cortex]]
+- [[spinal-cord-injuries]]
 - [[spinal-reflexes]]

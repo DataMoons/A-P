@@ -47,6 +47,32 @@ QUIZ_ALIASES = {
     "Magnitude detection": ["magnitude estimation"],
     "Spatial detection": ["spatial discrimination"],
     "Naked/free (nonencapsulated) nerve endings": ["free nerve endings", "naked nerve endings"],
+    "External auditory meatus": ["external acoustic meatus", "ear canal"],
+    "Auditory tube": ["pharyngotympanic tube", "eustachian tube"],
+    "Olfactory receptor cells": ["olfactory sensory neurons", "olfactory receptors"],
+    "Vitreous segment": ["posterior segment"],
+    "Aqueous segment": ["anterior segment"],
+    "Palpebrae": ["eyelids"],
+    "Tympanic membrane": ["eardrum"],
+    "Spiral organ (of Corti)": ["organ of corti"],
+    "Lobule": ["earlobe"],
+    "Auricle": ["pinna"],
+    "Ossicles": ["auditory ossicles"],
+}
+# Better "more" page for a term, where the section's first link isn't the right one.
+PAGE_OVERRIDES = {
+    "Adrenergic receptors": "cholinergic-vs-adrenergic-receptors",
+    "Alpha receptors": "cholinergic-vs-adrenergic-receptors",
+    "Beta receptors": "cholinergic-vs-adrenergic-receptors",
+    "Lingual papillae": "taste-buds",
+    "Five basic tastes": "taste",
+    "Tympanic cavity": "middle-ear",
+    "Auditory tube": "middle-ear",
+    "Scala vestibuli": "cochlea",
+    "Scala tympani": "cochlea",
+    "Scala media": "cochlea",
+    "Rods": "rods-vs-cones",
+    "Cones": "rods-vs-cones",
 }
 DROP_TAGS = {"course-objective"}  # vault bookkeeping, meaningless on the site
 KEEP_KEYS = {"type", "unit", "chapter", "tags", "updated"}
@@ -124,7 +150,30 @@ def rewrite_from(text):
 
     # "(p. 596; from: [[src-...]])": the page is already given, so drop the source name.
     text = re.sub(r";\s*from:\s*(?:\[\[[^\]]+\]\][,;\s]*)+\)", ")", text)
-    return re.sub(r"\(from:\s*((?:\[\[[^\]]+\]\][,;\s]*)+)\)", repl, text)
+    text = re.sub(r"\(from:\s*((?:\[\[[^\]]+\]\][,;\s]*)+)\)", repl, text)
+
+    # Rarer shapes, such as "(from: [[src]], pp. 451–452)", "(from: [[src]]; see [[x]])",
+    # "(All from: [[src]], pp. 464–465.)", and "(from: [[src]] for *algia*)".
+    srcs = r"((?:\[\[src-[^\]]+\]\](?:,\s*)?)+)"
+
+    def labels_of(m):
+        labs = [src_label(x.group(2)) for x in WIKILINK.finditer(m.group(1))]
+        labs = [l for l in labs if l]
+        return "Textbook, " + "; ".join(labs) if labs else "textbook"
+
+    text = re.sub(r"All from:\s*" + srcs + r",\s*(?=pp?\.)", "All from the textbook, ", text)
+    text = re.sub(r"from:\s*" + srcs + r",\s*(?=pp?\.)", "Textbook, ", text)
+    text = re.sub(r"(\(pp?\.\s*[^;()]+);\s*from:\s*" + srcs, r"\1", text)
+    text = re.sub(r"from:\s*" + srcs.rstrip(")") + r")\s*(?=for )",
+                  lambda m: labels_of(m) + ", ", text)
+    text = re.sub(r"from:\s*" + srcs, labels_of, text)
+
+    # Anything left is a bare source link in running text.
+    text = re.sub(r"\s+in\s+\[\[src-[^\]]+\]\]", "", text)          # "(p. 451 in [[src]])"
+    text = re.sub(r";\s*see\s+\[\[src-[^\]]+\]\]", "", text)        # "(p. 585; see [[src]])"
+    return re.sub(r"\[\[(src-[^\]|#]+)(?:\|[^\]]*)?\]\]",
+                  lambda m: ("the course term list" if SRC_INSTRUCTOR.search(m.group(1))
+                             else "Textbook, " + (src_label(m.group(1)) or "")).rstrip(", "), text)
 
 
 def caption_to_pointer(cap):
@@ -132,10 +181,20 @@ def caption_to_pointer(cap):
     m = re.match(r"^(.*?)\s*\((pp?\.\s*[^)]+)\):\s*(.*)$", cap)
     if m:
         what, page, rest = m.groups()
+        if not re.match(r"(Focus )?(Figure|Table)s?\b", what):
+            # "Trigeminal nerve (p. 502): ..." -> "See textbook p. 502 (trigeminal nerve): ..."
+            return f"See textbook {page} ({what[:1].lower() + what[1:]}): {rest}".rstrip()
         return f"See textbook {what}, {page}: {rest}".rstrip()
     m = re.match(r"^Page (\d+):\s*(.*)$", cap)
     if m:
         return f"See textbook p. {m.group(1)}: {m.group(2)}"
+    m = re.match(r"^(.*?)\s*\((pp?\.\s*[^)]+)\)[.,:]?\s*(.*)$", cap)
+    if m:  # "Facial nerve branches ... (p. 504)." or "Figure 12.10 (p. 446), clear copy: ..."
+        what, page, rest = m.groups()
+        if re.match(r"(Focus )?(Figure|Table)s?\b", what):
+            return f"See textbook {what}, {page}: {rest}".rstrip(": ")
+        what = what[:1].lower() + what[1:]
+        return f"See textbook {page}: {what}" + (f", {rest}" if rest else ".")
     return f"See textbook: {cap}"
 
 
@@ -273,9 +332,14 @@ def parse_flashcards(path, published):
             see = [m.group(2) for m in WIKILINK.finditer(line)]
         elif ":::" in line and section:
             term, definition = line.split(":::", 1)
+            term, aka = term.strip(), []
+            m = re.search(r'\s*\(instructor: "([^"]+)"\)', term)
+            if m:  # e.g. 'Scala vestibuli (instructor: "scala vestibule")'
+                term, aka = term.replace(m.group(0), ""), [m.group(1)]
             cards.append({
-                "term": term.strip(),
-                "def": definition.strip(),
+                "term": term,
+                "aka": aka,
+                "def": rewrite_from(definition.strip()),
                 "section": section,
                 "see": [s for s in see if s in published],
             })
@@ -283,6 +347,8 @@ def parse_flashcards(path, published):
 
 
 def card_page(card, published):
+    if PAGE_OVERRIDES.get(card["term"]) in published:
+        return PAGE_OVERRIDES[card["term"]]
     s = re.sub(r"\(.*?\)", "", card["term"].lower()).strip()
     s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
     for cand in (s, s.rstrip("s")):
@@ -306,7 +372,6 @@ def heading_id(ch):
 
 def home_page(by_chapter, decks, extra_pages):
     live = sorted(by_chapter)
-    first = live[0] if live else None
     n_pages = sum(len(v) for f in by_chapter.values() for v in f.values())
     n_terms = sum(len(d) for d in decks.values())
 
@@ -326,22 +391,34 @@ def home_page(by_chapter, decks, extra_pages):
                 f'<span class="ch-num">Chapter {ch}</span><strong>{name}</strong>'
                 f'<span class="ch-meta">Coming soon</span></div>')
 
-    quick = []
-    if first is not None:
-        labels = [
-            (f"ch{first}-terms", "Term list", "Every term, defined in a line"),
-            (f"ch{first}-study-questions", "Review questions", "Try first, then open the answer"),
-            (f"ch{first}-objectives", "Learning goals", "The chapter in short answers"),
-            (f"ch{first}-video-outline", "Lecture outline", "Follows the lecture video"),
-        ]
-        for slug, label, sub in labels:
+    # Study tools, one block per chapter that has any.
+    labels = [
+        ("terms", "Term list", "Every term, defined in a line"),
+        ("study-questions", "Review questions", "Try first, then open the answer"),
+        ("objectives", "Learning goals", "The chapter in short answers"),
+        ("video-outline", "Lecture outline", "Follows the lecture video"),
+    ]
+    tools = []
+    for ch in live:
+        quick = []
+        if ch in decks:
+            quick.append(f'<a class="quick quiz" href="static/quiz/ch{ch}.html" data-router-ignore>'
+                         f'<strong>Quiz</strong><span>{len(decks[ch])} terms, two ways to play</span></a>')
+        for suffix, label, sub in labels:
+            slug = f"ch{ch}-{suffix}"
             if slug in extra_pages:
                 quick.append(f'<a class="quick" href="./study/{slug}"><strong>{label}</strong><span>{sub}</span></a>')
+        if quick:
+            tools.append(f'<h3 class="home-sub">Ch. {ch}: {esc(CHAPTER_NAMES.get(ch, ""))}</h3>'
+                         f'<div class="quick-grid">{"".join(quick)}</div>')
+    no_tools = [ch for ch in live if not any(f"Ch. {ch}:" in t for t in tools)]
+    if no_tools:
+        names = ", ".join(f"Ch. {ch}" for ch in no_tools)
+        tools.append(f'<p class="home-note">{names}: reading pages only, no quiz or review set yet.</p>')
 
-    quiz_btn = (f'<a class="btn primary" href="static/quiz/ch{first}.html" data-router-ignore>Quiz me on Ch. {first}</a>'
-                if first in decks else "")
-    start_btn = ('<a class="btn" href="./structures/peripheral-nervous-system">Start reading</a>'
-                 if "peripheral-nervous-system" in {s for f in by_chapter.values() for v in f.values() for _, s in v} else "")
+    first_quiz = min(decks) if decks else None
+    quiz_btn = '<a class="btn primary" href="#study-tools">Pick a quiz</a>' if first_quiz is not None else ""
+    start_btn = '<a class="btn" href="#chapters">Browse chapters</a>'
 
     html = f"""<div class="home">
 <section class="home-hero">
@@ -349,10 +426,10 @@ def home_page(by_chapter, decks, extra_pages):
 <div class="home-actions">{quiz_btn}{start_btn}</div>
 <p class="home-search">Search {n_pages} pages and {n_terms} terms with the search box, or press <kbd>Ctrl</kbd> <kbd>K</kbd> (<kbd>⌘</kbd> <kbd>K</kbd> on a Mac).</p>
 </section>
-<h2 class="home-h">Chapters</h2>
+<h2 class="home-h" id="chapters">Chapters</h2>
 <div class="ch-grid">{''.join(cards)}</div>
-<h2 class="home-h">Study tools for Ch. {first}</h2>
-<div class="quick-grid">{''.join(quick)}</div>
+<h2 class="home-h" id="study-tools">Study tools</h2>
+{''.join(tools)}
 <p class="home-note">Textbook figures aren't reproduced here; each page names the figure and page to look at in the book. Lines marked <em>general knowledge</em> come from outside the textbook. These are study notes, not medical advice.</p>
 </div>"""
 
@@ -434,7 +511,9 @@ def main():
             c["page"] = (pages[pg][0] + "/" + pg) if pg in pages else None
             del c["see"]
             if c["term"] in QUIZ_ALIASES:
-                c["aka"] = QUIZ_ALIASES[c["term"]]
+                c["aka"] = c["aka"] + QUIZ_ALIASES[c["term"]]
+            if not c["aka"]:
+                del c["aka"]
         decks[ch] = cards
         deck_js = json.dumps(cards, ensure_ascii=False).replace("</", "<\\/")
         quiz = QUIZ_TEMPLATE.read_text(encoding="utf-8").replace("__CH__", str(ch)).replace("__CARDS__", deck_js)

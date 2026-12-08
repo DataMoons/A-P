@@ -37,7 +37,7 @@ Somatic motor fibers that serve skeletal muscle form neuromuscular junctions. Ea
 Because ACh opens ion channels directly, somatic responses are fast, unlike autonomic endings, whose transmitters work through second messengers (see [[somatic-vs-autonomic-motor-endings]]).
 
 ## Location & relationships
-On every skeletal muscle fiber, at the end of a somatic motor axon from a lower motor neuron in the ventral horn (see upper vs lower motor neurons).
+On every skeletal muscle fiber, at the end of a somatic motor axon from a lower motor neuron in the ventral horn (see [[upper-vs-lower-motor-neurons]]).
 - One kind of [[motor-endings]]; compared with autonomic endings in [[somatic-vs-autonomic-motor-endings]]
 - The effector step of a somatic [[reflex-arc]]
 - Both α motor neurons (to extrafusal fibers) and γ motor neurons (to the contractile ends of a [[muscle-spindle]]) end on muscle fibers; the source doesn't describe the γ endings' structure
@@ -70,9 +70,6 @@ Converts a motor nerve impulse into a skeletal muscle action potential and contr
 - The sources cover the neuromuscular junction only briefly (p. 517); the detailed figure and muscle-contraction coupling are in Chapter 9, which isn't in the wiki's sources.
 - The sources name no disorders or drugs that act at the neuromuscular junction, so the page has no clinical section.
 
-## Textbook pages
-- Ch. 13: p. 517; p. 528
-
 ## Related pages
 - [[motor-control-levels]]
 - [[motor-endings]]
@@ -80,3 +77,6 @@ Converts a motor nerve impulse into a skeletal muscle action potential and contr
 - [[peripheral-nervous-system]]
 - [[reflex-arc]]
 - [[somatic-vs-autonomic-motor-endings]]
+- [[upper-vs-lower-motor-neurons]]
+- [[ans-neurotransmitters-and-receptors]]
+- [[nicotinic-vs-muscarinic-receptors]]

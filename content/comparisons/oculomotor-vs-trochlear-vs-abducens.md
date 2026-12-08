@@ -40,8 +40,10 @@ Which way does the eye drift at rest? Turned **out** → III is lost, so the mus
 > [!question]- Eye at rest turned laterally, with a drooping eyelid. Which nerve?
 > Oculomotor (III).
 
-## Textbook pages
-- Ch. 13: pp. 499, 501, 503
-
 ## Related pages
 - [[cranial-nerves]]
+- [[midbrain]]
+- [[pons]]
+- [[equilibrium-pathway]]
+- [[extrinsic-eye-muscles]]
+- [[semicircular-canals]]

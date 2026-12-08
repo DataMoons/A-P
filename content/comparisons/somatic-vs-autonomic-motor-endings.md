@@ -34,9 +34,9 @@ Skeletal muscle and only ACh, acting directly → somatic. Beads (varicosities),
 > [!question]- Which motor endings form specialized neuromuscular junctions?
 > Somatic endings on skeletal muscle.
 
-## Textbook pages
-- Ch. 13: p. 517
-
 ## Related pages
 - [[motor-endings]]
 - [[neuromuscular-junction]]
+- [[ans-neurotransmitters-and-receptors]]
+- [[autonomic-nervous-system]]
+- [[somatic-vs-autonomic-nervous-system]]

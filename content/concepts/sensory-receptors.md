@@ -70,11 +70,10 @@ Classify a receptor by asking three questions: **What** does it sense (stimulus)
 > [!question]- Which location class includes the receptors for vision and hearing?
 > Exteroceptors.
 
-## Textbook pages
-- Ch. 13: pp. 490–491, 493
-
 ## Related pages
 - [[a-delta-vs-c-fibers]]
+- [[cerebellum]]
+- [[cerebral-cortex]]
 - [[cranial-nerves]]
 - [[dorsal-root-ganglion]]
 - [[general-sensory-receptors]]
@@ -82,6 +81,22 @@ Classify a receptor by asking three questions: **What** does it sense (stimulus)
 - [[pain]]
 - [[peripheral-nervous-system]]
 - [[phasic-vs-tonic-receptors]]
+- [[primary-somatosensory-cortex]]
 - [[reflex-arc]]
 - [[sensory-processing]]
+- [[spinal-cord-pathways]]
 - [[tendon-organ]]
+- [[ear]]
+- [[eye]]
+- [[hearing]]
+- [[olfactory-epithelium]]
+- [[photoreceptors]]
+- [[phototransduction]]
+- [[retina]]
+- [[semicircular-canals]]
+- [[smell]]
+- [[spiral-organ]]
+- [[taste]]
+- [[taste-buds]]
+- [[vestibule]]
+- [[hair-cells]]

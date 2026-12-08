@@ -47,7 +47,7 @@ They leave the vertebral column through the intervertebral foramina and supply t
 - Skin areas they serve: [[dermatomes]]
 - Side-by-side: [[roots-vs-rami]]
 - Head nerves instead: [[cranial-nerves]]
-- Chapter 12 (CNS) links: spinal cord, spinal cord gray and white matter
+- Chapter 12 (CNS) links: [[spinal-cord]], [[spinal-cord-gray-and-white-matter]]
 - Own pages: [[dorsal-root-ganglion]]
 
 ## Function
@@ -87,11 +87,7 @@ Breakfast at 8, lunch at 12, dinner at 5, bed at 5, and 1 midnight snack: 8 cerv
 > T₂–T₁₂, which become the intercostal nerves.
 
 ## Open questions
-- **Conflict between chapters:** Ch. 13 says rami communicantes attach to the thoracic ventral rami. Ch. 14 says white rami communicantes are found only at T₁–L₂, while gray rami communicantes leave sympathetic trunk ganglia at every level, cervical through sacral (pp. 539, 541; see sympathetic trunk). Ch. 13 may be simplifying. Both claims kept.
-
-## Textbook pages
-- Ch. 13: pp. 507–509, 515
-- Ch. 12: p. 472
+- **Conflict between chapters:** Ch. 13 says rami communicantes attach to the thoracic ventral rami. Ch. 14 says white rami communicantes are found only at T₁–L₂, while gray rami communicantes leave sympathetic trunk ganglia at every level, cervical through sacral (pp. 539, 541; see [[sympathetic-trunk]]). Ch. 13 may be simplifying. Both claims kept.
 
 ## Related pages
 - [[axillary-nerve]]
@@ -110,5 +106,10 @@ Breakfast at 8, lunch at 12, dinner at 5, bed at 5, and 1 midnight snack: 8 cerv
 - [[radial-nerve]]
 - [[roots-vs-rami]]
 - [[sciatic-nerve]]
+- [[spinal-cord]]
+- [[spinal-cord-gray-and-white-matter]]
 - [[tibial-nerve]]
 - [[ulnar-nerve]]
+- [[autonomic-nervous-system]]
+- [[sympathetic-division]]
+- [[sympathetic-trunk]]

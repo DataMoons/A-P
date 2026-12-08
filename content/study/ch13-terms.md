@@ -13,7 +13,7 @@ Every term on the Ch. 13 term list, defined in a line. Quiz yourself on them wit
 - **Stimuli**: Changes in the environment that sensory receptors respond to ([[peripheral-nervous-system|more]])
 - **Mechanoreceptors**: Receptors for mechanical force: touch, pressure (including blood pressure), vibration, and stretch ([[peripheral-nervous-system|more]])
 - **Thermoreceptors**: Receptors sensitive to temperature changes ([[peripheral-nervous-system|more]])
-- **Photoreceptors**: Receptors that respond to light; found in the retina of the eye ([[peripheral-nervous-system|more]])
+- **Photoreceptors**: Receptors that respond to light; found in the retina of the eye ([[photoreceptors|more]])
 - **Chemoreceptors**: Receptors that respond to chemicals in solution, such as molecules tasted or smelled and changes in blood chemistry ([[peripheral-nervous-system|more]])
 - **Nociceptors**: Receptors for potentially damaging stimuli (extreme heat or cold, excessive pressure, inflammatory chemicals) that result in pain ([[peripheral-nervous-system|more]])
 - **Exteroceptors**: Receptors sensitive to stimuli outside the body; mostly near the body surface; include special-sense receptors ([[peripheral-nervous-system|more]])

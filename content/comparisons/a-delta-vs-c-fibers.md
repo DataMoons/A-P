@@ -33,9 +33,6 @@ Myelin means speed: the myelinated A delta fibers carry the *first, sharp* pain,
 > [!question]- Which fiber carries the burning pain you feel a few seconds after a cut?
 > C fibers.
 
-## Textbook pages
-- Ch. 13: pp. 491, 495
-
 ## Related pages
 - [[general-sensory-receptors]]
 - [[pain]]

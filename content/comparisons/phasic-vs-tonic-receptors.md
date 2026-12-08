@@ -34,9 +34,6 @@ Ask: "Would it be dangerous to stop noticing this?" If yes, like pain or where y
 > [!question]- Why are pain receptors tonic?
 > Pain is protective, so it needs to keep signaling for as long as the damaging stimulus lasts.
 
-## Textbook pages
-- Ch. 13: p. 494
-
 ## Related pages
 - [[general-sensory-receptors]]
 - [[muscle-spindle]]

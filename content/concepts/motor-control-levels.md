@@ -38,7 +38,7 @@ When you move your fingers, the cortex essentially says "I want to do this," and
 - The segmental level includes the spinal reflexes: [[reflex-arc]], [[spinal-reflexes]]
 - Commands reach effectors through [[motor-endings]]
 - Brain pathways were covered in the CNS unit (Ch. 12)
-- Chapter 12 (CNS) links: cerebral cortex, basal nuclei, cerebellum, brain stem, and the descending tracts in spinal cord pathways
+- Chapter 12 (CNS) links: [[cerebral-cortex]], [[basal-nuclei]], [[cerebellum]], [[brain-stem]], and the descending tracts in [[spinal-cord-pathways]]
 
 ## Function
 Organizes movement from automatic reflexes up to planned, coordinated actions.
@@ -66,12 +66,21 @@ Upper motor neuron damage at the projection level (as in stroke) reduces the bra
 > [!question]- Which pathways do upper motor neurons of the motor cortex start?
 > The direct (pyramidal) pathways.
 
-## Textbook pages
-- Ch. 13: pp. 517–519; p. 528
-
 ## Related pages
+- [[basal-nuclei]]
+- [[brain-stem]]
+- [[cerebellum]]
+- [[cerebral-cortex]]
+- [[midbrain]]
 - [[motor-endings]]
 - [[muscle-spindle]]
 - [[neuromuscular-junction]]
+- [[pons]]
+- [[primary-motor-cortex]]
 - [[reflex-arc]]
+- [[reticular-formation]]
+- [[spinal-cord-pathways]]
 - [[spinal-reflexes]]
+- [[substantia-nigra]]
+- [[equilibrium-pathway]]
+- [[ans-control-levels]]

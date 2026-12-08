@@ -59,12 +59,12 @@ Turn a nerve impulse into a muscle contraction or gland secretion.
 > [!question]- Why are visceral motor responses slower than somatic ones?
 > Autonomic neurotransmitters act indirectly through second messengers instead of directly opening ion channels.
 
-## Textbook pages
-- Ch. 13: p. 517; p. 528
-
 ## Related pages
 - [[motor-control-levels]]
 - [[neuromuscular-junction]]
 - [[peripheral-nervous-system]]
 - [[reflex-arc]]
 - [[somatic-vs-autonomic-motor-endings]]
+- [[spinal-cord-gray-and-white-matter]]
+- [[ans-neurotransmitters-and-receptors]]
+- [[autonomic-nervous-system]]

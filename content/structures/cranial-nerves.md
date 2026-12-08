@@ -82,7 +82,7 @@ Figure 13.6a shows them from the ventral side. I and II attach to the forebrain;
 - Part of the [[peripheral-nervous-system]]; built like other [[nerves]]
 - Eye movement nerves side by side: [[oculomotor-vs-trochlear-vs-abducens]]
 - Taste is shared by VII, IX, and X; chemoreceptors and baroreceptors connect to [[sensory-receptors]]
-- Chapter 12 (CNS) links: brain stem (where the cranial nerve nuclei sit), cerebral cortex (visual and olfactory cortex)
+- Chapter 12 (CNS) links: [[brain-stem]] (where the cranial nerve nuclei sit), [[cerebral-cortex]] (visual and olfactory cortex)
 - Own pages: [[optic-nerve]], [[vagus-nerve]]
 
 ## Function
@@ -95,9 +95,9 @@ Special senses of the head, general sensation of the face, movement of the eyes,
 
 ## Figures in the textbook
 - See textbook Figure 13.6, p. 499: where each cranial nerve leaves the brain, and the function summary table.
-- See textbook Trigeminal nerve, p. 502: the three divisions, their skin areas, and the chewing-muscle branches.
-- See textbook: Facial nerve branches hand trick and the vestibulocochlear nerve (p. 504).
-- See textbook: Glossopharyngeal and vagus nerves (p. 505), including the vagus's path to the thorax and abdomen.
+- See textbook p. 502 (trigeminal nerve): the three divisions, their skin areas, and the chewing-muscle branches.
+- See textbook p. 504: facial nerve branches hand trick and the vestibulocochlear nerve.
+- See textbook p. 505: glossopharyngeal and vagus nerves, including the vagus's path to the thorax and abdomen.
 
 ## Clinical connection
 - **Trigeminal neuralgia (tic douloureux):** inflamed trigeminal nerve → brief, extreme stabbing facial pain, possibly many times a day, triggered by things like brushing teeth or a breeze. Thought to be caused by an artery or vein loop pressing on the nerve near the brain stem. Treatment per the source: several drugs; in severe cases, traditional or gamma knife surgery to move the vessel or destroy the nerve, which leaves that side of the face numb (Textbook, pp. 497–506).
@@ -143,16 +143,46 @@ Special senses of the head, general sensation of the face, movement of the eyes,
 > [!question]- A tongue deviates to the left when stuck out. Which side is damaged?
 > The left hypoglossal nerve; the tongue points toward the injured side.
 
-## Textbook pages
-- Ch. 13: pp. 498–506; p. 507
-
 ## Related pages
+- [[brain-regions-functions]]
+- [[brain-stem]]
+- [[cerebral-cortex]]
 - [[dermatomes]]
+- [[insula]]
+- [[medulla-oblongata]]
+- [[midbrain]]
 - [[nerves]]
+- [[occipital-lobe]]
 - [[oculomotor-vs-trochlear-vs-abducens]]
 - [[peripheral-nervous-system]]
 - [[pns-clinical-terms]]
+- [[pons]]
 - [[sensory-receptors]]
+- [[spinal-cord-pathways]]
 - [[spinal-nerves]]
+- [[temporal-lobe]]
+- [[accessory-eye-structures]]
+- [[cochlea]]
+- [[ear]]
+- [[equilibrium-pathway]]
+- [[extrinsic-eye-muscles]]
+- [[eye]]
+- [[hearing]]
+- [[inner-ear]]
+- [[iris]]
+- [[lacrimal-apparatus]]
+- [[olfactory-epithelium]]
+- [[retina]]
+- [[semicircular-canals]]
+- [[smell]]
+- [[special-senses-clinical-terms]]
+- [[spiral-organ]]
+- [[taste]]
+- [[vestibule]]
+- [[visual-pathway]]
+- [[ans-clinical-terms]]
+- [[autonomic-nervous-system]]
+- [[parasympathetic-division]]
+- [[olfactory-bulb]]
 - [[optic-nerve]]
 - [[vagus-nerve]]

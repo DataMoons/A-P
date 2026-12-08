@@ -48,7 +48,7 @@ Stimulus strength, duration, and pattern are coded in **impulse frequency**: a s
 ## Location & relationships
 From receptors in the skin, muscles, and joints, through the spinal cord and brain stem, to the thalamus and somatosensory cortex.
 - Related: [[sensory-receptors]], [[general-sensory-receptors]], [[phasic-vs-tonic-receptors]], [[pain]]
-- Chapter 12 (CNS) links: the ascending tracts in spinal cord pathways, the thalamic relay in diencephalon, filtering by the reticular formation, and the sensory areas of the cerebral cortex
+- Chapter 12 (CNS) links: the ascending tracts in [[spinal-cord-pathways]], the thalamic relay in [[diencephalon]], filtering by the [[reticular-formation]], and the sensory areas of the [[cerebral-cortex]]
 
 ## Function
 Turns raw changes in and around the body into meaningful perceptions that guide how you respond.
@@ -74,12 +74,19 @@ Turns raw changes in and around the body into meaningful perceptions that guide 
 > [!question]- Why do you "see" light when you press on your closed eye?
 > Labeled lines and projection: the brain reads any activity from photoreceptors as light, felt in the place the cortex maps it to.
 
-## Textbook pages
-- Ch. 13: pp. 493–495
-
 ## Related pages
+- [[cerebral-cortex]]
+- [[diencephalon]]
 - [[general-sensory-receptors]]
+- [[insula]]
+- [[occipital-lobe]]
 - [[pain]]
+- [[parietal-lobe]]
 - [[peripheral-nervous-system]]
 - [[phasic-vs-tonic-receptors]]
+- [[primary-somatosensory-cortex]]
+- [[reticular-formation]]
 - [[sensory-receptors]]
+- [[spinal-cord-pathways]]
+- [[thalamus]]
+- [[visual-processing]]

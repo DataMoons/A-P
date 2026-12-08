@@ -57,9 +57,6 @@ Motor to the deltoid and teres minor; sensory from the skin of the shoulder regi
 ## Open questions
 - The sources give no clinical example of axillary nerve injury or a sign that tests it. Add a source if needed.
 
-## Textbook pages
-- Ch. 13: pp. 510–512; p. 517
-
 ## Related pages
 - [[dermatomes]]
 - [[median-nerve]]

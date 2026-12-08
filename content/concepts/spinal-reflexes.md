@@ -28,7 +28,7 @@ Spinal reflexes are automatic responses wired through the spinal cord: the knee 
 - **Reciprocal activation**: the antagonist is activated during a tendon reflex
 
 ## Precise explanation
-Many spinal reflexes work even if the brain is destroyed, as long as the cord works, but continuous facilitating signals from the brain are needed for normal reflexes. Right after the cord is cut, spinal shock depresses all cord functions (Ch. 12 adds that all reflex activity below the injury stops, and function that doesn't return within 48 hours usually won't; see spinal cord injuries).
+Many spinal reflexes work even if the brain is destroyed, as long as the cord works, but continuous facilitating signals from the brain are needed for normal reflexes. Right after the cord is cut, spinal shock depresses all cord functions (Ch. 12 adds that all reflex activity below the injury stops, and function that doesn't return within 48 hours usually won't; see [[spinal-cord-injuries]]).
 
 **Muscle spindles:** the intrafusal fibers' centers can't contract and are the receptive part; their ends contain actin and myosin and are served by γ efferent fibers. A spindle fires faster when stretched, either externally (a load or antagonists lengthen the whole muscle) or internally (γ neurons contract the spindle ends). During contraction, α–γ coactivation keeps the spindle from going slack, so the brain keeps getting length information. The brain raises γ output for fast, difficult movements and balance, and suppresses the stretch reflex to allow a big range of motion (winding up a pitch).
 
@@ -52,7 +52,7 @@ Many spinal reflexes work even if the brain is destroyed, as long as the cord wo
 - Spindles and tendon organs are proprioceptors: [[general-sensory-receptors]]
 - Side by side: [[stretch-vs-tendon-reflex]], [[plantar-reflex-vs-babinski-sign]]
 - Patellar reflex segments match the femoral nerve's rami: [[nerve-plexuses]]
-- Chapter 12 (CNS) links: spinal shock in spinal cord injuries
+- Chapter 12 (CNS) links: spinal shock in [[spinal-cord-injuries]]
 
 ## Function
 Maintain muscle tone and posture, protect muscles and tendons, pull away from harm while keeping balance, and give clinicians a window into nervous system health.
@@ -105,10 +105,8 @@ Exaggerated, distorted, or absent reflexes point to problems in specific nervous
 > [!question]- Why would stretch reflexes be hyperactive after a stroke?
 > Corticospinal tract damage reduces the brain's inhibition of spinal motor neurons.
 
-## Textbook pages
-- Ch. 13: pp. 520–526; p. 528
-
 ## Related pages
+- [[cerebellum]]
 - [[femoral-nerve]]
 - [[general-sensory-receptors]]
 - [[motor-control-levels]]
@@ -118,6 +116,9 @@ Exaggerated, distorted, or absent reflexes point to problems in specific nervous
 - [[plantar-reflex-vs-babinski-sign]]
 - [[pns-clinical-terms]]
 - [[reflex-arc]]
+- [[spinal-cord]]
+- [[spinal-cord-injuries]]
 - [[stretch-vs-tendon-reflex]]
 - [[tendon-organ]]
 - [[tibial-nerve]]
+- [[visceral-reflexes]]
