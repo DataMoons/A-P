@@ -291,6 +291,86 @@ def card_page(card, published):
     return card["see"][0] if card["see"] else None
 
 
+def esc(t):
+    return t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
+
+
+def chapter_heading(ch):
+    return f"Chapter {ch}: {CHAPTER_NAMES.get(ch, '')}".rstrip(": ")
+
+
+def heading_id(ch):
+    """The anchor Quartz gives the chapter's heading (github-slugger rules)."""
+    return re.sub(r"[^a-z0-9 -]", "", chapter_heading(ch).lower()).replace(" ", "-")
+
+
+def home_page(by_chapter, decks, extra_pages):
+    live = sorted(by_chapter)
+    first = live[0] if live else None
+    n_pages = sum(len(v) for f in by_chapter.values() for v in f.values())
+    n_terms = sum(len(d) for d in decks.values())
+
+    cards = []
+    for ch in sorted(set(CHAPTER_NAMES) | set(live)):
+        name = esc(CHAPTER_NAMES.get(ch, ""))
+        if ch in by_chapter:
+            pages = sum(len(v) for v in by_chapter[ch].values())
+            terms = f" · {len(decks[ch])} quiz terms" if ch in decks else ""
+            cards.append(
+                f'<a class="ch-card live" href="#{heading_id(ch)}">'
+                f'<span class="ch-num">Chapter {ch}</span><strong>{name}</strong>'
+                f'<span class="ch-meta">{pages} pages{terms}</span></a>')
+        else:
+            cards.append(
+                f'<div class="ch-card soon" aria-disabled="true">'
+                f'<span class="ch-num">Chapter {ch}</span><strong>{name}</strong>'
+                f'<span class="ch-meta">Coming soon</span></div>')
+
+    quick = []
+    if first is not None:
+        labels = [
+            (f"ch{first}-terms", "Term list", "Every term, defined in a line"),
+            (f"ch{first}-study-questions", "Review questions", "Try first, then open the answer"),
+            (f"ch{first}-objectives", "Learning goals", "The chapter in short answers"),
+            (f"ch{first}-video-outline", "Lecture outline", "Follows the lecture video"),
+        ]
+        for slug, label, sub in labels:
+            if slug in extra_pages:
+                quick.append(f'<a class="quick" href="./study/{slug}"><strong>{label}</strong><span>{sub}</span></a>')
+
+    quiz_btn = (f'<a class="btn primary" href="static/quiz/ch{first}.html" data-router-ignore>Quiz me on Ch. {first}</a>'
+                if first in decks else "")
+    start_btn = ('<a class="btn" href="./structures/peripheral-nervous-system">Start reading</a>'
+                 if "peripheral-nervous-system" in {s for f in by_chapter.values() for v in f.values() for _, s in v} else "")
+
+    html = f"""<div class="home">
+<section class="home-hero">
+<p class="home-lede">Plain-language study pages for college Anatomy &amp; Physiology, written from the textbook and linked together. Each fact cites the textbook page it comes from.</p>
+<div class="home-actions">{quiz_btn}{start_btn}</div>
+<p class="home-search">Search {n_pages} pages and {n_terms} terms with the search box, or press <kbd>Ctrl</kbd> <kbd>K</kbd> (<kbd>⌘</kbd> <kbd>K</kbd> on a Mac).</p>
+</section>
+<h2 class="home-h">Chapters</h2>
+<div class="ch-grid">{''.join(cards)}</div>
+<h2 class="home-h">Study tools for Ch. {first}</h2>
+<div class="quick-grid">{''.join(quick)}</div>
+<p class="home-note">Textbook figures aren't reproduced here; each page names the figure and page to look at in the book. Lines marked <em>general knowledge</em> come from outside the textbook. These are study notes, not medical advice.</p>
+</div>"""
+
+    lines = ["---", "title: A&P Study Wiki", "---", "", html, ""]
+    for ch in live:
+        lines.append(f"## {chapter_heading(ch)}")
+        lines.append("")
+        for folder in PAGE_FOLDERS:
+            items = sorted(by_chapter[ch].get(folder, []))
+            if not items:
+                continue
+            lines.append(f"**{FOLDER_NAMES[folder]}**")
+            lines.append("")
+            lines += [f"- [[{slug}|{title}]]" for title, slug in items]
+            lines.append("")
+    return lines
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("wiki", type=Path, help="path to the vault's wiki/ folder")
@@ -375,40 +455,9 @@ def main():
         dest.write_text("\n".join(g) + "\n", encoding="utf-8")
         extra_pages.setdefault(f"ch{ch}-terms", dest)
 
-    # 4. Home page.
-    lines = [
-        "---",
-        "title: A&P study wiki",
-        "---",
-        "",
-        "Study pages for college Anatomy & Physiology, written in plain language and linked together. "
-        "Facts cite textbook page numbers (Marieb & Hoehn, *Human Anatomy & Physiology*). "
-        "Textbook figures aren't reproduced here; each page points to the figure and page to look at in the book.",
-        "",
-        "Pages are study notes, not medical advice. Lines marked *general knowledge* come from outside the textbook.",
-        "",
-    ]
-    for ch in sorted(by_chapter):
-        lines.append(f"## Chapter {ch}: {CHAPTER_NAMES.get(ch, '')}".rstrip(": "))
-        lines.append("")
-        study = sorted(s for s in extra_pages if s.startswith(f"ch{ch}-"))
-        if study or ch in decks:
-            lines.append("**Study tools**")
-            lines.append("")
-            if ch in decks:
-                # data-router-ignore: load the quiz as a full page so its script runs.
-                lines.append(f'- <a href="static/quiz/ch{ch}.html" data-router-ignore>Quiz: Ch. {ch} terms</a> ({len(decks[ch])} terms)')
-            for s in study:
-                lines.append(f"- [[{s}|{page_title(extra_pages[s])}]]")
-            lines.append("")
-        for folder in PAGE_FOLDERS:
-            items = sorted(by_chapter[ch].get(folder, []))
-            if not items:
-                continue
-            lines.append(f"**{FOLDER_NAMES[folder]}**")
-            lines.append("")
-            lines += [f"- [[{slug}|{title}]]" for title, slug in items]
-            lines.append("")
+    # 4. Home page: a landing section (raw HTML styled by quartz/styles/custom.scss),
+    # then the full page list for each published chapter.
+    lines = home_page(by_chapter, decks, extra_pages)
     (CONTENT / "index.md").write_text("\n".join(lines), encoding="utf-8")
     for folder, name in {**FOLDER_NAMES, "study": "Study tools"}.items():
         if (CONTENT / folder).exists():

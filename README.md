@@ -12,6 +12,7 @@ The public study site built from the A&P Obsidian vault, with [Quartz](https://q
 | `scripts/quiz-template.html` | The quiz page; the build fills in each chapter's terms. |
 | `quartz/static/quiz/` | Generated quiz pages (served at `/static/quiz/chNN`). |
 | `quartz.config.yaml` | Quartz settings (extends Quartz's defaults). |
+| `quartz/styles/custom.scss` | Styles for the home page. |
 | `.github/workflows/deploy.yml` | Builds on every PR; deploys to GitHub Pages from `main` once Pages is turned on. |
 
 ## What the copy script publishes and leaves out
