@@ -18,6 +18,7 @@ The public study site built from the A&P Obsidian vault, with [Quartz](https://q
 ## What the copy script publishes and leaves out
 
 - **Published:** concept, structure, and comparison pages whose `chapter:` is listed; a term list and quiz built from the chapter's flashcards (term names with definitions written for the wiki); the pages in `site-extra/`.
+- **Never published:** the condensed textbook chapters in `chapters/` and any page with `private: true`, even if it has a `chapter:` property.
 - **Left out:** source notes (`sources/`, `src-*`), the vault's `study/` pages (they quote instructor materials), every embedded file (scanned textbook figures), and vault bookkeeping (`checked`, `sources`, review notes).
 - **Rewritten:** `(from: [[src-ch13-p497-506]])` becomes `(Textbook, pp. 497–506)`; each **Diagrams** entry becomes a pointer such as "See textbook Figure 13.5, p. 498"; links to unpublished pages become plain text.
 
