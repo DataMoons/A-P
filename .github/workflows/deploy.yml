@@ -1,0 +1,44 @@
+name: Build and deploy the study site
+
+# Builds the site from content/ with the Quartz GitHub Action.
+# Pull requests only build (a check that the site still compiles).
+# Pushes to main also deploy to GitHub Pages, but only once the repository
+# variable PAGES_ENABLED is set to "true" (Settings → Secrets and variables →
+# Actions → Variables). Until then nothing is published.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # full history, for page dates
+      - uses: quartz-community/action@v1
+        with:
+          upload-pages-artifact: ${{ github.event_name != 'pull_request' && vars.PAGES_ENABLED == 'true' }}
+
+  deploy:
+    needs: build
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.PAGES_ENABLED == 'true'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

@@ -1,0 +1,18 @@
+# Quartz configuration for the A&P study site.
+# Starts from Quartz's defaults; only the changes are listed here.
+extends: default
+configuration:
+  pageTitle: A&P Study Wiki
+  enableSPA: true
+  enablePopovers: true
+  locale: en-US
+  baseUrl: datamoons.github.io/a-p
+  analytics: null
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+plugins:
+  # No custom domain: the site lives at datamoons.github.io/a-p.
+  - source: "@quartz-community/cname"
+    enabled: false

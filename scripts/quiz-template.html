@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quiz: Ch. __CH__ terms · A&amp;P Study Wiki</title>
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#faf8f8,#161618);--panel:light-dark(#f0eeee,#1f1f22);--line:light-dark(#e5e5e5,#393639);
+--ink:light-dark(#2b2b2b,#ebebec);--mute:light-dark(#4e4e4e,#d4d4d4);--sub:light-dark(#727272,#7f7f7f);
+--accent:light-dark(#284b63,#7b97aa);--ok:light-dark(#1f7a3d,#6fd08f);--bad:light-dark(#b3261e,#ff8f80);
+--hl:light-dark(rgba(143,159,169,.15),rgba(143,159,169,.15))}
+:root[saved-theme=light]{color-scheme:light}:root[saved-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--accent)}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+main{max-width:760px;margin:0 auto;padding:28px 18px 80px}
+.crumb{font-size:15px;color:var(--sub)}.crumb a{color:var(--sub)}
+h1{font-size:clamp(28px,5vw,38px);line-height:1.15;margin:6px 0 10px}
+.note{color:var(--sub);font-size:14px}
+.qset{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:18px 0 22px;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.qset label{display:flex;flex-direction:column;font-size:14px;color:var(--sub);gap:4px}
+select,input{height:44px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:0 10px;font-size:16px}
+.btn{height:44px;padding:0 18px;border-radius:8px;border:1px solid var(--accent);background:var(--accent);color:var(--bg);cursor:pointer;font-weight:600}
+.btn.ghost{background:transparent;color:var(--accent)}
+.qmeta{display:flex;justify-content:space-between;font-size:14px;color:var(--sub)}
+.meter{height:6px;background:var(--line);border-radius:3px;margin:6px 0 14px;overflow:hidden}.meter i{display:block;height:100%;background:var(--accent)}
+.qcard{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--panel)}
+.k{font-size:14px;color:var(--sub);font-weight:600}
+.prompt{font-size:20px;margin:8px 0 16px;line-height:1.4}
+.opts{display:grid;gap:8px}
+.opt{text-align:left;padding:12px 14px;min-height:48px;border:1px solid var(--line);border-radius:10px;background:var(--bg);cursor:pointer;line-height:1.35}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt.right{border-color:var(--ok);box-shadow:inset 4px 0 var(--ok)}.opt.wrong{border-color:var(--bad);box-shadow:inset 4px 0 var(--bad)}
+.typein{display:flex;flex-wrap:wrap;gap:8px}.typein input{flex:1;min-width:200px}
+.fb{display:none;margin-top:16px;padding:12px 14px;border-radius:10px;background:var(--bg);border:1px solid var(--line)}
+.fb.on{display:block}.fb.ok{border-color:var(--ok)}.fb.no{border-color:var(--bad)}
+.fb b{display:block;margin-bottom:4px}.fb.ok b{color:var(--ok)}.fb.no b{color:var(--bad)}
+.done{text-align:center}.big{font-size:52px;font-weight:700;line-height:1.1}
+.missed{text-align:left;margin:14px 0}.missed li{margin:6px 0}
+.btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:12px}
+</style>
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('saved-theme',t)}catch(e){}</script>
+</head>
+<body>
+<main>
+<div class="crumb"><a href="../../">A&amp;P Study Wiki</a> › Ch. __CH__ › Quiz</div>
+<h1>Quiz: Ch. __CH__ terms</h1>
+<p>Built from the <span id="count"></span> terms on the <a href="../../study/ch__CH__-terms">Ch. __CH__ term list</a>. Each answer links to the page that explains it.</p>
+<div class="qset">
+ <label>Topic<select id="qs"><option value="all">All topics</option></select></label>
+ <label>Question type<select id="qm"><option value="mixed">Mixed</option><option value="mc">Multiple choice</option><option value="type">Type the term</option></select></label>
+ <label>Length<select id="qn"><option>10</option><option>20</option><option value="999">All</option></select></label>
+ <button class="btn" id="qgo">Start</button>
+</div>
+<div id="qa" aria-live="polite"></div>
+<p class="note" id="best"></p>
+</main>
+<script>
+const CH="__CH__";
+const CARDS=__CARDS__;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const SECS=[...new Set(CARDS.map(c=>c.section))];
+const norm=s=>s.toLowerCase().replace(/\(.*?\)/g,'').replace(/[^a-z0-9/ ]/g,' ').replace(/\s+/g,' ').trim();
+const variants=t=>{const v=new Set();const base=t.replace(/\(([^)]*)\)/g,'');v.add(norm(t));v.add(norm(base));
+ (t.match(/\(([^)]*)\)/g)||[]).forEach(x=>v.add(norm(x.slice(1,-1))));norm(base).split('/').forEach(x=>v.add(x.trim()));
+ t.replace(/[()]/g,' ').split(/\s+/).length>1&&v.add(norm(t.replace(/[()]/g,' ')));return[...v].filter(Boolean)};
+const same=(a,b)=>a===b||a.replace(/s$/,'')===b.replace(/s$/,'');
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const link=c=>c.page?`<a href="../../${c.page}">Read the page</a>`:`<a href="../../study/ch${CH}-terms">See the term list</a>`;
+let Q=null;
+$('#count').textContent=CARDS.length;
+$('#qs').insertAdjacentHTML('beforeend',SECS.map(s=>`<option>${esc(s)}</option>`).join(''));
+const pref=store.get('ap-quiz-'+CH,{sec:'all',mode:'mixed',n:10});
+$('#qs').value=SECS.includes(pref.sec)?pref.sec:'all';$('#qm').value=pref.mode;$('#qn').value=String(pref.n);
+$('#qgo').onclick=()=>start();
+function showBest(){const b=store.get('ap-best-'+CH,{});const e=Object.entries(b);
+ $('#best').textContent=e.length?'Best scores in this browser: '+e.map(([k,v])=>`${k} ${v}%`).join(', '):'Your best score for each topic is kept in this browser only.'}
+function start(pool){
+ const sec=$('#qs').value,mode=$('#qm').value,n=+$('#qn').value;store.set('ap-quiz-'+CH,{sec,mode,n});
+ const deck=pool||CARDS.filter(c=>sec==='all'||c.section===sec);
+ Q={items:shuf(deck).slice(0,n).map(c=>({c,kind:mode==='mixed'?(Math.random()<.6?'mc':'type'):mode,dir:Math.random()<.5})),i:0,right:0,missed:[],label:pool?'Missed terms':(sec==='all'?'All topics':sec)};
+ ask()}
+function ask(){
+ const qa=$('#qa');if(Q.i>=Q.items.length)return finish();
+ const it=Q.items[Q.i],c=it.c,pct=Q.i/Q.items.length*100;let body;
+ if(it.kind==='mc'){
+  const sameSec=CARDS.filter(x=>x!==c&&x.section===c.section),other=CARDS.filter(x=>x!==c&&x.section!==c.section);
+  const opts=shuf([c,...shuf(sameSec).concat(shuf(other)).slice(0,3)]);
+  body=`<div class="k">${it.dir?'Which term matches this definition?':'Which definition matches this term?'}</div><div class="prompt">${esc(it.dir?c.def:c.term)}</div><div class="opts">${opts.map(o=>`<button class="opt" data-ok="${o===c?1:0}">${esc(it.dir?o.term:o.def)}</button>`).join('')}</div>`;
+ }else body=`<div class="k">Type the term</div><div class="prompt">${esc(c.def)}</div><form class="typein" id="tf"><input id="ti" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Your answer" aria-label="Your answer"><button class="btn">Check</button><button type="button" class="btn ghost" id="skip">Show me</button></form>`;
+ qa.innerHTML=`<div class="qmeta"><span>Question ${Q.i+1} of ${Q.items.length}</span><span>${Q.right} right</span></div><div class="meter"><i style="width:${pct}%"></i></div><div class="qcard">${body}<div class="fb" id="fb"></div></div>`;
+ if(it.kind==='mc')qa.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{qa.querySelectorAll('.opt').forEach(x=>{x.disabled=true;if(x.dataset.ok==='1')x.classList.add('right')});if(b.dataset.ok!=='1')b.classList.add('wrong');feedback(b.dataset.ok==='1')});
+ else{const ti=$('#ti');ti.focus({preventScroll:true});
+  $('#tf').onsubmit=e=>{e.preventDefault();if(ti.disabled)return;const a=norm(ti.value);if(!a)return;ti.disabled=true;feedback(variants(c.term).some(v=>same(v,a)))};
+  $('#skip').onclick=()=>{if(!ti.disabled){ti.disabled=true;feedback(false)}}}
+}
+function feedback(ok){
+ const c=Q.items[Q.i].c;if(ok)Q.right++;else Q.missed.push(c);
+ const fb=$('#fb');fb.className='fb on '+(ok?'ok':'no');
+ fb.innerHTML=`<b>${ok?'Correct.':'Not quite.'}</b><strong>${esc(c.term)}</strong>: ${esc(c.def)}<br>${link(c)}<div style="margin-top:12px"><button class="btn" id="nx">${Q.i+1<Q.items.length?'Next question':'See score'}</button></div>`;
+ $('#nx').onclick=()=>{Q.i++;ask()};$('#nx').focus({preventScroll:true});
+}
+function finish(){
+ const pct=Math.round(Q.right/Q.items.length*100);const b=store.get('ap-best-'+CH,{});if(!(b[Q.label]>=pct)){b[Q.label]=pct;store.set('ap-best-'+CH,b)}showBest();
+ const m=Q.missed;
+ $('#qa').innerHTML=`<div class="qcard done"><div class="k">Round finished</div><div class="big">${Q.right}/${Q.items.length}</div><p>${pct}% on ${esc(Q.label)}</p>${m.length?`<div class="missed"><b>Review these:</b><ul>${m.map(c=>`<li><strong>${esc(c.term)}</strong>: ${esc(c.def)} · ${link(c)}</li>`).join('')}</ul></div>`:'<p>No misses. Try a longer round or another topic.</p>'}<div class="btns">${m.length?'<button class="btn" id="rm">Retry the ones I missed</button>':''}<button class="btn ghost" id="ra">New round</button></div></div>`;
+ if($('#rm'))$('#rm').onclick=()=>start(m);$('#ra').onclick=()=>start();
+}
+showBest();start();
+</script>
+</body>
+</html>
