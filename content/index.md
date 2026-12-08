@@ -1,20 +1,21 @@
 ---
-title: A&P study wiki
+title: A&P Study Wiki
 ---
 
-Study pages for college Anatomy & Physiology, written in plain language and linked together. Facts cite textbook page numbers (Marieb & Hoehn, *Human Anatomy & Physiology*). Textbook figures aren't reproduced here; each page points to the figure and page to look at in the book.
-
-Pages are study notes, not medical advice. Lines marked *general knowledge* come from outside the textbook.
+<div class="home">
+<section class="home-hero">
+<p class="home-lede">Plain-language study pages for college Anatomy &amp; Physiology, written from the textbook and linked together. Each fact cites the textbook page it comes from.</p>
+<div class="home-actions"><a class="btn primary" href="static/quiz/ch13.html" data-router-ignore>Quiz me on Ch. 13</a><a class="btn" href="./structures/peripheral-nervous-system">Start reading</a></div>
+<p class="home-search">Search 42 pages and 81 terms with the search box, or press <kbd>Ctrl</kbd> <kbd>K</kbd> (<kbd>⌘</kbd> <kbd>K</kbd> on a Mac).</p>
+</section>
+<h2 class="home-h">Chapters</h2>
+<div class="ch-grid"><div class="ch-card soon" aria-disabled="true"><span class="ch-num">Chapter 12</span><strong>Central nervous system</strong><span class="ch-meta">Coming soon</span></div><a class="ch-card live" href="#chapter-13-peripheral-nervous-system-and-reflex-activity"><span class="ch-num">Chapter 13</span><strong>Peripheral nervous system and reflex activity</strong><span class="ch-meta">42 pages · 81 quiz terms</span></a><div class="ch-card soon" aria-disabled="true"><span class="ch-num">Chapter 14</span><strong>Autonomic nervous system</strong><span class="ch-meta">Coming soon</span></div><div class="ch-card soon" aria-disabled="true"><span class="ch-num">Chapter 15</span><strong>Special senses</strong><span class="ch-meta">Coming soon</span></div></div>
+<h2 class="home-h">Study tools for Ch. 13</h2>
+<div class="quick-grid"><a class="quick" href="./study/ch13-terms"><strong>Term list</strong><span>Every term, defined in a line</span></a><a class="quick" href="./study/ch13-study-questions"><strong>Review questions</strong><span>Try first, then open the answer</span></a><a class="quick" href="./study/ch13-objectives"><strong>Learning goals</strong><span>The chapter in short answers</span></a><a class="quick" href="./study/ch13-video-outline"><strong>Lecture outline</strong><span>Follows the lecture video</span></a></div>
+<p class="home-note">Textbook figures aren't reproduced here; each page names the figure and page to look at in the book. Lines marked <em>general knowledge</em> come from outside the textbook. These are study notes, not medical advice.</p>
+</div>
 
 ## Chapter 13: Peripheral nervous system and reflex activity
-
-**Study tools**
-
-- <a href="static/quiz/ch13.html" data-router-ignore>Quiz: Ch. 13 terms</a> (81 terms)
-- [[ch13-objectives|Ch. 13 learning goals, answered]]
-- [[ch13-study-questions|Ch. 13 review questions]]
-- [[ch13-terms|Ch. 13 terms]]
-- [[ch13-video-outline|Ch. 13 lecture video outline]]
 
 **Concepts**
 

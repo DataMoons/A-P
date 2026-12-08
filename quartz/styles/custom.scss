@@ -1,0 +1,129 @@
+@use "./variables.scss" as *;
+
+// Home page landing section (content/index.md).
+.home {
+  margin: 0.5rem 0 2rem;
+}
+
+.home-lede {
+  font-size: 1.2rem;
+  line-height: 1.5;
+  margin: 0 0 1.25rem;
+  max-width: 38em;
+}
+
+.home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+.home .btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 1.2rem;
+  border-radius: 8px;
+  border: 1px solid var(--secondary);
+  color: var(--secondary);
+  background: transparent;
+  font-weight: 600;
+  text-decoration: none;
+  &.primary {
+    background: var(--secondary);
+    color: var(--light);
+  }
+  &:hover {
+    opacity: 0.88;
+  }
+}
+
+.home-search {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--gray);
+  kbd {
+    font-size: 0.8rem;
+    border: 1px solid var(--lightgray);
+    border-radius: 4px;
+    padding: 0 0.35rem;
+    background: var(--light);
+  }
+}
+
+.home-h {
+  margin: 2rem 0 0.75rem;
+}
+
+.ch-grid,
+.quick-grid {
+  display: grid;
+  gap: 0.75rem;
+}
+
+// Four chapters in one row on a desktop, two quick links a row.
+.ch-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 8.5rem), 1fr));
+}
+
+.quick-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+}
+
+.ch-card,
+.quick {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 10px;
+  color: var(--dark);
+  text-decoration: none;
+  background: var(--light);
+  min-width: 0;
+  strong {
+    line-height: 1.3;
+  }
+}
+
+a.ch-card,
+a.quick {
+  background-color: var(--light) !important;
+  &:hover {
+    border-color: var(--secondary);
+  }
+}
+
+.ch-card {
+  .ch-num {
+    font-size: 0.85rem;
+    color: var(--gray);
+  }
+  .ch-meta {
+    font-size: 0.85rem;
+    color: var(--tertiary);
+    margin-top: auto;
+  }
+  &.live {
+    border-left: 4px solid var(--secondary);
+  }
+  &.soon {
+    opacity: 0.6;
+    .ch-meta {
+      color: var(--gray);
+    }
+  }
+}
+
+.quick span {
+  font-size: 0.9rem;
+  color: var(--gray);
+}
+
+.home-note {
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+  color: var(--gray);
+}
