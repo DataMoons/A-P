@@ -1,4 +1,4 @@
-# A&P Study Wiki (site)
+# A&P Wiki (site)
 
 The public study site built from the A&P Obsidian vault, with [Quartz](https://quartz.jzhao.xyz) and its [GitHub Action](https://quartz.jzhao.xyz/github-action). Published chapters so far: **13**.
 
@@ -38,6 +38,6 @@ GitHub Pages on a free account needs the repository to be public. When it is:
 
 1. Settings → Pages → Source: **GitHub Actions**.
 2. Settings → Secrets and variables → Actions → Variables: add `PAGES_ENABLED` = `true`.
-3. Re-run the workflow on `main` (or push). The site appears at <https://datamoons.github.io/a-p>.
+3. Re-run the workflow on `main` (or push). The site appears at <https://datamoons.github.io/A-P/>.
 
 Pages are study notes, not medical advice.

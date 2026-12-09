@@ -2,11 +2,11 @@
 # Starts from Quartz's defaults; only the changes are listed here.
 extends: default
 configuration:
-  pageTitle: A&P Study Wiki
+  pageTitle: A&P Wiki
   enableSPA: true
   enablePopovers: true
   locale: en-US
-  baseUrl: datamoons.github.io/a-p
+  baseUrl: datamoons.github.io/A-P
   analytics: null
   ignorePatterns:
     - private
@@ -16,3 +16,24 @@ plugins:
   # No custom domain: the site lives at datamoons.github.io/a-p.
   - source: "@quartz-community/cname"
     enabled: false
+  # Clicking a folder name opens or closes it (instead of going to the folder page).
+  - source: "@quartz-community/explorer"
+    enabled: true
+    options:
+      folderClickBehavior: collapse
+    layout:
+      position: left
+      priority: 50
+  # Graph: page names show only on hover, at a readable size.
+  - source: "@quartz-community/graph"
+    enabled: true
+    options:
+      localGraph:
+        opacityScale: 0.01
+        fontSize: 0.8
+      globalGraph:
+        opacityScale: 0.01
+        fontSize: 0.8
+    layout:
+      position: right
+      priority: 10

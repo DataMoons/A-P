@@ -56,22 +56,12 @@
   margin: 2rem 0 0.75rem;
 }
 
-.ch-grid,
 .quick-grid {
   display: grid;
   gap: 0.75rem;
-}
-
-// Four chapters in one row on a desktop, two quick links a row.
-.ch-grid {
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 8.5rem), 1fr));
-}
-
-.quick-grid {
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
 }
 
-.ch-card,
 .quick {
   display: flex;
   flex-direction: column;
@@ -88,32 +78,10 @@
   }
 }
 
-a.ch-card,
 a.quick {
   background-color: var(--light) !important;
   &:hover {
     border-color: var(--secondary);
-  }
-}
-
-.ch-card {
-  .ch-num {
-    font-size: 0.85rem;
-    color: var(--gray);
-  }
-  .ch-meta {
-    font-size: 0.85rem;
-    color: var(--tertiary);
-    margin-top: auto;
-  }
-  &.live {
-    border-left: 4px solid var(--secondary);
-  }
-  &.soon {
-    opacity: 0.6;
-    .ch-meta {
-      color: var(--gray);
-    }
   }
 }
 
@@ -135,4 +103,148 @@ a.quick {
 
 a.quick.quiz {
   border-left: 4px solid var(--secondary);
+}
+
+// Home page chapters: one collapsible section each (a <details> "accordion").
+.ch-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.ch-section {
+  border: 1px solid var(--lightgray);
+  border-left: 4px solid var(--secondary);
+  border-radius: 10px;
+  background: var(--light);
+  &.soon {
+    opacity: 0.6;
+    border-left-color: var(--lightgray);
+  }
+  &[open] > .ch-summary .ch-title::after {
+    transform: rotate(90deg);
+  }
+}
+
+.ch-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.2rem 0.75rem;
+  padding: 0.9rem 1.1rem;
+  cursor: pointer;
+  list-style: none;
+  &::-webkit-details-marker {
+    display: none;
+  }
+  .ch-num {
+    flex-basis: 100%;
+    font-size: 0.85rem;
+    color: var(--gray);
+  }
+  .ch-title {
+    font-size: 1.5rem;
+    font-weight: $boldWeight;
+    line-height: 1.25;
+    color: var(--dark);
+    &::after {
+      content: "\203A";
+      display: inline-block;
+      margin-left: 0.5rem;
+      color: var(--secondary);
+      transition: transform 0.15s ease;
+    }
+  }
+  .ch-meta {
+    font-size: 0.9rem;
+    color: var(--tertiary);
+  }
+}
+
+.ch-body {
+  padding: 0 1.1rem 1rem;
+  .home-sub {
+    margin-top: 0.25rem;
+  }
+}
+
+.ch-list {
+  margin-top: 0.75rem;
+  border-top: 1px solid var(--lightgray);
+  padding-top: 0.5rem;
+  & > summary {
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: $semiBoldWeight;
+    color: var(--dark);
+  }
+  .ch-count {
+    font-size: 0.85rem;
+    font-weight: $normalWeight;
+    color: var(--gray);
+  }
+  ul {
+    columns: 2 14rem;
+    column-gap: 1.5rem;
+    margin: 0.5rem 0 0;
+  }
+  li {
+    break-inside: avoid;
+  }
+}
+
+// Narrower windows. Quartz's own tablet layout (800-1200px) moves the graph and
+// backlinks to the bottom of the page and hides the table of contents. Keep
+// three columns down to 1000px with narrower side panels, and a slimmer left
+// panel (with the table of contents shown) below that.
+@media all and (1000px < width <= 1200px) {
+  body .page > #quartz-body {
+    grid-template-columns: 230px minmax(0, 1fr) 230px;
+    grid-template-rows: auto auto auto;
+    grid-template-areas:
+      "grid-sidebar-left grid-header grid-sidebar-right"
+      "grid-sidebar-left grid-center grid-sidebar-right"
+      "grid-sidebar-left grid-footer grid-sidebar-right";
+    & .sidebar {
+      padding: $topSpacing 1rem 2rem 1rem;
+    }
+    & .sidebar.right {
+      position: sticky;
+      height: 100vh;
+      width: auto;
+      flex-direction: column;
+      flex-wrap: nowrap;
+      padding: $topSpacing 1rem 2rem 1rem;
+      & > * {
+        flex: 0 1 auto;
+        max-height: none;
+      }
+      & > .toc {
+        display: flex;
+      }
+    }
+  }
+}
+
+@media all and (800px < width <= 1000px) {
+  body .page > #quartz-body {
+    grid-template-columns: 230px minmax(0, 1fr);
+    & .sidebar.left {
+      padding: $topSpacing 1rem 2rem 1rem;
+    }
+    & .sidebar.right > .toc {
+      display: flex;
+    }
+  }
+}
+
+// Hover previews: skip the breadcrumbs, properties, and date line so the
+// preview opens on the page title and its "In plain language" section.
+.popover-inner {
+  .breadcrumb-container,
+  .note-properties,
+  .content-meta,
+  .tags {
+    display: none;
+  }
 }

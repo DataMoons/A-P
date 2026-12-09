@@ -41,10 +41,10 @@ def is_private(path, fm, wiki):
     return (bool(rel) and rel[0] in PRIVATE_FOLDERS) or str(fm.get("private", "")).strip().lower() in {"true", "yes"}
 FOLDER_NAMES = {"concepts": "Concepts", "structures": "Structures", "comparisons": "Comparisons"}
 CHAPTER_NAMES = {
-    12: "Central nervous system",
-    13: "Peripheral nervous system and reflex activity",
-    14: "Autonomic nervous system",
-    15: "Special senses",
+    12: "Central Nervous System",
+    13: "Peripheral Nervous System and Reflex Activity",
+    14: "Autonomic Nervous System",
+    15: "Special Senses",
 }
 # Frontmatter keys that stay on the site. Everything else (checked, sources, related, ...) is dropped.
 # Other accepted names in the quiz, where the course term list and the textbook differ.
@@ -390,45 +390,32 @@ def esc(t):
     return t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
 
 
-def chapter_heading(ch):
-    return f"Chapter {ch}: {CHAPTER_NAMES.get(ch, '')}".rstrip(": ")
-
-
-def heading_id(ch):
-    """The anchor Quartz gives the chapter's heading (github-slugger rules)."""
-    return re.sub(r"[^a-z0-9 -]", "", chapter_heading(ch).lower()).replace(" ", "-")
-
-
 def home_page(by_chapter, decks, extra_pages):
+    """One collapsible section per chapter: study tools first, then collapsible
+    Concepts, Structures, and Comparisons lists (the order search uses)."""
     live = sorted(by_chapter)
     n_pages = sum(len(v) for f in by_chapter.values() for v in f.values())
     n_terms = sum(len(d) for d in decks.values())
 
-    cards = []
-    for ch in sorted(set(CHAPTER_NAMES) | set(live)):
-        name = esc(CHAPTER_NAMES.get(ch, ""))
-        if ch in by_chapter:
-            pages = sum(len(v) for v in by_chapter[ch].values())
-            terms = f" · {len(decks[ch])} quiz terms" if ch in decks else ""
-            cards.append(
-                f'<a class="ch-card live" href="#{heading_id(ch)}">'
-                f'<span class="ch-num">Chapter {ch}</span><strong>{name}</strong>'
-                f'<span class="ch-meta">{pages} pages{terms}</span></a>')
-        else:
-            cards.append(
-                f'<div class="ch-card soon" aria-disabled="true">'
-                f'<span class="ch-num">Chapter {ch}</span><strong>{name}</strong>'
-                f'<span class="ch-meta">Coming soon</span></div>')
-
-    # Study tools, one block per chapter that has any.
     labels = [
         ("terms", "Term list", "Every term, defined in a line"),
         ("study-questions", "Review questions", "Try first, then open the answer"),
         ("objectives", "Learning goals", "The chapter in short answers"),
         ("video-outline", "Lecture outline", "Follows the lecture video"),
     ]
-    tools = []
-    for ch in live:
+
+    sections = []
+    for ch in sorted(set(CHAPTER_NAMES) | set(live)):
+        name = esc(CHAPTER_NAMES.get(ch, ""))
+        if ch not in by_chapter:
+            sections.append(
+                f'<div class="ch-section soon" aria-disabled="true"><div class="ch-summary">'
+                f'<span class="ch-num">Chapter {ch}</span><span class="ch-title">{name}</span>'
+                f'<span class="ch-meta">Coming soon</span></div></div>')
+            continue
+        pages = sum(len(v) for v in by_chapter[ch].values())
+        terms = f" · {len(decks[ch])} quiz terms" if ch in decks else ""
+        body = []
         quick = []
         if ch in decks:
             quick.append(f'<a class="quick quiz" href="static/quiz/ch{ch}.html" data-router-ignore>'
@@ -438,43 +425,34 @@ def home_page(by_chapter, decks, extra_pages):
             if slug in extra_pages:
                 quick.append(f'<a class="quick" href="./study/{slug}"><strong>{label}</strong><span>{sub}</span></a>')
         if quick:
-            tools.append(f'<h3 class="home-sub">Ch. {ch}: {esc(CHAPTER_NAMES.get(ch, ""))}</h3>'
-                         f'<div class="quick-grid">{"".join(quick)}</div>')
-    no_tools = [ch for ch in live if not any(f"Ch. {ch}:" in t for t in tools)]
-    if no_tools:
-        names = ", ".join(f"Ch. {ch}" for ch in no_tools)
-        tools.append(f'<p class="home-note">{names}: reading pages only, no quiz or review set yet.</p>')
-
-    first_quiz = min(decks) if decks else None
-    quiz_btn = '<a class="btn primary" href="#study-tools">Pick a quiz</a>' if first_quiz is not None else ""
-    start_btn = '<a class="btn" href="#chapters">Browse chapters</a>'
-
-    html = f"""<div class="home">
-<section class="home-hero">
-<p class="home-lede">Plain-language study pages for college Anatomy &amp; Physiology, written from the textbook and linked together. Each fact cites the textbook page it comes from.</p>
-<div class="home-actions">{quiz_btn}{start_btn}</div>
-<p class="home-search">Search {n_pages} pages and {n_terms} terms with the search box, or press <kbd>Ctrl</kbd> <kbd>K</kbd> (<kbd>⌘</kbd> <kbd>K</kbd> on a Mac).</p>
-</section>
-<h2 class="home-h" id="chapters">Chapters</h2>
-<div class="ch-grid">{''.join(cards)}</div>
-<h2 class="home-h" id="study-tools">Study tools</h2>
-{''.join(tools)}
-<p class="home-note">Textbook figures aren't reproduced here; each page names the figure and page to look at in the book. Lines marked <em>general knowledge</em> come from outside the textbook. These are study notes, not medical advice.</p>
-</div>"""
-
-    lines = ["---", "title: A&P Study Wiki", "---", "", html, ""]
-    for ch in live:
-        lines.append(f"## {chapter_heading(ch)}")
-        lines.append("")
+            body.append(f'<h3 class="home-sub">Study tools</h3><div class="quick-grid">{"".join(quick)}</div>')
+        else:
+            body.append('<p class="home-note">Reading pages only, no quiz or review set yet.</p>')
         for folder in PAGE_FOLDERS:
             items = sorted(by_chapter[ch].get(folder, []))
             if not items:
                 continue
-            lines.append(f"**{FOLDER_NAMES[folder]}**")
-            lines.append("")
-            lines += [f"- [[{slug}|{title}]]" for title, slug in items]
-            lines.append("")
-    return lines
+            links = "".join(f'<li><a href="./{folder}/{slug}">{esc(title)}</a></li>' for title, slug in items)
+            body.append(f'<details class="ch-list"><summary>{FOLDER_NAMES[folder]} '
+                        f'<span class="ch-count">{len(items)}</span></summary><ul>{links}</ul></details>')
+        sections.append(
+            f'<details class="ch-section" id="chapter-{ch}"><summary class="ch-summary">'
+            f'<span class="ch-num">Chapter {ch}</span><span class="ch-title">{name}</span>'
+            f'<span class="ch-meta">{pages} pages{terms}</span></summary>'
+            f'<div class="ch-body">{"".join(body)}</div></details>')
+
+    html = (
+        '<div class="home">'
+        '<section class="home-hero">'
+        '<p class="home-lede">Plain-language study pages for college Anatomy &amp; Physiology, written from the textbook and linked together. Each fact cites the textbook page it comes from.</p>'
+        f'<p class="home-search">Open a chapter below for its quiz, review tools, and pages. Search {n_pages} pages and {n_terms} terms with the search box, or press <kbd>Ctrl</kbd> <kbd>K</kbd> (<kbd>⌘</kbd> <kbd>K</kbd> on a Mac).</p>'
+        '</section>'
+        '<h2 class="home-h" id="chapters">Chapters</h2>'
+        f'<div class="ch-sections">{"".join(sections)}</div>'
+        '<p class="home-note">Textbook figures aren\'t reproduced here; each page names the figure and page to look at in the book. Lines marked <em>general knowledge</em> come from outside the textbook. These are study notes, not medical advice.</p>'
+        '</div>')
+
+    return ["---", "title: A&P Wiki", "---", "", html, ""]
 
 
 def main():
