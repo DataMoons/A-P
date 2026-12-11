@@ -193,6 +193,142 @@ a.quick.quiz {
   }
 }
 
+// Search: type straight into the box in the sidebar, with results in a list
+// right under it, instead of a button that opens a full-screen search window.
+// Quartz's search script keeps working as is; only its layout changes here.
+// The results list hangs from the toolbar (search box and icons) on wider
+// screens and spans the whole top bar on phones.
+.sidebar .flex-component:has(> * > .search) {
+  position: relative;
+}
+
+// The old button stays in the page (the search script needs it) but is hidden.
+.sidebar .search > .search-button {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.sidebar .search {
+  max-width: none;
+  width: 100%;
+}
+
+.sidebar .search > .search-container {
+  display: block;
+  position: static;
+  contain: none;
+  width: auto;
+  height: auto;
+  overflow: visible;
+  backdrop-filter: none;
+  background: none;
+
+  > .search-space,
+  > .search-space[data-preview="true"] {
+    position: static;
+    width: auto;
+    margin: 0;
+    display: block;
+  }
+
+  > .search-space > .search-prompt {
+    display: block;
+    position: static;
+  }
+
+  // The search box itself, styled like the old button.
+  > .search-space > .search-prompt > input {
+    height: 2rem;
+    margin: 0;
+    padding: 0 0.6rem 0 2rem;
+    font-size: 1rem;
+    color: var(--dark);
+    background: transparent
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 19.9 19.7' fill='none' stroke='%23999' stroke-width='1.5'%3E%3Cpath stroke-linecap='square' d='M18.5 18.3l-5.4-5.4'/%3E%3Ccircle cx='8' cy='8' r='7'/%3E%3C/svg%3E")
+      no-repeat 0.5rem center / 16px 16px;
+    border: 1px solid var(--lightgray);
+    border-radius: 4px;
+    box-shadow: none;
+    &::placeholder {
+      color: var(--darkgray);
+    }
+    &:focus {
+      border-color: var(--secondary);
+    }
+  }
+
+  // Tag suggestions (when typing #) drop down like the results. The grey
+  // type-ahead text is left out: it can't line up with the smaller box.
+  > .search-space > .search-prompt > .ghost-text {
+    display: none;
+  }
+  > .search-space > .search-prompt > .tag-suggestions {
+    top: calc(100% + 0.4rem);
+  }
+
+  // No side preview panel: the sidebar is too narrow for it.
+  > .search-space > .search-preview {
+    display: none !important;
+  }
+
+  // Results list, just under the box.
+  > .search-space > .search-prompt > .search-layout {
+    position: absolute;
+    top: calc(100% + 0.4rem);
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    height: auto;
+    max-height: min(70vh, 32rem);
+    border-radius: 7px;
+  }
+
+  // Each result shows its title and up to three lines of matching text.
+  > .search-space .result-card > p.card-description,
+  > .search-space[data-preview="true"] .result-card > p.card-description {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    overflow: hidden;
+  }
+}
+
+// Hide the results when the search box is left (tap or click elsewhere). The
+// short delay lets a tap on a result land before the list disappears.
+.sidebar .search:not(:focus-within) .search-layout,
+.sidebar .search:not(:focus-within) .tag-suggestions {
+  visibility: hidden;
+  transition: visibility 0s 0.25s;
+}
+
+@media all and (max-width: 800px) {
+  // On phones the results span the whole top bar.
+  .sidebar .flex-component:has(> * > .search) {
+    position: static;
+  }
+  // Keep the box about as wide as the old button, so the site title fits.
+  .sidebar .search {
+    width: 6.5rem;
+    min-width: 0;
+    flex: 0 0 auto;
+  }
+  .sidebar .search > .search-container > .search-space > .search-prompt > input {
+    width: 100%;
+  }
+  .sidebar .search > .search-container > .search-space > .search-prompt > .search-layout {
+    top: 100%;
+    left: 0.5rem;
+    right: 0.5rem;
+    max-height: 70vh;
+  }
+}
+
 // Narrower windows. Quartz's own tablet layout (800-1200px) moves the graph and
 // backlinks to the bottom of the page and hides the table of contents. Keep
 // three columns down to 1000px with narrower side panels, and a slimmer left
