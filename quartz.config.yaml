@@ -7,7 +7,14 @@ configuration:
   enablePopovers: true
   locale: en-US
   baseUrl: datamoons.github.io/A-P
-  analytics: null
+  # No analytics. This entry only loads quartz/static/graph-halo.js, which puts a
+  # thin outline behind graph labels (see that file). Nothing is tracked: the
+  # script makes no requests. The address must match baseUrl's path (/A-P).
+  analytics:
+    provider: umami
+    host: /A-P/static
+    script: graph-halo.js
+    websiteId: none
   ignorePatterns:
     - private
     - templates
