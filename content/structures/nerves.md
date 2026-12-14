@@ -3,7 +3,7 @@ title: "Nerves and ganglia"
 type: structure
 unit: PNS
 chapter: 13
-updated: 2026-11-19
+updated: 2026-12-13
 tags: [nerves, ganglia]
 ---
 
@@ -78,3 +78,8 @@ Inside out, "End Per Epi": endoneurium (each fiber), perineurium (each bundle), 
 - [[nerve-regeneration]]
 - [[peripheral-nervous-system]]
 - [[spinal-nerves]]
+- [[neurons]]
+- [[myelin-sheath]]
+- [[nervous-tissue-clinical-terms]]
+- [[nervous-system-organization]]
+- [[cns-vs-pns-terminology]]

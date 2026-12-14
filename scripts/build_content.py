@@ -41,6 +41,10 @@ def is_private(path, fm, wiki):
     return (bool(rel) and rel[0] in PRIVATE_FOLDERS) or str(fm.get("private", "")).strip().lower() in {"true", "yes"}
 FOLDER_NAMES = {"concepts": "Concepts", "structures": "Structures", "comparisons": "Comparisons"}
 CHAPTER_NAMES = {
+    1: "The Human Body: An Orientation",
+    2: "Chemistry Comes Alive",
+    3: "Cells: The Living Units",
+    11: "Fundamentals of the Nervous System and Nervous Tissue",
     12: "Central Nervous System",
     13: "Peripheral Nervous System and Reflex Activity",
     14: "Autonomic Nervous System",
@@ -394,7 +398,7 @@ def home_page(by_chapter, decks, extra_pages):
     """One collapsible section per chapter: study tools first, then collapsible
     Concepts, Structures, and Comparisons lists (the order search uses)."""
     live = sorted(by_chapter)
-    n_pages = sum(len(v) for f in by_chapter.values() for v in f.values())
+    n_pages = len({slug for f in by_chapter.values() for v in f.values() for _, slug in v})
     n_terms = sum(len(d) for d in decks.values())
 
     labels = [
@@ -427,7 +431,7 @@ def home_page(by_chapter, decks, extra_pages):
         if quick:
             body.append(f'<h3 class="home-sub">Study tools</h3><div class="quick-grid">{"".join(quick)}</div>')
         else:
-            body.append('<p class="home-note">Reading pages only, no quiz or review set yet.</p>')
+            body.append('<p class="home-note">Reading pages only. There\'s no quiz or review set for this chapter.</p>')
         for folder in PAGE_FOLDERS:
             items = sorted(by_chapter[ch].get(folder, []))
             if not items:
@@ -471,12 +475,14 @@ def main():
             fm = parse_frontmatter(split_frontmatter(p.read_text(encoding="utf-8"))[0])
             if is_private(p, fm, wiki):
                 continue
+            # `chapter:` is one number, or several ("3, 11") for a page shared by chapters.
             try:
-                ch = int(str(fm.get("chapter", "")).strip())
+                chs = [int(c) for c in str(fm.get("chapter", "")).strip().strip("[]\"'").split(",")]
             except ValueError:
                 continue
-            if ch in args.chapters:
-                pages[p.stem] = (folder, p, ch)
+            chs = [c for c in chs if c in args.chapters]
+            if chs:
+                pages[p.stem] = (folder, p, chs)
 
     extra_pages = {p.stem: p for p in EXTRA.rglob("*.md")} if EXTRA.exists() else {}
     published = set(pages) | set(extra_pages) | {"index"}
@@ -496,12 +502,13 @@ def main():
         shutil.rmtree(CONTENT)
     CONTENT.mkdir()
     by_chapter = {}
-    for slug, (folder, path, ch) in pages.items():
+    for slug, (folder, path, chs) in pages.items():
         text, title, _ = render_page(path, published, titles)
         dest = CONTENT / folder / f"{slug}.md"
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(text, encoding="utf-8")
-        by_chapter.setdefault(ch, {}).setdefault(folder, []).append((title, slug))
+        for ch in chs:
+            by_chapter.setdefault(ch, {}).setdefault(folder, []).append((title, slug))
 
     for slug, src in extra_pages.items():
         dest = CONTENT / src.relative_to(EXTRA)
@@ -554,7 +561,7 @@ def main():
         if (CONTENT / folder).exists():
             (CONTENT / folder / "index.md").write_text(f"---\ntitle: {name}\n---\n", encoding="utf-8")
 
-    n = sum(len(v) for f in by_chapter.values() for v in f.values())
+    n = len(pages)
     print(f"Published {n} wiki pages, {len(extra_pages)} study pages, "
           f"{sum(len(d) for d in decks.values())} quiz terms for chapters {args.chapters}.")
 

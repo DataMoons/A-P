@@ -3,7 +3,7 @@ title: "Hippocampus"
 type: structure
 unit: CNS
 chapter: 12
-updated: 2026-11-21
+updated: 2026-12-13
 tags: [brain, limbic-system, memory, clinical]
 ---
 
@@ -80,3 +80,5 @@ The **hippocampus** is one of the cerebral structures of the [[limbic-system]], 
 - [[memory]]
 - [[temporal-lobe]]
 - [[thalamus]]
+- [[postsynaptic-potentials]]
+- [[nervous-tissue-development]]

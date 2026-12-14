@@ -3,7 +3,7 @@ title: "Phototransduction"
 type: concept
 unit: Special senses
 chapter: 15
-updated: 2026-11-30
+updated: 2026-12-13
 tags: [eye, retina, vision, rhodopsin, signaling]
 ---
 
@@ -120,3 +120,4 @@ Turning the energy of a photon into a change in membrane potential, and then int
 - [[visual-pathway]]
 - [[visual-processing]]
 - [[smell]]
+- [[cell-signaling]]

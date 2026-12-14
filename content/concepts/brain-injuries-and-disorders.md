@@ -3,7 +3,7 @@ title: "Brain injuries and disorders"
 type: concept
 unit: CNS
 chapter: 12
-updated: 2026-12-08
+updated: 2026-12-13
 tags: [clinical, brain-injury, stroke, degenerative-disease]
 ---
 
@@ -150,3 +150,4 @@ CVAs are the most common nervous system disorder and the third leading cause of 
 - [[spinal-cord-injuries]]
 - [[substantia-nigra]]
 - [[wernickes-area]]
+- [[conduction-velocity]]

@@ -3,7 +3,7 @@ title: "Spinal cord pathways"
 type: concept
 unit: CNS
 chapter: 12
-updated: 2026-12-01
+updated: 2026-12-13
 tags: [spinal-cord, pathways, tracts, sensory, motor]
 ---
 
@@ -177,3 +177,4 @@ Diffusion tensor MRI shows CNS fiber tracts, artificially colored to show fiber 
 - [[thalamus-vs-hypothalamus]]
 - [[upper-vs-lower-motor-neurons]]
 - [[equilibrium-pathway]]
+- [[cns-vs-pns-terminology]]

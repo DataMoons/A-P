@@ -3,7 +3,7 @@ title: "A delta vs. C fibers (pain fibers)"
 type: comparison
 unit: PNS
 chapter: 13
-updated: 2026-11-19
+updated: 2026-12-13
 tags: [pain, nerve-fibers]
 ---
 
@@ -37,3 +37,4 @@ Myelin means speed: the myelinated A delta fibers carry the *first, sharp* pain,
 - [[general-sensory-receptors]]
 - [[pain]]
 - [[sensory-receptors]]
+- [[conduction-velocity]]

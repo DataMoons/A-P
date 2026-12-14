@@ -3,7 +3,7 @@ title: "PNS clinical terms (Ch. 13)"
 type: concept
 unit: PNS
 chapter: 13
-updated: 2026-12-01
+updated: 2026-12-13
 tags: [clinical, vocabulary]
 ---
 
@@ -72,3 +72,5 @@ The chapter's "Related Clinical Terms" box: words you'll hear on the unit for ne
 - [[spinal-reflexes]]
 - [[special-senses-clinical-terms]]
 - [[ans-clinical-terms]]
+- [[nervous-tissue-clinical-terms]]
+- [[conduction-velocity]]

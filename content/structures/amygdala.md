@@ -3,7 +3,7 @@ title: "Amygdala (amygdaloid body)"
 type: structure
 unit: CNS
 chapter: 12
-updated: 2026-11-21
+updated: 2026-12-13
 tags: [brain, limbic-system, emotion, fear, memory]
 ---
 
@@ -81,3 +81,4 @@ The **amygdaloid body** is a cerebral structure of the [[limbic-system]], descri
 - [[smell]]
 - [[ans-control-levels]]
 - [[olfactory-bulb]]
+- [[drugs-of-abuse-and-reward]]

@@ -3,7 +3,7 @@ title: "CNS development and aging"
 type: concept
 unit: CNS
 chapter: 12
-updated: 2026-12-01
+updated: 2026-12-13
 tags: [development, aging, embryology, clinical]
 ---
 
@@ -149,3 +149,4 @@ Before birth, gender-specific areas appear: for example, certain hypothalamic nu
 - [[ventricles]]
 - [[special-senses-development]]
 - [[ans-disorders-and-development]]
+- [[nervous-tissue-development]]

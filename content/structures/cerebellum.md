@@ -3,7 +3,7 @@ title: "Cerebellum"
 type: structure
 unit: CNS
 chapter: 12
-updated: 2026-11-20
+updated: 2026-12-13
 tags: [brain, cerebellum, coordination, balance, clinical]
 ---
 
@@ -149,3 +149,4 @@ Anatomy, imaging, and patients with cerebellar injuries suggest it also plays a 
 - [[thalamus]]
 - [[ventricles]]
 - [[equilibrium-pathway]]
+- [[multipolar-vs-bipolar-vs-unipolar-neurons]]

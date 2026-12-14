@@ -3,7 +3,7 @@ title: "Spinal reflexes"
 type: concept
 unit: PNS
 chapter: 13
-updated: 2026-12-01
+updated: 2026-12-13
 tags: [reflexes, clinical, proprioceptors]
 ---
 
@@ -122,3 +122,5 @@ Exaggerated, distorted, or absent reflexes point to problems in specific nervous
 - [[tendon-organ]]
 - [[tibial-nerve]]
 - [[visceral-reflexes]]
+- [[neural-integration]]
+- [[serial-vs-parallel-processing]]

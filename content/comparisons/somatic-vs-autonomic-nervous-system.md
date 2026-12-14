@@ -3,7 +3,7 @@ title: "Somatic vs. autonomic nervous system"
 type: comparison
 unit: ANS
 chapter: 14
-updated: 2026-11-30
+updated: 2026-12-13
 tags: [ans, somatic, motor]
 ---
 
@@ -46,3 +46,5 @@ Skeletal muscle, one neuron, always excites → somatic. Organs and glands, two 
 - [[preganglionic-vs-postganglionic-neurons]]
 - [[somatic-vs-autonomic-motor-endings]]
 - [[visceral-reflexes]]
+- [[conduction-velocity]]
+- [[nervous-system-organization]]

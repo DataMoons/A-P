@@ -3,7 +3,7 @@ title: "Retina"
 type: structure
 unit: Special senses
 chapter: 15
-updated: 2026-11-30
+updated: 2026-12-13
 tags: [eye, tunics, retina, photoreceptors, clinical]
 ---
 
@@ -124,3 +124,4 @@ Detects light, converts it to nerve signals, does early processing, and sends th
 - [[special-senses-clinical-terms]]
 - [[special-senses-development]]
 - [[optic-nerve]]
+- [[multipolar-vs-bipolar-vs-unipolar-neurons]]

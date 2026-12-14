@@ -3,7 +3,7 @@ title: "Pain, visceral pain, and referred pain"
 type: concept
 unit: PNS
 chapter: 13
-updated: 2026-11-19
+updated: 2026-12-13
 tags: [sensation, pain, nociception]
 ---
 
@@ -93,3 +93,5 @@ Warns of actual or impending tissue damage and motivates protective action.
 - [[spinal-cord-gray-and-white-matter]]
 - [[spinal-cord-pathways]]
 - [[visceral-reflexes]]
+- [[neurotransmitters]]
+- [[drugs-of-abuse-and-reward]]

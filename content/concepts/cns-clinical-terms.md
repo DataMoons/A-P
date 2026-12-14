@@ -3,7 +3,7 @@ title: "CNS clinical terms (Ch. 12)"
 type: concept
 unit: CNS
 chapter: 12
-updated: 2026-12-01
+updated: 2026-12-13
 tags: [clinical, vocabulary]
 ---
 
@@ -93,3 +93,4 @@ The chapter's "Related Clinical Terms" box: words for brain and spinal cord cond
 - [[spinal-cord-pathways]]
 - [[special-senses-clinical-terms]]
 - [[ans-clinical-terms]]
+- [[nervous-tissue-clinical-terms]]

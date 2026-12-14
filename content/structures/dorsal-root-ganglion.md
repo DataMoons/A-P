@@ -3,7 +3,7 @@ title: "Dorsal root ganglion"
 type: structure
 unit: PNS
 chapter: 13
-updated: 2026-11-21
+updated: 2026-12-13
 tags: [spinal-nerves, ganglia, sensory]
 ---
 
@@ -93,3 +93,8 @@ Houses the cell bodies of the sensory neurons that carry impulses from receptors
 - [[tendon-organ]]
 - [[sympathetic-trunk]]
 - [[visceral-reflexes]]
+- [[neurons]]
+- [[nervous-tissue-clinical-terms]]
+- [[multipolar-vs-bipolar-vs-unipolar-neurons]]
+- [[sensory-vs-motor-neurons-vs-interneurons]]
+- [[cns-vs-pns-terminology]]

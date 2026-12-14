@@ -3,7 +3,7 @@ title: "Taste (gustation)"
 type: concept
 unit: Special senses
 chapter: 15
-updated: 2026-11-30
+updated: 2026-12-13
 tags: [special-senses, taste, chemoreceptors, pathway]
 ---
 
@@ -125,3 +125,4 @@ Growing evidence suggests a possible sixth modality, **long-chain fatty acids**,
 - [[special-senses-clinical-terms]]
 - [[special-senses-development]]
 - [[vagus-nerve]]
+- [[cell-signaling]]

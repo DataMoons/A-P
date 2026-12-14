@@ -3,7 +3,7 @@ title: "ANS neurotransmitters and receptors"
 type: concept
 unit: ANS
 chapter: 14
-updated: 2026-12-08
+updated: 2026-12-13
 tags: [ANS, neurotransmitters, receptors, pharmacology, clinical]
 ---
 
@@ -125,3 +125,7 @@ Drug classes from Table 14.4 (p. 544), all (Textbook, pp. 543–548):
 - [[somatic-vs-autonomic-motor-endings]]
 - [[sympathetic-division]]
 - [[sympathetic-vs-parasympathetic]]
+- [[cell-signaling]]
+- [[synapses]]
+- [[neurotransmitters]]
+- [[neurotransmitter-receptors]]

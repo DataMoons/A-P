@@ -3,7 +3,7 @@ title: "Limbic system"
 type: structure
 unit: CNS
 chapter: 12
-updated: 2026-11-20
+updated: 2026-12-13
 tags: [brain, functional-system, limbic-system, emotion, memory, clinical]
 ---
 
@@ -112,3 +112,4 @@ The limbic system lies on the medial aspect of each cerebral hemisphere and the 
 - [[taste]]
 - [[ans-control-levels]]
 - [[olfactory-bulb]]
+- [[drugs-of-abuse-and-reward]]

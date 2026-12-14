@@ -3,7 +3,7 @@ title: "Autonomic nervous system (ANS)"
 type: structure
 unit: ANS
 chapter: 14
-updated: 2026-11-30
+updated: 2026-12-13
 tags: [ans, autonomic, motor, visceral]
 ---
 
@@ -99,3 +99,4 @@ The ANS is the motor subdivision of the [[peripheral-nervous-system]] that inner
 - [[ciliary-body]]
 - [[iris]]
 - [[vagus-nerve]]
+- [[nervous-system-organization]]

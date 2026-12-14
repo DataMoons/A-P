@@ -3,7 +3,7 @@ title: "ANS clinical terms (Ch. 14)"
 type: concept
 unit: ANS
 chapter: 14
-updated: 2026-12-08
+updated: 2026-12-13
 tags: [clinical, vocabulary, ANS]
 ---
 
@@ -78,3 +78,4 @@ The chapter's "Related Clinical Terms" box: four conditions and procedures tied 
 - [[sympathetic-trunk]]
 - [[visceral-reflexes]]
 - [[vagus-nerve]]
+- [[nervous-tissue-clinical-terms]]

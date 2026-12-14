@@ -3,7 +3,7 @@ title: "Hair cells"
 type: structure
 unit: Special senses
 chapter: 15
-updated: 2026-12-01
+updated: 2026-12-13
 tags: [special-senses, ear, hearing, equilibrium, hair-cells, receptors, clinical]
 ---
 
@@ -132,3 +132,4 @@ The structure and function of crista hair cells are basically the same as those 
 - [[spiral-organ]]
 - [[static-vs-dynamic-equilibrium]]
 - [[vestibule]]
+- [[cilia-and-microvilli]]

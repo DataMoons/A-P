@@ -3,7 +3,7 @@ title: "Cholinergic vs. adrenergic receptors"
 type: comparison
 unit: ANS
 chapter: 14
-updated: 2026-11-30
+updated: 2026-12-13
 tags: [ANS, receptors, neurotransmitters]
 ---
 
@@ -48,3 +48,5 @@ Ask which transmitter: ACh → cholinergic (named for choline); NE or epinephrin
 - [[parasympathetic-division]]
 - [[sympathetic-division]]
 - [[sympathetic-vs-parasympathetic]]
+- [[neurotransmitter-receptors]]
+- [[neurotransmitters]]

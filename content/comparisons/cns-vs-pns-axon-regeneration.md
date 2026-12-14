@@ -3,7 +3,7 @@ title: "CNS vs. PNS axon regeneration"
 type: comparison
 unit: PNS
 chapter: 13
-updated: 2026-11-19
+updated: 2026-12-13
 tags: [nerves, injury]
 ---
 
@@ -44,3 +44,5 @@ Ask which support cell is present: Schwann cells (PNS) help regrowth; oligodendr
 - [[brain-injuries-and-disorders]]
 - [[nerve-regeneration]]
 - [[spinal-cord-injuries]]
+- [[neuroglia]]
+- [[cns-vs-pns-neuroglia]]

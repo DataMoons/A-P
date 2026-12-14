@@ -3,7 +3,7 @@ title: "Preganglionic vs. postganglionic neurons"
 type: comparison
 unit: ANS
 chapter: 14
-updated: 2026-11-30
+updated: 2026-12-13
 tags: [ans, neurons, ganglia]
 ---
 
@@ -52,3 +52,4 @@ Cell body in the CNS → preganglionic. Cell body in a ganglion → postganglion
 - [[ans-neurotransmitters-and-receptors]]
 - [[nicotinic-vs-muscarinic-receptors]]
 - [[visceral-reflexes]]
+- [[sensory-vs-motor-neurons-vs-interneurons]]
