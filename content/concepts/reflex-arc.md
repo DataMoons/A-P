@@ -3,7 +3,7 @@ title: "Reflex arc"
 type: concept
 unit: PNS
 chapter: 13
-updated: 2026-11-19
+updated: 2026-12-13
 tags: [reflexes]
 ---
 
@@ -78,3 +78,8 @@ Rapid, predictable responses that protect the body and keep posture and visceral
 - [[tendon-organ]]
 - [[equilibrium-pathway]]
 - [[visceral-reflexes]]
+- [[necessary-life-functions]]
+- [[neural-integration]]
+- [[nervous-system-organization]]
+- [[sensory-vs-motor-neurons-vs-interneurons]]
+- [[serial-vs-parallel-processing]]

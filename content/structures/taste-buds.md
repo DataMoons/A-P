@@ -3,7 +3,7 @@ title: "Taste buds and lingual papillae"
 type: structure
 unit: Special senses
 chapter: 15
-updated: 2026-11-30
+updated: 2026-12-13
 tags: [special-senses, taste, chemoreceptors, tongue]
 ---
 
@@ -95,3 +95,4 @@ The bud sits within the stratified squamous epithelium of the tongue, with conne
 - [[sensory-receptors]]
 - [[smell-vs-taste]]
 - [[taste]]
+- [[cilia-and-microvilli]]

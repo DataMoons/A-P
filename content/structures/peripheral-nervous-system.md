@@ -3,7 +3,7 @@ title: "Peripheral nervous system (PNS)"
 type: structure
 unit: PNS
 chapter: 13
-updated: 2026-11-19
+updated: 2026-12-13
 tags: [overview]
 ---
 
@@ -87,3 +87,5 @@ Everywhere outside the skull and vertebral canal; nerves thread through virtuall
 - [[ulnar-nerve]]
 - [[autonomic-nervous-system]]
 - [[somatic-vs-autonomic-nervous-system]]
+- [[nervous-system-organization]]
+- [[nervous-tissue-clinical-terms]]

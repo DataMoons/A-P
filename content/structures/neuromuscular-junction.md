@@ -3,7 +3,7 @@ title: "Neuromuscular junction"
 type: structure
 unit: PNS
 chapter: 13
-updated: 2026-11-21
+updated: 2026-12-13
 tags: [motor, synapse]
 ---
 
@@ -80,3 +80,8 @@ Converts a motor nerve impulse into a skeletal muscle action potential and contr
 - [[upper-vs-lower-motor-neurons]]
 - [[ans-neurotransmitters-and-receptors]]
 - [[nicotinic-vs-muscarinic-receptors]]
+- [[vesicular-transport]]
+- [[synapses]]
+- [[graded-potentials]]
+- [[action-potential]]
+- [[neurotransmitters]]

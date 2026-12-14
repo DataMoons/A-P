@@ -3,7 +3,7 @@ title: "Choroid plexus"
 type: structure
 unit: CNS
 chapter: 12
-updated: 2026-11-21
+updated: 2026-12-13
 tags: [csf, ventricles, cns-protection, clinical]
 ---
 
@@ -94,3 +94,5 @@ From here, CSF follows the route on [[cerebrospinal-fluid]]: through the [[ventr
 - [[medulla-oblongata]]
 - [[meninges]]
 - [[ventricles]]
+- [[cell-junctions]]
+- [[neuroglia]]

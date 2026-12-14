@@ -3,7 +3,7 @@ title: "Substantia nigra"
 type: structure
 unit: CNS
 chapter: 12
-updated: 2026-12-08
+updated: 2026-12-13
 tags: [brain, brain-stem, midbrain, dopamine, motor-control, clinical]
 ---
 
@@ -77,3 +77,4 @@ It is functionally linked to the [[basal-nuclei]]: its axons project to the puta
 - [[midbrain-vs-pons-vs-medulla]]
 - [[motor-control-levels]]
 - [[thalamus]]
+- [[neurotransmitters]]

@@ -3,7 +3,7 @@ title: "Blood brain barrier"
 type: structure
 unit: CNS
 chapter: 12
-updated: 2026-11-20
+updated: 2026-12-13
 tags: [blood-brain-barrier, capillaries, cns-protection]
 ---
 
@@ -49,7 +49,7 @@ Keeps the brain's environment stable by letting in what the brain needs (oxygen,
 - **Immature barrier in newborns:** the BBB is incomplete in newborn and premature infants → potentially toxic substances can enter the CNS → problems not seen in adults (Textbook, pp. 459–469).
 - **Brain injury:** any brain injury may cause a localized breakdown of the BBB, most likely from changes in the capillary endothelial cells or their tight junctions (Textbook, pp. 459–469).
 - **Drug design:** brain-acting drugs (alcohol, nicotine, anesthetics) are lipid soluble; L-dopa, used for Parkinson's disease, crosses the barrier and is converted to dopamine (Textbook, pp. 459–469). See [[brain-injuries-and-disorders]].
-- Signs to watch for (general nursing knowledge): newborns, especially premature infants, can be more sensitive to medications and toxins reaching the brain, so watch them closely for drowsiness, poor feeding, or changes in tone after exposure.
+- Signs to watch for (general nursing knowledge): in newborns, especially premature infants, after exposure to medications or toxins: drowsiness, poor feeding, or changes in muscle tone.
 
 ## Common mix-ups
 - **Tight junctions vs. astrocytes:** the tight junctions *are* the barrier; astrocytes (with pericytes) *induce* them.
@@ -82,3 +82,5 @@ Think of a sealed security gate: fat-soluble "VIPs" (oxygen, CO₂, alcohol, nic
 - [[meninges]]
 - [[substantia-nigra]]
 - [[ventricles]]
+- [[cell-junctions]]
+- [[neuroglia]]

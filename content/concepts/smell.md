@@ -3,7 +3,7 @@ title: "Smell (olfaction)"
 type: concept
 unit: Special senses
 chapter: 15
-updated: 2026-11-30
+updated: 2026-12-13
 tags: [special-senses, smell, chemoreceptors, pathway]
 ---
 
@@ -127,3 +127,4 @@ The book compares this with [[phototransduction]], another G protein–based pro
 - [[thalamus]]
 - [[special-senses-development]]
 - [[olfactory-bulb]]
+- [[cell-signaling]]

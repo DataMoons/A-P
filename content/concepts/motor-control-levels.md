@@ -3,7 +3,7 @@ title: "Levels of motor control"
 type: concept
 unit: PNS
 chapter: 13
-updated: 2026-11-19
+updated: 2026-12-13
 tags: [motor, brain]
 ---
 
@@ -84,3 +84,4 @@ Upper motor neuron damage at the projection level (as in stroke) reduces the bra
 - [[substantia-nigra]]
 - [[equilibrium-pathway]]
 - [[ans-control-levels]]
+- [[neural-integration]]

@@ -3,7 +3,7 @@ title: "Cerebrospinal fluid (CSF)"
 type: structure
 unit: CNS
 chapter: 12
-updated: 2026-11-20
+updated: 2026-12-13
 tags: [csf, ventricles, cns-protection, clinical]
 ---
 
@@ -60,7 +60,7 @@ The long cilia of the ependymal cells help keep CSF moving.
 ## Clinical connection
 - **Hydrocephalus:** CSF made faster than it drains (flow blocked by blood clots in the ventricles, especially in premature infants, a tumor, meningitis, or trauma) → CSF builds up in the ventricles → pressure damages brain tissue. In adults the rigid skull can't expand, so the pressure can be fatal; in infants with unfused cranial sutures, the head enlarges. Treatment per the source: a shunt (flexible tube) placed in the ventricle drains CSF into the abdominal cavity or the cardiovascular system (Textbook, pp. 459–469).
 - **Lumbar tap:** meningitis is usually diagnosed by sampling CSF with a lumbar tap and checking it for infection (Textbook, pp. 459–469). The procedure itself is shown in Figure 12.29 (p. 471), in the next writer's range (likely on [[spinal-cord]]).
-- Signs to watch for (general nursing knowledge): in infants, a rapidly growing head, bulging fontanels, irritability, and poor feeding; in adults, headache, vomiting, drowsiness, and confusion can signal rising intracranial pressure. Watch a shunt patient for these same signs, which can mean the shunt is blocked.
+- Signs to watch for (general nursing knowledge): in infants, a rapidly growing head, bulging fontanels, irritability, and poor feeding; in adults, headache, vomiting, drowsiness, and confusion can signal rising intracranial pressure. In a patient with a shunt, these same signs can mean the shunt is blocked.
 
 ## Common mix-ups
 - **CSF vs. plasma:** CSF has less protein, more Na⁺, Cl⁻, and H⁺, and less Ca²⁺ and K⁺.
@@ -92,3 +92,5 @@ The long cilia of the ependymal cells help keep CSF moving.
 - [[spinal-cord]]
 - [[ventricles]]
 - [[inner-ear]]
+- [[water]]
+- [[neuroglia]]

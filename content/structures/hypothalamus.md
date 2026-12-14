@@ -3,7 +3,7 @@ title: "Hypothalamus"
 type: structure
 unit: CNS
 chapter: 12
-updated: 2026-11-20
+updated: 2026-12-13
 tags: [brain, diencephalon, hypothalamus, homeostasis, autonomic, endocrine, clinical]
 ---
 
@@ -112,3 +112,4 @@ Many of these functions are also credited to the medulla oblongata; the overlap 
 - [[visual-pathway]]
 - [[ans-control-levels]]
 - [[autonomic-nervous-system]]
+- [[homeostasis]]

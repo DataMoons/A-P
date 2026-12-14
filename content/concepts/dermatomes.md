@@ -3,7 +3,7 @@ title: "Dermatomes"
 type: concept
 unit: PNS
 chapter: 13
-updated: 2026-11-19
+updated: 2026-12-13
 tags: [spinal-nerves, skin, clinical]
 ---
 
@@ -74,3 +74,4 @@ This mirrors the areas served by the [[nerve-plexuses]]. Adjacent dermatomes ove
 - [[spinal-cord-injuries]]
 - [[spinal-nerves]]
 - [[ulnar-nerve]]
+- [[nervous-tissue-clinical-terms]]

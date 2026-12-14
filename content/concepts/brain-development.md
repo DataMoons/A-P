@@ -3,7 +3,7 @@ title: "Brain development"
 type: concept
 unit: CNS
 chapter: 12
-updated: 2026-11-20
+updated: 2026-12-13
 tags: [brain, development, embryology]
 ---
 
@@ -124,3 +124,4 @@ Knowing the embryology explains the adult names (why the "diencephalon" sits bet
 - [[ventricles]]
 - [[special-senses-development]]
 - [[ans-disorders-and-development]]
+- [[nervous-tissue-development]]

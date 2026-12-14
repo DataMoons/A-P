@@ -3,7 +3,7 @@ title: "Motor endings"
 type: structure
 unit: PNS
 chapter: 13
-updated: 2026-11-19
+updated: 2026-12-13
 tags: [motor, synapse]
 ---
 
@@ -68,3 +68,4 @@ Turn a nerve impulse into a muscle contraction or gland secretion.
 - [[spinal-cord-gray-and-white-matter]]
 - [[ans-neurotransmitters-and-receptors]]
 - [[autonomic-nervous-system]]
+- [[vesicular-transport]]

@@ -3,7 +3,7 @@ title: "Nicotinic vs. muscarinic receptors"
 type: comparison
 unit: ANS
 chapter: 14
-updated: 2026-11-30
+updated: 2026-12-13
 tags: [ANS, receptors, acetylcholine]
 ---
 
@@ -51,3 +51,6 @@ Is the target a neuron (ganglion), adrenal medulla cell, or skeletal muscle? →
 - [[neuromuscular-junction]]
 - [[parasympathetic-division]]
 - [[preganglionic-vs-postganglionic-neurons]]
+- [[neurotransmitter-receptors]]
+- [[neurotransmitters]]
+- [[channel-linked-vs-g-protein-linked-receptors]]

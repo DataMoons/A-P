@@ -3,7 +3,7 @@ title: "Sympathetic vs. parasympathetic divisions"
 type: comparison
 unit: ANS
 chapter: 14
-updated: 2026-11-30
+updated: 2026-12-13
 tags: [ans, sympathetic, parasympathetic]
 ---
 
@@ -61,3 +61,4 @@ Craniosacral, long preganglionic fibers, ganglia in the organ → parasympatheti
 - [[distant-vs-close-vision]]
 - [[iris]]
 - [[vagus-nerve]]
+- [[nervous-system-organization]]

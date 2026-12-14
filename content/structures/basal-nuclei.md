@@ -3,7 +3,7 @@ title: "Basal nuclei (basal ganglia)"
 type: structure
 unit: CNS
 chapter: 12
-updated: 2026-11-20
+updated: 2026-12-13
 tags: [brain, cerebrum, basal-nuclei, motor-control]
 ---
 
@@ -118,3 +118,4 @@ Help control movement by starting, stopping, and scaling movements and suppressi
 - [[thalamus]]
 - [[ventricles]]
 - [[wernickes-area]]
+- [[cns-vs-pns-terminology]]

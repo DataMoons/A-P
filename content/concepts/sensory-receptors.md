@@ -3,7 +3,7 @@ title: "Sensory receptors and how they're classified"
 type: concept
 unit: PNS
 chapter: 13
-updated: 2026-11-19
+updated: 2026-12-13
 tags: [sensation, classification]
 ---
 
@@ -100,3 +100,6 @@ Classify a receptor by asking three questions: **What** does it sense (stimulus)
 - [[taste-buds]]
 - [[vestibule]]
 - [[hair-cells]]
+- [[graded-potentials]]
+- [[membrane-ion-channels]]
+- [[sensory-vs-motor-neurons-vs-interneurons]]

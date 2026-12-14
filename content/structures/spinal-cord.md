@@ -3,7 +3,7 @@ title: "Spinal cord"
 type: structure
 unit: CNS
 chapter: 12
-updated: 2026-12-01
+updated: 2026-12-13
 tags: [spinal-cord, cns, anatomy]
 ---
 
@@ -123,3 +123,4 @@ The spinal cord lies in the vertebral column, running from the foramen magnum to
 - [[parasympathetic-division]]
 - [[sympathetic-division]]
 - [[sympathetic-trunk]]
+- [[nervous-system-organization]]

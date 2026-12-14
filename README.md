@@ -1,6 +1,6 @@
 # A&P Wiki (site)
 
-The public study site built from the A&P Obsidian vault, with [Quartz](https://quartz.jzhao.xyz) and its [GitHub Action](https://quartz.jzhao.xyz/github-action). Published chapters so far: **13**.
+The public study site built from the A&P Obsidian vault, with [Quartz](https://quartz.jzhao.xyz) and its [GitHub Action](https://quartz.jzhao.xyz/github-action). Published chapters so far: **1, 2, 3, 11, 12, 13, 14, and 15**.
 
 ## What's in this repository
 
@@ -26,7 +26,7 @@ The public study site built from the A&P Obsidian vault, with [Quartz](https://q
 
 ```sh
 # from the repository root; the vault is read, never written
-python3 scripts/build_content.py "/path/to/A&P/wiki" --chapters 12 13 14 15
+python3 scripts/build_content.py "/path/to/A&P/wiki" --chapters 1 2 3 11 12 13 14 15
 git add -A && git commit -m "Update site content"
 ```
 

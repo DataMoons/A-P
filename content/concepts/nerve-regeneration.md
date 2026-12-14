@@ -3,7 +3,7 @@ title: "Nerve regeneration"
 type: concept
 unit: PNS
 chapter: 13
-updated: 2026-11-19
+updated: 2026-12-13
 tags: [nerves, injury, clinical]
 ---
 
@@ -75,3 +75,7 @@ Cut or crushed peripheral nerve → distal axon degenerates → loss of movement
 - [[peripheral-nervous-system]]
 - [[sciatic-nerve]]
 - [[spinal-cord-injuries]]
+- [[neurons]]
+- [[neuroglia]]
+- [[myelin-sheath]]
+- [[axonal-transport]]

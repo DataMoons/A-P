@@ -3,7 +3,7 @@ title: "Memory"
 type: concept
 unit: CNS
 chapter: 12
-updated: 2026-12-01
+updated: 2026-12-13
 tags: [higher-mental-functions, memory, hippocampus, clinical]
 ---
 
@@ -109,3 +109,4 @@ Lets us learn, build experience into behavior, and keep a continuous sense of se
 - [[occipital-lobe]]
 - [[temporal-lobe]]
 - [[thalamus]]
+- [[postsynaptic-potentials]]

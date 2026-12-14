@@ -3,7 +3,7 @@ title: "Ventricles of the brain"
 type: structure
 unit: CNS
 chapter: 12
-updated: 2026-11-20
+updated: 2026-12-13
 tags: [brain, ventricles, cerebrospinal-fluid]
 ---
 
@@ -108,3 +108,4 @@ They are filled with cerebrospinal fluid, are continuous with the central canal 
 - [[pons]]
 - [[spinal-cord]]
 - [[thalamus]]
+- [[neuroglia]]

@@ -3,7 +3,7 @@ title: "Upper vs. lower motor neurons"
 type: comparison
 unit: CNS
 chapter: 12
-updated: 2026-11-20
+updated: 2026-12-13
 tags: [motor, pathways, clinical]
 ---
 
@@ -44,3 +44,4 @@ Ask where the neuron is and whether it touches the muscle: brain and no = upper;
 - [[primary-motor-cortex]]
 - [[spinal-cord-injuries]]
 - [[spinal-cord-pathways]]
+- [[sensory-vs-motor-neurons-vs-interneurons]]

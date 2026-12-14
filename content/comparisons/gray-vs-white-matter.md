@@ -3,7 +3,7 @@ title: "Gray matter vs. white matter"
 type: comparison
 unit: CNS
 chapter: 12
-updated: 2026-11-20
+updated: 2026-12-13
 tags: [brain, spinal-cord, gray-matter, white-matter]
 ---
 
@@ -46,3 +46,7 @@ Gray = cell bodies (the "thinking" part); white = myelinated axons (the "wiring"
 - [[cerebral-white-matter]]
 - [[corpus-callosum]]
 - [[spinal-cord-gray-and-white-matter]]
+- [[neurons]]
+- [[myelin-sheath]]
+- [[myelinated-vs-nonmyelinated-fibers]]
+- [[cns-vs-pns-terminology]]
