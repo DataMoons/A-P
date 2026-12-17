@@ -3,7 +3,7 @@ title: "Cytoskeleton"
 type: structure
 unit: Cells
 chapter: 3
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [cell, cytoskeleton, microfilaments, intermediate-filaments, microtubules, motor-proteins]
 ---
 
@@ -34,6 +34,7 @@ The cytoskeleton is the cell's internal scaffolding and machinery for movement. 
 **Microtubules (pp. 88–89; Figure 3.20c).** Most radiate from the **centrosome**. They are remarkably **dynamic**, constantly growing out, disassembling, and reassembling. They determine the **overall shape** of the cell and the **distribution of organelles**. [[mitochondria|Mitochondria]], lysosomes, and secretory vesicles hang on them "like ornaments hanging from tree branches," and **motor proteins** move and reposition organelles along them. Powered by **ATP**, motor proteins act like train engines on microtubular "railroad tracks," moving "hand over hand" like an orangutan: grip, release, grip again farther along. Microtubules also build [[centrioles]], cilia, and flagella (see [[cilia-and-microvilli]]).
 
 (Textbook, pp. 87–95)
+- Ch. 9: in skeletal muscle fibers, intermediate (desmin) filaments extend from the Z disc and connect each myofibril to the next across the width of the cell (p. 287) (Textbook, pp. 279–293). See [[sarcomere]].
 
 ## Location & relationships
 - Runs through the cytosol of the [[cytoplasm]]; linked to other structures by accessory proteins
@@ -87,3 +88,4 @@ Table 3.4 (p. 95) (Textbook, pp. 87–95):
 - [[cytoplasm]]
 - [[nucleus]]
 - [[axonal-transport]]
+- [[sarcomere]]

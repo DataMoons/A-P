@@ -87,3 +87,4 @@ Carbohydrates make up **1–2% of cell mass** and contain C, H, and O, generally
 - [[chemical-reactions]]
 - [[glycocalyx]]
 - [[cytoplasm]]
+- [[muscle-metabolism]]

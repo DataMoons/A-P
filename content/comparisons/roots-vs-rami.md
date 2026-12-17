@@ -50,3 +50,4 @@ Ask whether it's before or after the spinal nerve. Before (medial) = root, one-w
 - [[spinal-nerves]]
 - [[sympathetic-division]]
 - [[sympathetic-trunk]]
+- [[vertebrae]]

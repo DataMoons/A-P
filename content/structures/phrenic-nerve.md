@@ -3,7 +3,7 @@ title: "Phrenic nerve"
 type: structure
 unit: PNS
 chapter: 13
-updated: 2026-11-21
+updated: 2026-12-17
 tags: [spinal-nerves, plexus, breathing, clinical]
 ---
 
@@ -31,6 +31,7 @@ Begins deep in the neck within the cervical plexus, then descends through the th
 
 ## Function
 Contracts the diaphragm for breathing (motor) and carries sensation from it (sensory).
+- Ch. 10: the diaphragm, served by the phrenic nerves, is the prime mover of inspiration. Relaxed it is dome shaped; contracting, it moves inferiorly and flattens, enlarging the thoracic cavity. It is pierced by the aorta, inferior vena cava, and esophagus, and its rhythmic contraction causes abdominopelvic pressure changes that help return blood to the heart (p. 344) (Textbook, pp. 339–353). See [[breathing-muscles]].
 
 ## Key numbers
 - Rami: C₃, C₄, and C₅ (Textbook, pp. 507–516)
@@ -73,3 +74,4 @@ Contracts the diaphragm for breathing (motor) and carries sensation from it (sen
 - [[roots-vs-rami]]
 - [[spinal-cord-injuries]]
 - [[spinal-nerves]]
+- [[breathing-muscles]]

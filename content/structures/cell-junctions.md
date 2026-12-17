@@ -3,7 +3,7 @@ title: "Cell junctions"
 type: structure
 unit: Cells
 chapter: 3
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [cell, plasma-membrane, cell-junctions, tight-junctions, desmosomes, gap-junctions]
 ---
 
@@ -37,6 +37,9 @@ In many cases, adjacent plasma membranes are joined by specialized cell junction
 - Built from [[membrane-proteins]] (Figure 3.3f, cell-to-cell joining); desmosomes link to the cytoskeleton ([[cytoskeleton]])
 - Tight junctions between brain capillary endothelial cells are the main part of the [[blood-brain-barrier]] (Textbook, pp. 459–469)
 - Related: [[tight-junctions-vs-desmosomes-vs-gap-junctions]], [[plasma-membrane]]
+- Ch. 4: except in glandular epithelia, epithelial cells fit closely into continuous sheets tied by tight junctions and desmosomes (p. 118) (Textbook, pp. 115–126); cardiac muscle cells fit together at unique junctions called intercalated discs (p. 140) (Textbook, pp. 138–146). See [[epithelial-tissue]] and [[muscle-tissue]].
+- Ch. 5: keratinocytes of the epidermis are tied together by desmosomes for strength and, in some layers, by tight junctions that hinder water movement between cells (p. 153). The "spines" of the stratum spinosum are preparation artifacts, made when cells shrink while holding tight at their many desmosomes (p. 153) (Textbook, pp. 150–160). See [[epidermis]].
+- Ch. 9: smooth muscle fibers are usually electrically connected by gap junctions that let depolarization spread from cell to cell, so a sheet contracts in unison; skeletal muscle fibers are electrically isolated from one another (pp. 311, 314) (Textbook, pp. 310–319). See [[smooth-muscle]].
 
 ## Function
 - **Tight junctions**: seal; block passage between cells; separate fluid compartments
@@ -77,3 +80,9 @@ In many cases, adjacent plasma membranes are joined by specialized cell junction
 - [[choroid-plexus]]
 - [[synapses]]
 - [[electrical-vs-chemical-synapses]]
+- [[epithelial-tissue]]
+- [[muscle-tissue]]
+- [[epidermis]]
+- [[smooth-muscle]]
+- [[compact-and-spongy-bone]]
+- [[unitary-vs-multiunit-smooth-muscle]]

@@ -3,7 +3,7 @@ title: "Vesicular transport"
 type: concept
 unit: Cells
 chapter: 3
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [cell, membrane-transport, vesicles, endocytosis, exocytosis]
 ---
 
@@ -50,6 +50,7 @@ Examples: secretion of neurotransmitters, hormones, and mucus (Table 3.3). Membr
 - Golgi secretory vesicles carry proteins for export to the membrane for exocytosis (Figure 3.17, p. 86); inactive digestive enzymes leave the Golgi in vesicles that become lysosomes
 - Microfilaments of the [[cytoskeleton]] produce the membrane changes that accompany endocytosis and exocytosis (p. 88) (Textbook, pp. 87–95)
 - Related: [[active-transport]], [[endocytosis-vs-exocytosis]], [[phagocytosis-vs-pinocytosis-vs-receptor-mediated-endocytosis]], [[atp]]
+- Ch. 6: osteoclasts endocytose the digested bone matrix and dissolved minerals, carry them across the cell by transcytosis, and release them at the opposite side into the interstitial fluid and blood (p. 188) (Textbook, pp. 185–194). See [[bone-remodeling]].
 
 ## Function
 - Brings in large particles, fluid samples, and specific macromolecules
@@ -90,3 +91,6 @@ Examples: secretion of neurotransmitters, hormones, and mucus (Table 3.3). Membr
 - [[neuromuscular-junction]]
 - [[synapses]]
 - [[axonal-transport]]
+- [[glands]]
+- [[merocrine-vs-holocrine-secretion]]
+- [[bone-remodeling]]

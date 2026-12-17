@@ -45,3 +45,4 @@ Ask where the neuron is and whether it touches the muscle: brain and no = upper;
 - [[spinal-cord-injuries]]
 - [[spinal-cord-pathways]]
 - [[sensory-vs-motor-neurons-vs-interneurons]]
+- [[motor-unit]]

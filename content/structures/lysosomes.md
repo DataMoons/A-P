@@ -3,7 +3,7 @@ title: "Lysosomes"
 type: structure
 unit: Cells
 chapter: 3
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [cell, organelles, lysosomes, digestion, clinical]
 ---
 
@@ -43,6 +43,8 @@ Lysosomes are the cell's recycling and demolition centers: small membrane bags f
 
 ## Function
 - Sites of intracellular digestion (Table 3.4, p. 95) (Textbook, pp. 87–95)
+- Ch. 5: in the epidermis, lysosomes eventually break down the melanosomes that keratinocytes receive from melanocytes, so melanin is found only in the deeper epidermal layers (p. 156) (Textbook, pp. 150–160). See [[skin-color]].
+- Ch. 6: bone-resorbing osteoclasts seal off an area with their ruffled border and secrete acid, which dissolves bone minerals, and lysosomal enzymes, which digest the organic matrix (p. 188) (Textbook, pp. 185–194). See [[bone-remodeling]].
 
 ## Figures in the textbook
 - See textbook Figure 3.18, p. 87: electron micrograph of lysosomes (20,000×); light green areas are regions where materials are being digested.
@@ -77,3 +79,5 @@ Lysosomes are the cell's recycling and demolition centers: small membrane bags f
 - [[enzymes]]
 - [[autophagy-vs-apoptosis]]
 - [[apoptosis-and-autophagy]]
+- [[skin-color]]
+- [[bone-remodeling]]

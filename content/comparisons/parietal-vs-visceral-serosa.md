@@ -3,7 +3,7 @@ title: "Parietal vs. visceral serosa"
 type: comparison
 unit: Orientation
 chapter: 1
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [orientation, body-cavities, serous-membranes]
 ---
 
@@ -45,3 +45,4 @@ Wall → parietal. Organ → visceral. The visceral layer is the one touching th
 ## Related pages
 - [[body-cavities]]
 - [[serous-membranes]]
+- [[cutaneous-vs-mucous-vs-serous-membranes]]

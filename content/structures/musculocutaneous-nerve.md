@@ -66,3 +66,5 @@ Motor to the flexor muscles of the anterior arm; sensory from the skin of the la
 - [[radial-nerve]]
 - [[spinal-nerves]]
 - [[ulnar-nerve]]
+- [[arm-muscles]]
+- [[biceps-brachii-vs-triceps-brachii]]

@@ -3,7 +3,7 @@ title: "Body cavities"
 type: structure
 unit: Orientation
 chapter: 1
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [orientation, body-cavities, serous-membranes, clinical]
 ---
 
@@ -56,6 +56,8 @@ Many organs sit inside closed, membrane-lined spaces in the body. The two big se
 - Side by side: [[dorsal-vs-ventral-body-cavity]]
 - Own pages: [[serous-membranes]] (the ventral cavity's lining membranes); [[abdominopelvic-regions-and-quadrants]] (subdivisions of the abdominopelvic cavity)
 - Organs inside link to existing pages: the dorsal cavity holds the brain and [[spinal-cord]], both covered by the [[meninges]]; the middle ear cavities are described on [[middle-ear]]
+- Ch. 7: besides the cranial cavity, the skull holds smaller cavities: the middle and internal ear cavities, the nasal cavity, and the orbits (p. 202) (Textbook, pp. 199–217). The thoracic cage forms a protective cage around the heart, lungs, and great blood vessels of the thoracic cavity (p. 225) (Textbook, pp. 218–229). See [[skull]], [[orbits-and-nasal-cavity]], and [[thoracic-cage]].
+- Ch. 10: the diaphragm forms the muscular partition (floor of the thoracic cavity) and is pierced by the aorta, inferior vena cava, and esophagus (p. 344) (Textbook, pp. 339–353). The funnel-shaped pelvic floor, or pelvic diaphragm (levator ani and coccygeus), seals the inferior opening of the pelvis and supports the pelvic organs; it is pierced by the rectum, urethra, and, in females, the vagina (p. 348) (Textbook, pp. 339–353). See [[breathing-muscles]] and [[pelvic-floor-and-perineum-muscles]].
 
 ## Function
 - Major cavities: enclose organs and give them different degrees of protection (p. 17); the dorsal cavity protects the fragile nervous system organs (p. 18)
@@ -117,3 +119,11 @@ Many organs sit inside closed, membrane-lined spaces in the body. The two big se
 - [[parietal-vs-visceral-serosa]]
 - [[regional-terms]]
 - [[serous-membranes]]
+- [[epithelial-tissue]]
+- [[skull]]
+- [[synovial-joints]]
+- [[abdominal-wall-muscles]]
+- [[pelvic-floor-and-perineum-muscles]]
+- [[orbits-and-nasal-cavity]]
+- [[breathing-muscles]]
+- [[thoracic-cage]]

@@ -66,3 +66,5 @@ Motor to the deltoid and teres minor; sensory from the skin of the shoulder regi
 - [[radial-nerve]]
 - [[spinal-nerves]]
 - [[ulnar-nerve]]
+- [[arm-muscles]]
+- [[rotator-cuff]]

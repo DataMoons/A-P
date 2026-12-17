@@ -3,7 +3,7 @@ title: "Motor endings"
 type: structure
 unit: PNS
 chapter: 13
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [motor, synapse]
 ---
 
@@ -32,6 +32,7 @@ Motor endings are where nerves "hand off" a command to a muscle or gland by rele
 5. Acetylcholinesterase breaks down ACh.
 
 **Visceral muscle and glands (autonomic):** simpler junctions. Autonomic axons branch repeatedly and form synapses en passant. Endings on smooth muscle and glands (not cardiac muscle) have varicosities, like a string of beads. Vesicles hold ACh or norepinephrine, which act indirectly through second messengers, so visceral responses are slower than somatic ones.
+- Ch. 9: unlike the highly structured neuromuscular junction, the varicosities of autonomic fibers form diffuse junctions with wide synaptic clefts and simply "sprinkle" neurotransmitter near the smooth muscle cells (p. 311) (Textbook, pp. 310–319). See [[smooth-muscle]].
 
 ## Location & relationships
 - The "output" end of the [[peripheral-nervous-system]]
@@ -69,3 +70,5 @@ Turn a nerve impulse into a muscle contraction or gland secretion.
 - [[ans-neurotransmitters-and-receptors]]
 - [[autonomic-nervous-system]]
 - [[vesicular-transport]]
+- [[motor-unit]]
+- [[smooth-muscle]]

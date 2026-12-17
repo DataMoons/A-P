@@ -3,7 +3,7 @@ title: "Resting membrane potential"
 type: concept
 unit: Cells
 chapter: "3, 11"
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [cell, membrane-potential, ions, potassium, sodium-potassium-pump, nervous-tissue]
 ---
 
@@ -72,6 +72,7 @@ Every cell is a tiny battery. Right at the membrane, the inside is a little nega
 ## Function
 - Lets nerve and muscle cells communicate through changes in membrane potential
 - Table 3.4 (p. 94): the plasma membrane "maintains a resting potential that is essential for functioning of excitable cells" (Textbook, pp. 87–95)
+- Ch. 6: keeping extracellular fluid calcium within its homeostatic range is "absolutely critical" for maintaining the resting membrane potential of all cells (p. 188) (Textbook, pp. 185–194). See [[bone-remodeling]].
 
 ## Key numbers
 - Typical resting membrane potential: −50 to −90 mV, depending on cell type (Textbook, pp. 78–86)
@@ -137,3 +138,4 @@ Every cell is a tiny battery. Right at the membrane, the inside is a little nega
 - [[depolarization-vs-hyperpolarization]]
 - [[membrane-ion-channels]]
 - [[neurons]]
+- [[bone-remodeling]]

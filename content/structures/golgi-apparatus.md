@@ -3,7 +3,7 @@ title: "Golgi apparatus"
 type: structure
 unit: Cells
 chapter: 3
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [cell, organelles, golgi-apparatus, protein-processing]
 ---
 
@@ -67,3 +67,4 @@ Table 3.4 (p. 94): "a stack of flattened membranes and associated vesicles close
 - [[endomembrane-system]]
 - [[organelles]]
 - [[rough-vs-smooth-er]]
+- [[glands]]

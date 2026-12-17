@@ -74,3 +74,5 @@ Anatomists describe every body as if it were standing in one standard pose: upri
 - [[body-planes-and-sections]]
 - [[regional-terms]]
 - [[sagittal-vs-frontal-vs-transverse-planes]]
+- [[synovial-joint-movements]]
+- [[flexion-vs-extension-vs-hyperextension]]

@@ -3,7 +3,7 @@ title: "Endoplasmic reticulum (ER)"
 type: structure
 unit: Cells
 chapter: 3
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [cell, organelles, endoplasmic-reticulum, rough-er, smooth-er]
 ---
 
@@ -48,6 +48,7 @@ The amount of smooth ER varies widely between cell types (Textbook, pp. 78–86)
 Table 3.4 (p. 94) (Textbook, pp. 87–95):
 - Rough ER: sugar groups attached to proteins in the cisterns; proteins bound in vesicles for transport to the Golgi and other sites; external face synthesizes phospholipids
 - Smooth ER: lipid and steroid (cholesterol) synthesis, lipid metabolism, drug detoxification, and Ca²⁺ storage
+- Ch. 9: in skeletal muscle fibers the sarcoplasmic reticulum (an elaborate smooth ER) stores Ca²⁺ and releases it on demand (p. 288) (Textbook, pp. 279–293). An action potential in the T tubules changes the shape of voltage-sensitive tubule proteins, which open Ca²⁺ release channels in the SR's terminal cisterns; when the action potential ends, the channels close and Ca²⁺ is pumped back into the SR by active transport (Focus Figure 9.2, p. 295) (Textbook, pp. 294–309). See [[excitation-contraction-coupling]] and [[skeletal-muscle-fiber]].
 
 ## Key numbers
 - ER accounts for about half of the cell's membranes (Textbook, pp. 78–86)
@@ -80,3 +81,6 @@ Table 3.4 (p. 94) (Textbook, pp. 87–95):
 - [[lipids]]
 - [[protein-synthesis]]
 - [[translation]]
+- [[glands]]
+- [[skeletal-muscle-fiber]]
+- [[excitation-contraction-coupling]]

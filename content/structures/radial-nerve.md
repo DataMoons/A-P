@@ -3,7 +3,7 @@ title: "Radial nerve"
 type: structure
 unit: PNS
 chapter: 13
-updated: 2026-12-01
+updated: 2026-12-17
 tags: [spinal-nerves, plexus, upper-limb, clinical]
 ---
 
@@ -26,6 +26,7 @@ The radial nerve is the largest branch of the [[nerve-plexuses|brachial plexus]]
 **Muscles (Table 13.4):** posterior arm and forearm muscles, including the triceps, anconeus, supinator, brachioradialis, and the extensors of the wrist and fingers; essentially all upper limb extensors.
 
 **Skin:** the posterolateral surface of the entire limb, except the back of fingers 2 and 3 (which belong to the [[median-nerve]]).
+- Ch. 10: the radial nerve supplies the triceps brachii (C₆–C₈) and anconeus (p. 357) and every posterior forearm muscle, most of them through its posterior interosseous branch (pp. 358, 360–361). The brachioradialis is an exception to the rule that the radial nerve serves extensors: it is a forearm flexor served by the radial nerve (p. 357) (Textbook, pp. 354–366). See [[arm-muscles]] and [[forearm-muscles]].
 
 ## Location & relationships
 Axilla → back of the arm (radial groove of the humerus) → in front of the lateral epicondyle → forearm and hand.
@@ -76,3 +77,8 @@ Extends the elbow, supinates the forearm, extends the hand and fingers, and abdu
 - [[radial-vs-median-vs-ulnar-nerve-injuries]]
 - [[spinal-nerves]]
 - [[ulnar-nerve]]
+- [[upper-limb-bones]]
+- [[arm-muscles]]
+- [[forearm-muscles]]
+- [[biceps-brachii-vs-triceps-brachii]]
+- [[flexors-vs-extensors-of-the-forearm]]

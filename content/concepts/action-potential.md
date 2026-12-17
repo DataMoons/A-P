@@ -3,7 +3,7 @@ title: "Action potential"
 type: concept
 unit: Nervous tissue
 chapter: 11
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [nervous-tissue, action-potential, nerve-impulse, membrane-potential, ion-channels]
 ---
 
@@ -66,6 +66,7 @@ An action potential is the nerve impulse: a quick, all-or-nothing flip in an axo
 - Speed depends on axon diameter and myelination: [[conduction-velocity]]; myelin is covered on [[myelin-sheath]]
 - Ends at the axon terminal, where it triggers transmission at [[synapses]]; at the [[neuromuscular-junction]] a graded end plate potential triggers the muscle fiber's AP (Textbook, pp. 517–527)
 - Comparisons: [[graded-potentials-vs-action-potentials]], [[absolute-vs-relative-refractory-period]], [[continuous-vs-saltatory-conduction]], [[depolarization-vs-hyperpolarization]], [[leakage-vs-gated-channels]]
+- Ch. 9: in a skeletal muscle fiber the action potential runs from a resting level of about −90 mV to about +30 mV and lasts only a few milliseconds, but the contraction it triggers may last 100 ms or more (Figure 9.9, p. 296) (Textbook, pp. 294–309). See [[excitation-contraction-coupling]].
 
 ## Function
 - Long-distance signaling; it *is* the nerve impulse
@@ -143,3 +144,4 @@ An action potential is the nerve impulse: a quick, all-or-nothing flip in an axo
 - [[membrane-ion-channels]]
 - [[dendrites-vs-axons]]
 - [[postsynaptic-potentials]]
+- [[excitation-contraction-coupling]]

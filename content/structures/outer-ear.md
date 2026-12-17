@@ -3,7 +3,7 @@ title: "Outer ear (external ear)"
 type: structure
 unit: Special senses
 chapter: 15
-updated: 2026-11-30
+updated: 2026-12-17
 tags: [special-senses, ear, hearing]
 ---
 
@@ -33,11 +33,14 @@ The external (outer) ear consists of the auricle and the external acoustic meatu
 **External acoustic meatus.** A short, curved tube, about 2.5 cm long and 0.6 cm wide (Textbook, pp. 575–585), running from the auricle to the eardrum. Its outer part is supported by elastic cartilage; the rest is carved into the temporal bone. The whole canal is lined with skin bearing hairs, sebaceous glands, and **ceruminous glands**, which secrete **cerumen**, a sticky trap for foreign bodies that also repels insects. In many people the ear cleans itself: cerumen dries and falls out, helped by jaw movements during eating and talking. In others, cerumen builds up and becomes compacted.
 
 **Tympanic membrane.** Sound waves traveling down the canal hit the eardrum, the boundary between the outer and middle ears. It is a thin, translucent connective tissue membrane covered by skin on the outside and mucosa on the inside, shaped like a flattened cone whose apex points medially into the middle ear. Sound makes it vibrate, and it passes the energy to the ossicles of the [[middle-ear]].
+- Ch. 5: ceruminous glands are modified apocrine glands in the lining of the external ear canal; their secretion mixes with sebum from nearby sebaceous glands to form cerumen, a sticky, bitter substance thought to deter insects and block foreign material (pp. 162–163) (Textbook, pp. 161–168). See [[sweat-glands]] and [[sebaceous-glands]].
 
 ## Location & relationships
 - Lateral part of the [[ear]]; the canal runs medially into the temporal bone
 - Ends at the tympanic membrane, which the malleus handle is attached to on the middle ear side (p. 582)
 - Related: [[ear]], [[middle-ear]], [[hearing]], [[ear-disorders]]
+- Ch. 4: elastic [[cartilage]] forms the "skeleton" of the external ear (pinna) (pp. 135, 137) (Textbook, pp. 127–137).
+- Ch. 7: the external acoustic meatus is surrounded by the tympanic part of the temporal bone (p. 208) (Textbook, pp. 199–217). See [[cranial-bones]].
 
 ## Function
 - Collects and funnels sound waves to the eardrum
@@ -82,3 +85,7 @@ The external (outer) ear consists of the auricle and the external acoustic meatu
 - [[middle-ear]]
 - [[special-senses-clinical-terms]]
 - [[ossicles]]
+- [[cartilage]]
+- [[sweat-glands]]
+- [[sebaceous-glands]]
+- [[cranial-bones]]

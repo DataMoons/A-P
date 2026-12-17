@@ -43,3 +43,4 @@ Actin = move and reshape. Ropes = resist pulling. Tubes = tracks and shape.
 - [[cytoskeleton]]
 - [[centrioles]]
 - [[cilia-and-microvilli]]
+- [[thick-vs-thin-filaments]]

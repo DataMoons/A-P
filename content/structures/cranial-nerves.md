@@ -3,7 +3,7 @@ title: "Cranial nerves"
 type: structure
 unit: PNS
 chapter: 13
-updated: 2026-12-01
+updated: 2026-12-17
 tags: [cranial-nerves, nerves, clinical]
 ---
 
@@ -84,6 +84,8 @@ Figure 13.6a shows them from the ventral side. I and II attach to the forebrain;
 - Taste is shared by VII, IX, and X; chemoreceptors and baroreceptors connect to [[sensory-receptors]]
 - Chapter 12 (CNS) links: [[brain-stem]] (where the cranial nerve nuclei sit), [[cerebral-cortex]] (visual and olfactory cortex)
 - Own pages: [[optic-nerve]], [[vagus-nerve]]
+- Ch. 7: the skull has about 85 named openings, the most important carrying the spinal cord, major brain vessels, and the 12 pairs of cranial nerves (p. 202). The skull openings in the table above match Ch. 7: cribriform foramina (I), optic canals (II), superior orbital fissure (III, IV, VI), foramen rotundum and foramen ovale (branches of V), internal acoustic meatus (VII, VIII), stylomastoid foramen (VII), jugular foramen (IX, X, XI), and hypoglossal canal (XII) (pp. 202, 208–210). Table 7.1 adds that the superior orbital fissure also carries the ophthalmic division of V (p. 216) (Textbook, pp. 199–217). See [[cranial-bones]] and [[skull]].
+- Ch. 10: the facial nerve (VII) innervates all the muscles of facial expression (p. 333); the mandibular branch of V supplies all four pairs of chewing muscles, and the hypoglossal nerve (XII) supplies all the extrinsic tongue muscles (p. 336); the digastric is split, with V to its anterior belly and VII to its posterior belly (p. 338) (Textbook, pp. 323–338). The accessory nerve (XI) supplies the sternocleidomastoid together with C₂–C₃ (p. 340) and the trapezius together with C₃–C₄ (p. 352) (Textbook, pp. 339–353). See [[muscles-of-facial-expression]] and [[muscles-of-mastication-and-tongue]].
 
 ## Function
 Special senses of the head, general sensation of the face, movement of the eyes, face, jaw, tongue, throat, and neck, glands of the head, and (through the vagus) parasympathetic control of the heart, lungs, and digestion.
@@ -186,3 +188,10 @@ Special senses of the head, general sensation of the face, movement of the eyes,
 - [[olfactory-bulb]]
 - [[optic-nerve]]
 - [[vagus-nerve]]
+- [[skull]]
+- [[muscles-of-facial-expression]]
+- [[muscles-of-the-pectoral-girdle]]
+- [[muscles-of-mastication-and-tongue]]
+- [[neck-and-vertebral-column-muscles]]
+- [[cranial-bones]]
+- [[anterior-neck-and-throat-muscles]]

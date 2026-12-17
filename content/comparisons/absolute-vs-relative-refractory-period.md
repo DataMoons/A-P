@@ -3,7 +3,7 @@ title: "Absolute vs. relative refractory period"
 type: comparison
 unit: Nervous tissue
 chapter: 11
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [nervous-tissue, action-potential, refractory-period]
 ---
 
@@ -32,6 +32,7 @@ All from p. 410 and Figure 11.13 (Textbook, pp. 405–411).
 ## Common mix-ups
 - **Why one-way travel?** The membrane just behind the AP is in its *absolute* refractory period (Na⁺ channels inactivated), so the AP can only move forward. An electrode in the middle of an axon sends APs both ways.
 - **Coding intensity:** stronger stimuli give more frequent APs by firing during the *relative* period, not by making bigger APs.
+- **Muscle fibers (Ch. 9):** a skeletal muscle fiber can't be stimulated again until repolarization is complete (p. 296), and in wave summation the refractory period is always honored: a second stimulus arriving before repolarization is complete causes no summation (p. 300) (Textbook, pp. 294–309). See [[muscle-twitch-and-graded-responses]].
 
 ## Memory aids
 - The book's dog: an *absolutely* refractory dog won't come however loudly you call; a *relatively* refractory dog will come if you call loudly enough that he knows you mean it.
@@ -48,3 +49,4 @@ All from p. 410 and Figure 11.13 (Textbook, pp. 405–411).
 
 ## Related pages
 - [[action-potential]]
+- [[muscle-twitch-and-graded-responses]]

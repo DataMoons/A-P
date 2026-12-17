@@ -104,3 +104,4 @@ Because enzymes are reused, cells need only small amounts; most enzymes catalyze
 - [[dna-replication]]
 - [[cell-signaling]]
 - [[lysosomes-vs-peroxisomes]]
+- [[muscle-metabolism]]

@@ -3,7 +3,7 @@ title: "Median nerve"
 type: structure
 unit: PNS
 chapter: 13
-updated: 2026-12-01
+updated: 2026-12-17
 tags: [spinal-nerves, plexus, upper-limb, clinical]
 ---
 
@@ -24,6 +24,7 @@ The median nerve runs straight down the middle of the arm and forearm into the h
 The median nerve forms from two branches, one from the **medial cord** (C₈, T₁) and one from the **lateral cord** (C₅–C₇) (Table 13.4, p. 510). It descends through the arm to the anterior forearm, where it gives branches to the skin and to most of the flexor muscles: palmaris longus, flexor carpi radialis, flexor digitorum superficialis, flexor pollicis longus, the lateral half of flexor digitorum profundus, and the pronators. In the hand it supplies **five intrinsic muscles of the lateral palm** (p. 512).
 
 Its skin area is the lateral two-thirds of the palm side of the hand, plus the back of fingers 2 and 3.
+- Ch. 10: the median nerve supplies most of the anterior forearm flexors and both pronators (pp. 358–360), and in the hand the abductor pollicis brevis, flexor pollicis brevis, opponens pollicis, and the lateral two lumbricals (pp. 364, 366). At the wrist it lies lateral to the palmaris longus tendon, so that tendon can guide clinicians to the nerve (p. 358) (Textbook, pp. 354–366). See [[forearm-muscles]] and [[hand-intrinsic-muscles]].
 
 ## Location & relationships
 From the lateral and medial cords in the axilla, down the arm, along the midline of the anterior forearm and wrist, into the lateral palm.
@@ -45,6 +46,7 @@ Pronates the forearm, flexes the hand and fingers, and opposes the thumb. With t
 - **Median nerve injury:** the median nerve is damaged → the opposed thumb and index finger can't work together well → poor pincer grasp, so picking up small objects is hard. Because it runs down the midline of the forearm and wrist, it is often injured in cuts (Textbook, pp. 507–516).
 - **Carpal tunnel syndrome:** the median nerve is compressed (Textbook, pp. 507–516). The sources don't list the resulting symptoms. The textbook covers carpal tunnel syndrome in more detail on p. 234, which isn't in the wiki's sources.
 - Signs to watch for (general nursing knowledge): numbness or tingling in the thumb, index, and middle fingers, dropping small objects, trouble buttoning or writing, and, after a wrist cut, numbness or trouble touching the thumb to each fingertip.
+- **Carpal tunnel syndrome (Ch. 7, Homeostatic Imbalance 7.6):** the carpus is concave anteriorly and roofed by a ligament, forming the carpal tunnel, which the median nerve shares with several long tendons. Overused, inflamed tendons swell and compress the nerve → tingling and numbness of the areas it serves and weakened thumb movements; pain is worst at night. Risk factors: female gender, fluid retention, nerve-damaging conditions, and certain workplace activities. Treatment: splinting the wrist during sleep, or surgery (p. 234) (Textbook, pp. 230–247). See [[upper-limb-bones]].
 
 ## Common mix-ups
 - **Median vs. ulnar:** median = lateral (thumb) side of the hand; ulnar = medial (little finger) side.
@@ -66,6 +68,7 @@ Pronates the forearm, flexes the hand and fingers, and opposes the thumb. With t
 
 ## Open questions
 - The textbook refers to p. 234 for more on carpal tunnel syndrome; that page isn't in the wiki's sources, so the page doesn't describe the carpal tunnel itself.
+- Ch. 7 now supplies p. 234 (carpal tunnel syndrome, added under Clinical connection), so the question above is answered.
 
 ## Related pages
 - [[axillary-nerve]]
@@ -77,3 +80,7 @@ Pronates the forearm, flexes the hand and fingers, and opposes the thumb. With t
 - [[radial-vs-median-vs-ulnar-nerve-injuries]]
 - [[spinal-nerves]]
 - [[ulnar-nerve]]
+- [[upper-limb-bones]]
+- [[hand-intrinsic-muscles]]
+- [[forearm-muscles]]
+- [[flexors-vs-extensors-of-the-forearm]]

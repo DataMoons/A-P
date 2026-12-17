@@ -3,7 +3,7 @@ title: "Glycocalyx"
 type: structure
 unit: Cells
 chapter: 3
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [cell, plasma-membrane, glycocalyx, cell-recognition, clinical]
 ---
 
@@ -43,7 +43,7 @@ Chapter 2 notes that the carbohydrates on glycolipids determine blood type and p
 - See textbook Figure 3.3d, p. 66: a glycoprotein used as an identification tag for cell-cell recognition.
 
 ## Clinical connection
-- **Cancer (Homeostatic Imbalance 3.1, p. 67):** definite changes occur in the glycocalyx of a cell that is becoming cancerous → a cancer cell's glycocalyx may change almost continuously → it keeps ahead of immune system recognition mechanisms and avoids destruction (Textbook, pp. 60–68). Cancer is covered on pp. 144–145.
+- **Cancer (Homeostatic Imbalance 3.1, p. 67):** definite changes occur in the glycocalyx of a cell that is becoming cancerous → a cancer cell's glycocalyx may change almost continuously → it keeps ahead of immune system recognition mechanisms and avoids destruction (Textbook, pp. 60–68). Cancer itself is covered on [[cancer]] (Ch. 4, pp. 144–145).
 
 ## Common mix-ups
 - **Glycocalyx vs. extracellular matrix:** the glycocalyx is the cell's own sugar coat on its membrane; the extracellular matrix is the protein-and-polysaccharide mesh *between* cells that acts as "cell glue."
@@ -63,3 +63,4 @@ Chapter 2 notes that the carbohydrates on glycolipids determine blood type and p
 - [[plasma-membrane]]
 - [[membrane-proteins]]
 - [[carbohydrates]]
+- [[cancer]]

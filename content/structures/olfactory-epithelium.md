@@ -3,7 +3,7 @@ title: "Olfactory epithelium"
 type: structure
 unit: Special senses
 chapter: 15
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [special-senses, smell, chemoreceptors]
 ---
 
@@ -91,3 +91,6 @@ Each receptor cell carries only one of the roughly 350 odorant receptor types (T
 - [[cilia-and-microvilli]]
 - [[nervous-tissue-development]]
 - [[multipolar-vs-bipolar-vs-unipolar-neurons]]
+- [[mucous-membranes]]
+- [[orbits-and-nasal-cavity]]
+- [[cranial-bones]]

@@ -46,3 +46,5 @@ Ask: does the response *undo* the change (negative) or *amplify* it (positive)? 
 
 ## Related pages
 - [[homeostasis]]
+- [[bone-remodeling]]
+- [[skin-functions]]

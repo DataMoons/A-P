@@ -3,7 +3,7 @@ title: "Neuromuscular junction"
 type: structure
 unit: PNS
 chapter: 13
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [motor, synapse]
 ---
 
@@ -23,6 +23,7 @@ The neuromuscular junction is the spot where a motor nerve meets a skeletal musc
 - **ACh receptors**: receptors on the sarcolemma that are also ligand-gated ion channels
 - **End plate potential**: the local, graded depolarization of the sarcolemma when ACh binds
 - **Acetylcholinesterase**: the enzyme in the cleft that breaks down ACh
+- **Motor end plate**: Ch. 9's other name for the neuromuscular junction (p. 290) (Textbook, pp. 279–293)
 
 ## Precise explanation
 Somatic motor fibers that serve skeletal muscle form neuromuscular junctions. Each axon branch ends on a single muscle fiber, dividing into axon terminals over the sarcolemma's junctional folds. The terminals contain mitochondria and synaptic vesicles of ACh (Textbook, pp. 517–527).
@@ -35,6 +36,8 @@ Somatic motor fibers that serve skeletal muscle form neuromuscular junctions. Ea
 5. Acetylcholinesterase in the cleft breaks down ACh, ending its effect.
 
 Because ACh opens ion channels directly, somatic responses are fast, unlike autonomic endings, whose transmitters work through second messengers (see [[somatic-vs-autonomic-motor-endings]]).
+- Ch. 9: the somatic motor neurons serving skeletal muscle reside in the spinal cord, except those supplying the head and neck (p. 290). Each muscle fiber has only one neuromuscular junction, about midway along its length (p. 290). The axon terminal and fiber are 50–80 nm apart, and the synaptic cleft is filled with a gel rich in glycoproteins and collagen fibers (p. 290). The junctional folds give a large surface area for thousands of ACh receptors, and each receptor is a chemically gated ion channel (p. 290). When the action potential arrives, voltage-gated Ca²⁺ channels open, and Ca²⁺ entering the terminal triggers exocytosis of ACh (Focus Figure 9.1, p. 292). ACh's effects end by acetylcholinesterase breakdown into acetic acid and choline and by diffusion away from the junction (pp. 292–293) (Textbook, pp. 279–293). The junction sets the stage for [[excitation-contraction-coupling]] (Focus Figure 9.2, pp. 294–295) (Textbook, pp. 294–309). See [[skeletal-muscle-fiber]] and [[motor-unit]].
+- Ch. 9 (development): ACh receptors first sprout over the whole surface of developing myoblasts; invading nerve endings release a growth factor that clusters the receptors at the forming neuromuscular junction (p. 316) (Textbook, pp. 310–319). See [[muscle-development-and-aging]].
 
 ## Location & relationships
 On every skeletal muscle fiber, at the end of a somatic motor axon from a lower motor neuron in the ventral horn (see [[upper-vs-lower-motor-neurons]]).
@@ -46,7 +49,14 @@ On every skeletal muscle fiber, at the end of a somatic motor axon from a lower 
 Converts a motor nerve impulse into a skeletal muscle action potential and contraction, and shuts the signal off quickly by breaking down ACh.
 
 ## Figures in the textbook
-- See textbook p. 517: the motor endings text. The neuromuscular junction figure itself is in Chapter 9 (Focus Figure 9.1), which isn't among the sources.
+- See textbook p. 517: the motor endings text. The neuromuscular junction figure itself is Focus Figure 9.1 in Chapter 9 (embedded below).
+- See textbook Figure 9.7, p. 291: a motor neuron runs from the spinal cord to the muscle; its axon terminals form the neuromuscular junction on a muscle fiber, with the synaptic cleft and junctional folds of the sarcolemma.
+- See textbook Focus Figure 9.1, p. 292: events at the neuromuscular junction: the action potential arrives at the axon terminal; voltage-gated Ca²⁺ channels open and Ca²⁺ enters; Ca²⁺ triggers exocytosis of ACh from synaptic vesicles; ACh diffuses across the synaptic cleft and binds ACh receptors; the opened channels let Na⁺ in and K⁺ out, producing the end plate potential; acetylcholinesterase breaks ACh down (Textbook, pp. 279–293).
+- See textbook Figure 9.8, p. 293: the end plate potential spreads to voltage-gated Na⁺ channels, and the action potential then travels along the sarcolemma (depolarization, then repolarization).
+
+## Clinical connection
+- **Myasthenia gravis (Ch. 9, Homeostatic Imbalance 9.2):** an autoimmune disease in which the immune system destroys ACh receptors → a shortage of ACh receptors, so ACh can't stimulate the fibers normally → drooping upper eyelids, difficulty swallowing and talking, and generalized muscle weakness (p. 293) (Textbook, pp. 279–293). The source names no treatment. See [[muscle-clinical-terms]].
+  - Signs to watch for (general nursing knowledge): drooping eyelids, double vision, slurred or nasal speech, choking or coughing with swallowing, and weakness that worsens with activity.
 
 ## Common mix-ups
 - **End plate potential vs. action potential:** the end plate potential is graded and local, at the junction; it triggers the action potential, which spreads along the whole fiber.
@@ -67,8 +77,7 @@ Converts a motor nerve impulse into a skeletal muscle action potential and contr
 > One.
 
 ## Open questions
-- The sources cover the neuromuscular junction only briefly (p. 517); the detailed figure and muscle-contraction coupling are in Chapter 9, which isn't in the wiki's sources.
-- The sources name no disorders or drugs that act at the neuromuscular junction, so the page has no clinical section.
+- None right now.
 
 ## Related pages
 - [[motor-control-levels]]
@@ -85,3 +94,11 @@ Converts a motor nerve impulse into a skeletal muscle action potential and contr
 - [[graded-potentials]]
 - [[action-potential]]
 - [[neurotransmitters]]
+- [[muscle-tissue]]
+- [[motor-unit]]
+- [[skeletal-muscle]]
+- [[skeletal-muscle-fiber]]
+- [[muscle-clinical-terms]]
+- [[muscle-development-and-aging]]
+- [[excitation-contraction-coupling]]
+- [[skeletal-vs-smooth-muscle-contraction]]

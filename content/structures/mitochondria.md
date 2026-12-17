@@ -3,7 +3,7 @@ title: "Mitochondria"
 type: structure
 unit: Cells
 chapter: 3
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [cell, organelles, mitochondria, atp, cellular-respiration]
 ---
 
@@ -37,9 +37,11 @@ Mitochondria are the cell's power plants. They break down food fuels using oxyge
 - In the [[cytoplasm]]; they "generally cluster where the action is" (p. 83)
 - Attach to microtubules and are moved by motor proteins (p. 89; see [[cytoskeleton]]) (Textbook, pp. 87–95)
 - The nuclear envelope is a double membrane separated by a fluid-filled space, "like the mitochondrial membrane" (p. 92) (Textbook, pp. 87–95); see [[nucleus]]
+- Ch. 4: brown fat contains abundant mitochondria that use lipid fuels to generate heat instead of making ATP (p. 130) (Textbook, pp. 127–137). See [[adipose-tissue]].
 
 ## Function
 - Provide most of the cell's ATP supply; the "powerhouse of the cell" (Table 3.4)
+- Ch. 9: during rest and light to moderate exercise, 95% of the ATP for muscle activity comes from aerobic respiration in the mitochondria, yielding about 32 ATP per glucose (p. 305). Endurance (aerobic) exercise increases the number of mitochondria in muscle fibers (p. 309) (Textbook, pp. 294–309). See [[muscle-metabolism]] and [[exercise-effects-on-muscle]].
 
 ## Key numbers
 - Hundreds per cell in busy cells such as kidney and liver cells; just a few in relatively inactive cells such as certain lymphocytes (Textbook, pp. 78–86)
@@ -74,3 +76,7 @@ Mitochondria are the cell's power plants. They break down food fuels using oxyge
 - [[nucleus]]
 - [[apoptosis-and-autophagy]]
 - [[cell-aging-and-development]]
+- [[adipose-tissue]]
+- [[muscle-metabolism]]
+- [[exercise-effects-on-muscle]]
+- [[aerobic-vs-anaerobic-muscle-metabolism]]

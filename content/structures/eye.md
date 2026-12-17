@@ -3,7 +3,7 @@ title: "Eye"
 type: structure
 unit: Special senses
 chapter: 15
-updated: 2026-11-30
+updated: 2026-12-17
 tags: [eye, vision, special-senses]
 ---
 
@@ -46,6 +46,7 @@ How light is focused on the retina is covered in [[focusing-light]]; how the ret
 - The optic nerve (cranial nerve II) leaves the back of the eye; the extrinsic eye muscles are served by cranial nerves III, IV, and VI ([[cranial-nerves]]).
 - Own pages: [[accessory-eye-structures]], [[lacrimal-apparatus]], [[extrinsic-eye-muscles]], [[eye-tunics]], [[cornea]], [[choroid]], [[ciliary-body]], [[iris]], [[retina]], [[lens]], [[eye-chambers-and-humors]]
 - Related: [[sensory-receptors]], [[visual-pathway]], [[special-senses-development]]
+- Ch. 7: the walls of each orbit are formed by parts of seven bones: the frontal, sphenoid, zygomatic, maxilla, palatine, lacrimal, and ethmoid (p. 212) (Textbook, pp. 199–217). See [[orbits-and-nasal-cavity]].
 
 ## Function
 Vision: the eye admits light, focuses it on the retina, and turns it into nerve signals carried to the brain by the optic nerve. The accessory structures protect, lubricate, and move it.
@@ -101,3 +102,4 @@ Each part has its own disorders, covered on its page: chalazion, sty, and conjun
 - [[special-senses-development]]
 - [[visual-pathway]]
 - [[optic-nerve]]
+- [[orbits-and-nasal-cavity]]

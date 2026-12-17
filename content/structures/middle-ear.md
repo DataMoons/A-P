@@ -3,7 +3,7 @@ title: "Middle ear (tympanic cavity)"
 type: structure
 unit: Special senses
 chapter: 15
-updated: 2026-11-30
+updated: 2026-12-17
 tags: [special-senses, ear, hearing, ossicles]
 ---
 
@@ -74,6 +74,8 @@ When loud sounds hit the ears, both contract **reflexively** to limit the ossicl
   - Signs to watch for (general nursing knowledge): ear pain, tugging at the ear in young children, fever, irritability, and trouble hearing, often after a cold or sore throat.
   - Otitis media is sometimes treated with antibiotics (Textbook, pp. 575–585).
 - **Unequal pressure:** the pharyngotympanic tube stays closed while outside pressure changes (as in an airplane) → the eardrum can't vibrate freely → sounds are distorted until the tube opens and pressure equalizes (Textbook, pp. 575–585).
+- **Mastoiditis (Ch. 7, Homeostatic Imbalance 7.1):** the mastoid process is full of air cells next to the middle ear cavity, a high-risk area for infections spreading from the throat → infection of the mastoid air cells, "notoriously difficult to treat"; because only a very thin bony plate separates the air cells from the brain, the infection may spread to the brain (p. 209) (Textbook, pp. 199–217). See [[cranial-bones]].
+  - Signs to watch for (general nursing knowledge): pain, redness, or swelling behind the ear, ear drainage, and fever.
 
 ## Common mix-ups
 - **Oval vs. round window:** oval is superior and holds the stapes; round is inferior and is covered by membrane at the end of the scala tympani.
@@ -111,3 +113,5 @@ When loud sounds hit the ears, both contract **reflexively** to limit the ossicl
 - [[outer-ear]]
 - [[special-senses-development]]
 - [[ossicles]]
+- [[paranasal-sinuses]]
+- [[cranial-bones]]
