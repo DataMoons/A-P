@@ -3,7 +3,7 @@ title: "Ulnar nerve"
 type: structure
 unit: PNS
 chapter: 13
-updated: 2026-12-01
+updated: 2026-12-17
 tags: [spinal-nerves, plexus, upper-limb, clinical]
 ---
 
@@ -21,6 +21,7 @@ The ulnar nerve runs down the inner (little-finger) side of the arm, behind the 
 
 ## Precise explanation
 The ulnar nerve branches off the **medial cord** (C₈, T₁). It descends along the medial arm toward the elbow, swings **behind the medial epicondyle**, and follows the ulna along the medial forearm. There it supplies the **flexor carpi ulnaris** and the **medial half of flexor digitorum profundus** (the flexors the median nerve doesn't supply). It continues into the hand to supply **most intrinsic hand muscles** and the skin of the medial third of the hand, front and back (p. 512; Table 13.4, p. 510).
+- Ch. 10 names the ulnar nerve's hand muscles: the adductor pollicis, the hypothenar muscles (abductor, flexor, and opponens digiti minimi), the medial two lumbricals, and all the interossei (pp. 364, 366). In the forearm it supplies the flexor carpi ulnaris and the medial half of flexor digitorum profundus, and it lies lateral to the flexor carpi ulnaris tendon (pp. 358–359) (Textbook, pp. 354–366). See [[hand-intrinsic-muscles]] and [[forearm-muscles]].
 
 ## Location & relationships
 From the medial cord in the axilla, down the medial arm, behind the medial epicondyle, along the ulna, into the medial hand.
@@ -71,3 +72,7 @@ Flexes the hand and fingers, and (with the median nerve) adducts and abducts the
 - [[radial-nerve]]
 - [[radial-vs-median-vs-ulnar-nerve-injuries]]
 - [[spinal-nerves]]
+- [[upper-limb-bones]]
+- [[hand-intrinsic-muscles]]
+- [[forearm-muscles]]
+- [[flexors-vs-extensors-of-the-forearm]]

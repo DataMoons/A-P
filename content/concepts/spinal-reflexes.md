@@ -3,7 +3,7 @@ title: "Spinal reflexes"
 type: concept
 unit: PNS
 chapter: 13
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [reflexes, clinical, proprioceptors]
 ---
 
@@ -53,9 +53,11 @@ Many spinal reflexes work even if the brain is destroyed, as long as the cord wo
 - Side by side: [[stretch-vs-tendon-reflex]], [[plantar-reflex-vs-babinski-sign]]
 - Patellar reflex segments match the femoral nerve's rami: [[nerve-plexuses]]
 - Chapter 12 (CNS) links: spinal shock in [[spinal-cord-injuries]]
+- Ch. 8: the patellar ligament (a continuation of the quadriceps tendon) is the spot physicians tap to test the knee-jerk reflex (p. 271) (Textbook, pp. 264–275). See [[knee-joint]] and [[quadriceps-femoris]].
 
 ## Function
 Maintain muscle tone and posture, protect muscles and tendons, pull away from harm while keeping balance, and give clinicians a window into nervous system health.
+- Ch. 9: muscle tone (the slight contraction of relaxed muscles) comes from spinal reflexes that activate first one group of motor units and then another in response to activated stretch receptors in the muscles (p. 303) (Textbook, pp. 294–309). See [[muscle-twitch-and-graded-responses]].
 
 ## Key numbers
 - Muscle spindle: 3–10 intrafusal fibers, less than a quarter the size of extrafusal fibers (Textbook, pp. 517–527)
@@ -124,3 +126,7 @@ Exaggerated, distorted, or absent reflexes point to problems in specific nervous
 - [[visceral-reflexes]]
 - [[neural-integration]]
 - [[serial-vs-parallel-processing]]
+- [[leg-muscles]]
+- [[quadriceps-femoris]]
+- [[muscle-twitch-and-graded-responses]]
+- [[knee-joint]]

@@ -3,7 +3,7 @@ title: "Cerebellum"
 type: structure
 unit: CNS
 chapter: 12
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [brain, cerebellum, coordination, balance, clinical]
 ---
 
@@ -76,6 +76,7 @@ Anatomy, imaging, and patients with cerebellar injuries suggest it also plays a 
 - Talks to the cerebral motor cortex only indirectly, through the thalamus's ventral lateral nuclei (see [[diencephalon]]); in this way it resembles the [[basal-nuclei]].
 - Receives stretch information from the inferior olivary nuclei of the medulla.
 - Related: [[motor-control-levels]], [[cerebral-cortex]], [[brain-regions-functions]], [[spinal-reflexes]], [[sensory-receptors]]
+- Ch. 7: the cerebellum sits in the posterior cranial fossa, whose walls are formed by the occipital bone (pp. 201–202) (Textbook, pp. 199–217). See [[skull]] and [[cranial-bones]].
 
 ## Function
 - Processes information from the cerebral motor cortex, proprioceptors, and visual and equilibrium pathways
@@ -150,3 +151,5 @@ Anatomy, imaging, and patients with cerebellar injuries suggest it also plays a 
 - [[ventricles]]
 - [[equilibrium-pathway]]
 - [[multipolar-vs-bipolar-vs-unipolar-neurons]]
+- [[skull]]
+- [[cranial-bones]]

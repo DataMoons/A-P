@@ -41,3 +41,4 @@ Count the presynaptic neurons: **one** neuron firing fast = temporal; **several*
 - [[epsp-vs-ipsp]]
 - [[graded-potentials]]
 - [[action-potential]]
+- [[muscle-twitch-and-graded-responses]]

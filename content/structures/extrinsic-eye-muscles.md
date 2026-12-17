@@ -106,3 +106,5 @@ Aim each eye, keep both eyes coordinated on the same target, help maintain the e
 - [[oculomotor-vs-trochlear-vs-abducens]]
 - [[focusing-light]]
 - [[visual-pathway]]
+- [[muscles-of-facial-expression]]
+- [[orbits-and-nasal-cavity]]

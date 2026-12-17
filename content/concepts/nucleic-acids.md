@@ -3,7 +3,7 @@ title: "Nucleic acids (DNA and RNA)"
 type: concept
 unit: Chemistry
 chapter: 2
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [biochemistry, organic-compounds, nucleic-acids, dna, rna, genetics]
 ---
 
@@ -40,6 +40,7 @@ Comparison table: [[dna-vs-rna]].
 - Sugars ribose and deoxyribose are pentose [[carbohydrates]].
 - [[atp]] is a modified RNA nucleotide (adenine + ribose + three phosphates).
 - DNA directs synthesis of [[proteins]], including [[enzymes]].
+- Ch. 8: uric acid is a normal waste product of nucleic acid metabolism, ordinarily excreted in urine. In gouty arthritis, excess blood uric acid is deposited as needle-shaped urate crystals in joint soft tissues; patients are advised to avoid foods high in purine-containing nucleic acids, such as liver, kidneys, and sardines (p. 275) (Textbook, pp. 264–275). See [[osteoarthritis-vs-rheumatoid-arthritis-vs-gout]].
 
 ## Figures in the textbook
 - See textbook Figure 2.25, p. 54: (a) two nucleotides (phosphate, deoxyribose, adenine; thymine, sugar, phosphate) joined by hydrogen bonds between complementary bases; (b) the double helix, with sugar-phosphate backbones and base-pair rungs (A–T, C–G).
@@ -80,3 +81,5 @@ Comparison table: [[dna-vs-rna]].
 - [[dna-replication]]
 - [[protein-synthesis]]
 - [[mrna-vs-trna-vs-rrna]]
+- [[osteoarthritis-vs-rheumatoid-arthritis-vs-gout]]
+- [[joint-injuries-and-disorders]]

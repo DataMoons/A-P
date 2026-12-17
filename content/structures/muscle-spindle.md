@@ -99,3 +99,4 @@ Stretch reflexes test the whole spindle circuit: receptor, sensory neuron, cord,
 - [[spinal-reflexes]]
 - [[stretch-vs-tendon-reflex]]
 - [[tendon-organ]]
+- [[muscle-twitch-and-graded-responses]]

@@ -3,7 +3,7 @@ title: "Neurons"
 type: structure
 unit: Nervous tissue
 chapter: 11
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [nervous-tissue, neurons, cell-body, dendrites, axon]
 ---
 
@@ -147,3 +147,4 @@ Most cell bodies are in the CNS, protected by the skull and vertebral column. CN
 - [[nervous-tissue-clinical-terms]]
 - [[postsynaptic-potentials]]
 - [[nerve-regeneration]]
+- [[nervous-tissue]]

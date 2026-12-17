@@ -66,3 +66,4 @@ Adducts the thigh; sensation from the inner thigh and the hip and knee joints.
 - [[peripheral-nervous-system]]
 - [[sciatic-nerve]]
 - [[spinal-nerves]]
+- [[hip-and-thigh-muscles]]

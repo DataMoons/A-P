@@ -3,7 +3,7 @@ title: "Hyperplasia vs. hypertrophy"
 type: comparison
 unit: Cells
 chapter: 3
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [cell, growth, hyperplasia, hypertrophy, clinical]
 ---
 
@@ -20,6 +20,7 @@ Both make a tissue or organ bigger. Hyperplasia adds more cells; hypertrophy mak
 
 ## How to tell them apart
 Hyper**plasia** = more cells (*plas* = grow, p. 110). Hyper**trophy** = bigger cells.
+- Ch. 9: the added bulk from resistance exercise mainly reflects bigger individual muscle fibers rather than more fibers (pp. 307, 310) (Textbook, pp. 294–309; pp. 310–319). Both skeletal and cardiac muscle hypertrophy in response to increased load in adults (p. 317) (Textbook, pp. 310–319). See [[exercise-effects-on-muscle]].
 
 ## Word roots
 - **hyper** = over; **plas** = grow → hyperplasia (book, p. 110)
@@ -32,3 +33,7 @@ Hyper**plasia** = more cells (*plas* = grow, p. 110). Hyper**trophy** = bigger c
 ## Related pages
 - [[cell-aging-and-development]]
 - [[cell-cycle]]
+- [[cancer]]
+- [[muscle-development-and-aging]]
+- [[exercise-effects-on-muscle]]
+- [[muscle-force-velocity-and-duration]]

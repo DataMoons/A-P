@@ -3,7 +3,7 @@ title: "Levels of structural organization"
 type: concept
 unit: Orientation
 chapter: 1
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [orientation, organization, cells, tissues, organs]
 ---
 
@@ -34,6 +34,7 @@ The six levels, simplest to most complex (pp. 4–5; Figure 1.2):
 ## Location & relationships
 - One of the chapter's three unifying concepts ("the hierarchy of structural organization"), with the complementarity of structure and function ([[anatomy-and-physiology]]) and [[homeostasis]]
 - Next level up from organs: [[organ-systems]]
+- Ch. 4: most organs contain all four tissue types, and how the tissues are arranged determines an organ's structure and capabilities (p. 116) (Textbook, pp. 115–126). See [[tissues-and-histology]].
 
 ## Figures in the textbook
 - See textbook Figure 1.2, p. 4: levels of structural organization, using the cardiovascular system: chemical level (atoms combine to form molecules) → cellular level (an organelle inside a smooth muscle cell) → tissue level (smooth muscle tissue) → organ level (a blood vessel, labeled with smooth muscle tissue, connective tissue, and epithelial tissue) → organ system level (cardiovascular system: heart and blood vessels) → organismal level (a soccer player).
@@ -63,3 +64,5 @@ The six levels, simplest to most complex (pp. 4–5; Figure 1.2):
 - [[anatomy-and-physiology]]
 - [[organ-systems]]
 - [[cell-theory]]
+- [[connective-tissue]]
+- [[tissues-and-histology]]

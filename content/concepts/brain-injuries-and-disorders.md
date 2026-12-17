@@ -3,7 +3,7 @@ title: "Brain injuries and disorders"
 type: concept
 unit: CNS
 chapter: 12
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [clinical, brain-injury, stroke, degenerative-disease]
 ---
 
@@ -93,6 +93,8 @@ CVAs are the most common nervous system disorder and the third leading cause of 
   - Signs to watch for (general nursing knowledge): fall risk from the shuffling gait, and trouble swallowing; timing doses consistently matters for symptom control.
 - **Huntington's disease:** mutant huntingtin builds up → basal nuclei, then cortex, degenerate → wild, jerky "flapping" movements (chorea) early on, mental deterioration later; usually fatal within 15 years (Textbook, pp. 459–469; pp. 470–484).
   - Treatment: usually drugs that block, rather than enhance, dopamine's effects (Textbook, pp. 470–484). The chapter summary says Parkinson's and Huntington's involve too little or too much dopamine (Textbook, pp. 484–487).
+- **Facial muscle effects (Ch. 10):** the facial muscles' role in nonverbal communication shows when they are paralyzed, as in some stroke victims, and in the expressionless "mask" of patients with Parkinson's disease (p. 333) (Textbook, pp. 323–338). See [[muscles-of-facial-expression]].
+  - Signs to watch for (general nursing knowledge): drooping of one side of the face or mouth, an uneven smile, and a fixed, unblinking facial expression.
 
 ## Common mix-ups
 - **Concussion vs. contusion:** concussion = usually temporary change in function; contusion = bruising with permanent damage.
@@ -151,3 +153,4 @@ CVAs are the most common nervous system disorder and the third leading cause of 
 - [[substantia-nigra]]
 - [[wernickes-area]]
 - [[conduction-velocity]]
+- [[muscles-of-facial-expression]]

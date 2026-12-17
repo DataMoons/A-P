@@ -3,7 +3,7 @@ title: "Mitosis (phases of cell division)"
 type: concept
 unit: Cells
 chapter: 3
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [cell, cell-division, mitosis, cytokinesis, m-phase]
 ---
 
@@ -99,3 +99,5 @@ Mitosis is how a cell splits its nucleus so that each of two new cells gets an i
 - [[centrioles]]
 - [[cytoskeleton]]
 - [[nucleus]]
+- [[tissue-development-and-aging]]
+- [[cancer]]

@@ -113,3 +113,8 @@ Breakfast at 8, lunch at 12, dinner at 5, bed at 5, and 1 midnight snack: 8 cerv
 - [[autonomic-nervous-system]]
 - [[sympathetic-division]]
 - [[sympathetic-trunk]]
+- [[abdominal-wall-muscles]]
+- [[neck-and-vertebral-column-muscles]]
+- [[vertebrae]]
+- [[breathing-muscles]]
+- [[vertebral-column]]

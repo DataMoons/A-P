@@ -3,7 +3,7 @@ title: "Dendrites vs. axons"
 type: comparison
 unit: Nervous tissue
 chapter: 11
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [nervous-tissue, neurons, dendrites, axon]
 ---
 
@@ -55,3 +55,4 @@ Count and direction: many processes carrying signals *in* = dendrites; one proce
 - [[myelinated-vs-nonmyelinated-fibers]]
 - [[graded-potentials]]
 - [[action-potential]]
+- [[nervous-tissue]]

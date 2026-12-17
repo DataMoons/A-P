@@ -3,7 +3,7 @@ title: "Lacrimal apparatus"
 type: structure
 unit: Special senses
 chapter: 15
-updated: 2026-11-30
+updated: 2026-12-17
 tags: [eye, accessory-structures, tears]
 ---
 
@@ -49,6 +49,7 @@ The lacrimal apparatus is the lacrimal gland and the ducts that drain lacrimal s
 - The nasal mucosa is continuous with the lining of the lacrimal duct system.
 - The facial nerve (VII) carries parasympathetic fibers to the lacrimal gland (Ch. 13, p. 503; [[cranial-nerves]]) (Textbook, pp. 497–506).
 - One of the accessory structures of the [[eye]]; the others are on [[accessory-eye-structures]] and [[extrinsic-eye-muscles]].
+- Ch. 7: the lacrimal sac sits in the lacrimal fossa, formed by a deep groove in the lacrimal bone of the medial orbit wall (p. 212; Table 7.1, p. 217) (Textbook, pp. 199–217). See [[facial-bones]] and [[orbits-and-nasal-cavity]].
 
 ## Function
 Keeps the eye surface moist, lubricated, clean, and protected from bacteria; washes away irritants.
@@ -81,3 +82,5 @@ Keeps the eye surface moist, lubricated, clean, and protected from bacteria; was
 - [[accessory-eye-structures]]
 - [[cranial-nerves]]
 - [[eye]]
+- [[facial-bones]]
+- [[orbits-and-nasal-cavity]]

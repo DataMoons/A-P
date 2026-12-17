@@ -3,7 +3,7 @@ title: "Spinal cord"
 type: structure
 unit: CNS
 chapter: 12
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [spinal-cord, cns, anatomy]
 ---
 
@@ -47,6 +47,7 @@ The spinal cord lies in the vertebral column, running from the foramen magnum to
 - Gives rise to the 31 pairs of [[spinal-nerves]] through dorsal and ventral roots, which are part of the [[peripheral-nervous-system]] (see [[roots-vs-rami]]).
 - Carries the ascending and descending tracts: [[spinal-cord-pathways]].
 - Related: [[spinal-cord-gray-and-white-matter]], [[spinal-cord-injuries]], [[cns-development-and-aging]], [[reflex-arc]], [[dermatomes]]
+- Ch. 7: the vertebral foramina of successive vertebrae form the vertebral canal that the cord passes through, and the spinal nerves leave through the intervertebral foramina (p. 220); the brain connects to the cord through the foramen magnum of the occipital bone (p. 202) (Textbook, pp. 199–217; pp. 218–229). See [[vertebrae]] and [[vertebral-column]].
 
 ## Function
 - **Conduction:** carries sensory information up to the brain and motor commands down from it.
@@ -71,6 +72,8 @@ The spinal cord lies in the vertebral column, running from the foramen magnum to
 - **Sensitivity to pressure:** the cord stretches with every bend, but it is exquisitely sensitive to direct pressure, and any localized injury causes some loss of function. See [[spinal-cord-injuries]].
 - **Reflex testing:** the knee-jerk test is a basic screening test for the spinal cord and upper brain centers (Textbook, pp. 470–484).
 - Signs to watch for (general nursing knowledge): headache, leakage at the puncture site, or new leg numbness or weakness after a lumbar puncture; and loss of movement or sensation below the level of a back or neck injury.
+- **Herniated disc (Ch. 7, Homeostatic Imbalance 7.2):** usually rupture of the anulus fibrosus followed by protrusion of the nucleus pulposus; if the protrusion presses on the spinal cord or the spinal nerves leaving it → numbness or excruciating pain (pp. 219–220) (Textbook, pp. 218–229). See [[vertebral-column]].
+  - Signs to watch for (general nursing knowledge): back pain that radiates down a limb, numbness or tingling, and weakness in a limb.
 
 ## Common mix-ups
 - **Cord vs. vertebral column length:** the cord ends at L₁–L₂, but the vertebral canal (and the dural sac to S₂) keeps going. Spinal nerve L₁ doesn't come from the cord at the L₁ vertebra.
@@ -124,3 +127,5 @@ The spinal cord lies in the vertebral column, running from the foramen magnum to
 - [[sympathetic-division]]
 - [[sympathetic-trunk]]
 - [[nervous-system-organization]]
+- [[vertebrae]]
+- [[vertebral-column]]

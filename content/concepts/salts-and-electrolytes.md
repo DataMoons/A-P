@@ -3,7 +3,7 @@ title: "Salts and electrolytes"
 type: concept
 unit: Chemistry
 chapter: 2
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [biochemistry, inorganic-compounds, electrolytes, ions]
 ---
 
@@ -22,6 +22,7 @@ Salts dissolved in water **dissociate** into their component ions (Figure 2.12).
 Salts, acids, and bases are all electrolytes: they ionize and dissociate in water and then conduct current.
 
 Salts common in the body: NaCl, CaCO₃ (calcium carbonate), and KCl (potassium chloride). The **most plentiful** body salts are the **calcium phosphates** that make bones and teeth hard.
+- Ch. 6: the body holds 1200–1400 g of calcium: more than 99% in bone minerals, 0.9% inside cells, and less than 0.1% in the extracellular fluid. Hormones use bone calcium as a "storage bank" to keep blood Ca²⁺ within 9–11 mg/dl (p. 189). Bone's inorganic hydroxyapatites (mineral salts) are 65% of bone by mass (p. 183) (Textbook, pp. 173–184; pp. 185–194). See [[bone-remodeling]].
 
 ## Function
 In ionized form, salts play vital roles (p. 39):
@@ -35,6 +36,7 @@ In ionized form, salts play vital roles (p. 39):
 
 ## Clinical connection
 - **Heavy metal toxicity:** toxic metals (arsenic, mercury, lead) or too much iron → toxic effects on the body (Textbook, p. 56). The book gives no further detail.
+- **Hypocalcemia and hypercalcemia (Ch. 6, Homeostatic Imbalance 6.1):** low blood Ca²⁺ causes hyperexcitability; high blood Ca²⁺ causes nonresponsiveness and inability to function (p. 189) (Textbook, pp. 185–194). See [[homeostasis]].
 
 ## Common mix-ups
 - **Salt vs. acid vs. base:** an acid releases H⁺, a base releases OH⁻ or takes up H⁺; a salt's ions are *neither* H⁺ nor OH⁻. All three are electrolytes.
@@ -59,3 +61,4 @@ In ionized form, salts play vital roles (p. 39):
 - [[water]]
 - [[resting-membrane-potential]]
 - [[active-transport]]
+- [[bone-remodeling]]

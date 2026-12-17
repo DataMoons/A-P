@@ -3,7 +3,7 @@ title: "Nervous system organization"
 type: concept
 unit: Nervous tissue
 chapter: 11
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [nervous-system, cns, pns, afferent, efferent, somatic, autonomic]
 ---
 
@@ -111,3 +111,4 @@ The book's second example: seeing a red light (sensory input), recognizing that 
 - [[cns-vs-pns-neuroglia]]
 - [[reflex-arc]]
 - [[neural-integration]]
+- [[nervous-tissue]]

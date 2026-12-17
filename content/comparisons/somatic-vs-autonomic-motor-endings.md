@@ -40,3 +40,4 @@ Skeletal muscle and only ACh, acting directly → somatic. Beads (varicosities),
 - [[ans-neurotransmitters-and-receptors]]
 - [[autonomic-nervous-system]]
 - [[somatic-vs-autonomic-nervous-system]]
+- [[smooth-muscle]]

@@ -3,7 +3,7 @@ title: "ATP (adenosine triphosphate)"
 type: concept
 unit: Chemistry
 chapter: 2
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [biochemistry, energy, atp, metabolism]
 ---
 
@@ -44,6 +44,10 @@ Figure 2.27, three kinds of work driven by ATP (each turns ATP into ADP + Pᵢ):
 - **Transport work:** phosphorylates transport proteins, activating them to move solutes (such as ions) across cell membranes.
 - **Mechanical work:** phosphorylates contractile proteins in muscle cells so they can contract (shorten).
 - **Chemical work:** phosphorylates key reactants, providing energy to drive energy-absorbing reactions.
+- Ch. 9: myosin itself splits ATP (acts as an ATPase) to power the cross bridges (p. 287) (Textbook, pp. 279–293). ATP moves and detaches cross bridges and runs the SR calcium pump and the Na⁺-K⁺ pump. Muscles store only 4 to 6 seconds' worth of ATP at most, and because ATP is the only energy source used directly for contraction, it is regenerated three ways: direct phosphorylation by creatine phosphate, anaerobic glycolysis, and aerobic respiration (pp. 303–304) (Textbook, pp. 294–309). See [[muscle-metabolism]].
+
+## Key numbers
+- ATP stored in muscle: 4 to 6 seconds' worth at most (p. 303) (Textbook, pp. 294–309)
 
 ## Figures in the textbook
 - See textbook Figure 2.26, p. 55: ATP = adenine + ribose (adenosine) + three phosphate groups; brackets show adenosine, AMP, ADP, and ATP; the bonds between phosphates are the high-energy bonds.
@@ -85,3 +89,6 @@ Glucose is a paycheck; ATP is the cash in your pocket.
 - [[translation]]
 - [[cell-signaling]]
 - [[axonal-transport]]
+- [[muscle-metabolism]]
+- [[sliding-filament-model]]
+- [[aerobic-vs-anaerobic-muscle-metabolism]]

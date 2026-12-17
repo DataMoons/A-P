@@ -3,7 +3,7 @@ title: "Cell development and aging"
 type: concept
 unit: Cells
 chapter: 3
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [cell, development, differentiation, aging, telomeres, clinical]
 ---
 
@@ -113,3 +113,7 @@ The summary condenses aging to chemical insults, progressive disorders of immuni
 - [[protein-synthesis]]
 - [[mitochondria]]
 - [[nucleus]]
+- [[tissue-development-and-aging]]
+- [[cancer]]
+- [[integumentary-development-and-aging]]
+- [[muscle-development-and-aging]]

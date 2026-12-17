@@ -74,3 +74,7 @@ Plantar flexes the foot, flexes the toes, runs the intrinsic foot muscles, and h
 - [[sciatic-nerve]]
 - [[spinal-nerves]]
 - [[spinal-reflexes]]
+- [[hamstrings]]
+- [[leg-muscles]]
+- [[foot-intrinsic-muscles]]
+- [[anterior-vs-posterior-leg-muscles]]

@@ -3,7 +3,7 @@ title: "Common fibular (peroneal) nerve"
 type: structure
 unit: PNS
 chapter: 13
-updated: 2026-12-01
+updated: 2026-12-17
 tags: [spinal-nerves, plexus, lower-limb, clinical]
 ---
 
@@ -26,6 +26,7 @@ The common fibular nerve is the second of the two nerves in the [[sciatic-nerve]
 **Muscles (Table 13.6):** the short head of biceps femoris, the fibular muscles, tibialis anterior, and the toe extensors; that is, the anterolateral leg muscles, which dorsiflex the foot.
 
 **Skin and joints:** the anterior and lateral leg and the top (dorsum) of the foot; branches also serve the knee joint.
+- Ch. 10: the deep fibular nerve supplies the anterior leg compartment (dorsiflexes the foot and extends the toes), and the superficial fibular nerve supplies the lateral compartment (plantar flexes and everts the foot) (p. 385). The common fibular nerve also supplies the short head of biceps femoris (p. 373) (Textbook, pp. 367–386). See [[leg-muscles]] and [[anterior-vs-posterior-leg-muscles]].
 
 ## Location & relationships
 Sciatic nerve → splits above the knee → around the neck of the fibula (superficial here) → anterolateral leg and top of the foot.
@@ -45,6 +46,8 @@ Dorsiflexes the foot and extends the toes; sensation from the front and side of 
 ## Clinical connection
 - **Common fibular compression:** the nerve is superficial at the head and neck of the fibula, so even a tight leg cast or lying too long on one side on a firm mattress can compress it → dorsiflexors lose their supply → **footdrop** (Textbook, pp. 507–516).
   - Signs to watch for (general nursing knowledge): numbness or tingling on the top of the foot, trouble pulling the toes up toward the shin, and a high-stepping or toe-dragging walk, especially after casting or long periods in bed.
+- **Foot drop (Ch. 10):** paralysis of the anterior leg muscles, which all dorsiflex the ankle → foot drop, so the leg must be lifted unusually high when walking to avoid tripping over the toes (p. 374) (Textbook, pp. 367–386).
+  - Signs to watch for (general nursing knowledge): toes dragging or catching, a high-stepping gait, and the foot slapping down with each step.
 
 ## Common mix-ups
 - **Common fibular vs. tibial:** common fibular = front and side of the leg, dorsiflexion, top of the foot; tibial = back of the leg, plantar flexion, sole.
@@ -65,9 +68,16 @@ Dorsiflexes the foot and extends the toes; sensation from the front and side of 
 > [!question]- Name two muscles the common fibular nerve supplies.
 > Any two of: tibialis anterior, the fibular muscles, the toe extensors, and the short head of biceps femoris.
 
+## Open questions
+- Ch. 10's Table 10.14 says the common fibular nerve supplies the short head of biceps femoris (p. 373), but Figure 10.26 labels the whole posterior thigh compartment "tibial nerve (portion of sciatic nerve)" (p. 385) (Textbook, pp. 367–386). Both kept.
+
 ## Related pages
 - [[nerve-plexuses]]
 - [[peripheral-nervous-system]]
 - [[sciatic-nerve]]
 - [[spinal-nerves]]
 - [[tibial-nerve]]
+- [[hamstrings]]
+- [[leg-muscles]]
+- [[foot-intrinsic-muscles]]
+- [[anterior-vs-posterior-leg-muscles]]

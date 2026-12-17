@@ -3,7 +3,7 @@ title: "Medical imaging"
 type: concept
 unit: Orientation
 chapter: 1
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [orientation, imaging, clinical, a-closer-look]
 ---
 
@@ -41,6 +41,7 @@ From A Closer Look, "Medical Imaging: Illuminating the Body" (pp. 16–17):
 | **Ultrasound** | High-frequency sound waves echo off tissues; no X rays, so thought to be safe for a developing fetus; real-time movement (heart valve motion, blood flow); inexpensive and easy to use | Monitoring a fetus; abdominal or pelvic disorders such as gallbladder disease; atherosclerosis and heart valve disorders | Air-filled structures (lungs) and structures surrounded by bone (brain and spinal cord) | Lower resolution (blurry) images, though sharpness is improving |
 
 **Sections, not 3-D (p. 15).** Some imaging devices produce sectional rather than three-dimensional images, so reading sections, especially transverse sections, is an important clinical skill ([[body-planes-and-sections]]). By convention, CT cross sections are shown as if the patient were lying on their back and viewed from the feet toward the head (p. 16).
+- Ch. 8: arthroscopy uses an arthroscope, a small instrument with a tiny lens and fiber-optic light source, to view a joint's interior; the surgeon can repair a ligament or remove cartilage fragments through one or more tiny slits (p. 273; Figure 8.13). An X ray shows a total knee replacement prosthesis (A Closer Look, p. 274) (Textbook, pp. 264–275). See [[joint-injuries-and-disorders]].
 
 ## Location & relationships
 - The tools of radiographic anatomy ([[anatomy-and-physiology]])
@@ -86,3 +87,6 @@ Conditions the box names, each with the imaging method the source pairs it with 
 - [[anatomy-and-physiology]]
 - [[body-planes-and-sections]]
 - [[isotopes-and-radioisotopes]]
+- [[tissues-and-histology]]
+- [[cancer]]
+- [[joint-injuries-and-disorders]]

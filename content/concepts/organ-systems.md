@@ -3,7 +3,7 @@ title: "Organ systems"
 type: concept
 unit: Orientation
 chapter: 1
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [orientation, organ-systems, organization]
 ---
 
@@ -79,3 +79,6 @@ An organ system is a team of organs working toward one job, like the heart and b
 - [[levels-of-structural-organization]]
 - [[necessary-life-functions]]
 - [[survival-needs]]
+- [[tissues-and-histology]]
+- [[skin]]
+- [[skin-functions]]

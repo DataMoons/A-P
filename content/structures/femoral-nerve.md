@@ -76,3 +76,5 @@ Flexes the thigh and extends the leg at the knee; sensation from the front of th
 - [[sciatic-nerve]]
 - [[spinal-nerves]]
 - [[spinal-reflexes]]
+- [[quadriceps-femoris]]
+- [[hip-and-thigh-muscles]]

@@ -3,7 +3,7 @@ title: "Homeostasis"
 type: concept
 unit: Orientation
 chapter: 1
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [orientation, homeostasis, feedback, control-systems, clinical]
 ---
 
@@ -47,6 +47,8 @@ Homeostasis is the body's way of keeping its inside conditions steady, like body
 - Other variables under negative feedback: heart rate, blood pressure, rate and depth of breathing, and blood levels of oxygen, carbon dioxide, and minerals.
 
 **Positive feedback (pp. 11–12).** Usually controls infrequent events that don't need continuous adjustment. Each step feeds the next, like waterfalls, amplifying the stimulus. Examples: labor contractions (oxytocin, a hypothalamic hormone, makes contractions more frequent and powerful, which releases more oxytocin, until birth ends the stimulus) and blood clotting (platelets stick to a torn vessel and release chemicals that attract more platelets until the plug forms; Figure 1.7). Because positive feedback can race out of control, it is rarely used for moment-to-moment well-being; some, like clotting, have only local effects. Full comparison: [[negative-vs-positive-feedback]] (Textbook, pp. 11–20).
+- Ch. 5: the skin is a thermoregulation effector. When body temperature rises, the nervous system dilates dermal blood vessels and sweat glands secrete vigorously; in the cold, dermal vessels constrict so warm blood bypasses the skin and heat is conserved (p. 164) (Textbook, pp. 161–168). See [[skin-functions]] and [[sweat-glands]].
+- Ch. 6: blood Ca²⁺ is kept within 9–11 mg/dl by negative feedback: falling blood Ca²⁺ triggers parathyroid hormone (PTH) release, PTH indirectly stimulates osteoclasts to resorb bone and release Ca²⁺, and as Ca²⁺ rises the stimulus for PTH ends (Figure 6.14, p. 189) (Textbook, pp. 185–194). See [[bone-remodeling]].
 
 ## Location & relationships
 - Happens throughout the body; virtually every organ system takes part ([[organ-systems]])
@@ -60,6 +62,8 @@ Keeps internal conditions within the narrow limits cells need; homeostasis is ne
 ## Key numbers
 - Thermostat example set point: 20°C (68°F) (Textbook, pp. 1–10)
 - Normal body temperature: 37°C (98.6°F) (Textbook, p. 9)
+- Insensible perspiration at rest (environment below 31–32°C): about 500 ml of sweat per day; on a hot day, sweating can lose up to 12 L of body water in a day (p. 164) (Textbook, pp. 161–168)
+- Blood Ca²⁺ homeostatic range: 9–11 mg/dl (100 ml) (p. 189) (Textbook, pp. 185–194)
 
 ## Figures in the textbook
 - See textbook Figure 1.5, p. 10: drawn on a balance beam: (1) stimulus produces change in variable (imbalance); (2) receptor detects change; (3) input: information sent along afferent pathway to control center; (4) output: information sent along efferent pathway to effector; (5) response of effector feeds back to reduce the effect of stimulus and returns variable to homeostatic level (balance).
@@ -70,6 +74,8 @@ Keeps internal conditions within the narrow limits cells need; homeostasis is ne
 - **Destructive positive feedback (e.g., some instances of heart failure):** the usual negative feedback mechanisms are overwhelmed → destructive positive feedback takes over → the variable moves further and further from normal. The source gives no symptoms (Textbook, pp. 11–20).
   - Signs to watch for (general nursing knowledge): in heart failure, shortness of breath, swelling of the ankles and legs, rapid weight gain, and fatigue.
 - The book marks each Homeostatic Imbalance section with a balance-beam symbol; each describes an abnormal condition.
+- **Calcium imbalance (Ch. 6, Homeostatic Imbalance 6.1):** minute changes in blood Ca²⁺ can cause severe neuromuscular problems; hypocalcemia causes hyperexcitability, and hypercalcemia causes nonresponsiveness and inability to function; sustained high blood Ca²⁺ can lead to kidney stones (p. 189) (Textbook, pp. 185–194).
+  - Signs to watch for (general nursing knowledge): muscle twitching, cramps, or tingling (low calcium); weakness, lethargy, or confusion (high calcium).
 
 ## Common mix-ups
 - **Homeostasis ≠ unchanging:** it is a dynamic equilibrium with variation inside narrow limits.
@@ -108,3 +114,7 @@ Keeps internal conditions within the narrow limits cells need; homeostasis is ne
 - [[organ-systems]]
 - [[survival-needs]]
 - [[cell-theory]]
+- [[muscle-characteristics-and-functions]]
+- [[bone-remodeling]]
+- [[skin-functions]]
+- [[sweat-glands]]

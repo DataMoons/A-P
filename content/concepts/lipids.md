@@ -3,7 +3,7 @@ title: "Lipids"
 type: concept
 unit: Chemistry
 chapter: 2
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [biochemistry, organic-compounds, lipids, fats, cell-membrane]
 ---
 
@@ -66,9 +66,11 @@ Lipids are the fats and fat-like molecules. They don't mix with water. Triglycer
 - Triglycerides: mainly **beneath the skin** (subcutaneous fat) and around organs.
 - Phospholipids, cholesterol, and glycolipids: cell membranes.
 - Compared with [[carbohydrates]]: same three elements, far less oxygen. Lipids don't form polymers ([[organic-compounds]]).
+- Ch. 4: fat is stored in [[adipose-tissue]], which makes up 18% of an average person's body weight (p. 130) (Textbook, pp. 127–137).
 
 ## Function
 Energy storage, insulation against heat loss, protection from mechanical trauma, membrane structure, and raw material for hormones, vitamin D, and bile salts. Example from the text: women are usually more successful English Channel swimmers than men, partly because their thicker subcutaneous fat insulates them from the cold water.
+- Ch. 5: in sunlight, modified cholesterol molecules in the skin are converted to a vitamin D precursor, which the blood carries elsewhere to be converted to vitamin D; calcium can't be absorbed from the digestive tract without it (p. 164). Lamellar granules in the stratum granulosum secrete a water-resistant glycolipid that, with tight junctions, slows water loss across the epidermis (p. 153) (Textbook, pp. 150–160; pp. 161–168). See [[skin-functions]].
 
 ## Key numbers
 - Triglycerides: fatty acids to glycerol 3:1 (Textbook, pp. 39–46)
@@ -118,3 +120,6 @@ Energy storage, insulation against heat loss, protection from mechanical trauma,
 - [[covalent-bonds]]
 - [[plasma-membrane]]
 - [[endoplasmic-reticulum]]
+- [[adipose-tissue]]
+- [[sebaceous-glands]]
+- [[skin-functions]]

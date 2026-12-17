@@ -105,3 +105,6 @@ Cover and protect the CNS, protect blood vessels and enclose the venous sinuses,
 - [[spinal-cord]]
 - [[ventricles]]
 - [[eye-tunics]]
+- [[skull]]
+- [[paranasal-sinuses]]
+- [[cranial-bones]]

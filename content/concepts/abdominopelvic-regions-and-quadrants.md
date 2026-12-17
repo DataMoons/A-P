@@ -98,3 +98,4 @@ Side by side: [[abdominopelvic-regions-vs-quadrants]].
 - [[body-cavities]]
 - [[body-planes-and-sections]]
 - [[regional-terms]]
+- [[abdominal-wall-muscles]]

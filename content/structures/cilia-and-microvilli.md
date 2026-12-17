@@ -3,7 +3,7 @@ title: "Cilia, flagella, and microvilli (cellular extensions)"
 type: structure
 unit: Cells
 chapter: 3
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [cell, cellular-extensions, cilia, flagella, microvilli]
 ---
 
@@ -42,6 +42,7 @@ Some cells have projections on their exposed surface. **Cilia** are tiny moving 
 - Project from the exposed (free) surface of certain cells, covered by [[plasma-membrane]]
 - Cilia and flagella: microtubules anchored in basal bodies ([[centrioles]]); microvilli: actin microfilaments ([[cytoskeleton]])
 - Compare: [[cilia-vs-microvilli]]
+- Ch. 4: in epithelia that absorb or secrete, such as those lining the intestine or kidney tubules, microvilli can be so dense that the cell apices look fuzzy, a *brush border*; the epithelium lining the trachea has motile cilia (p. 118), and ciliated simple columnar epithelium lines the small bronchi, uterine tubes, and some regions of the uterus (Figure 4.4c, p. 120) (Textbook, pp. 115–126). See [[epithelial-tissue]] and [[simple-epithelia]].
 
 ## Function
 Table 3.4 (p. 95) (Textbook, pp. 87–95):
@@ -80,3 +81,6 @@ Table 3.4 (p. 95) (Textbook, pp. 87–95):
 - [[taste-buds]]
 - [[hair-cells]]
 - [[olfactory-epithelium]]
+- [[epithelial-tissue]]
+- [[simple-epithelia]]
+- [[tissue-repair]]

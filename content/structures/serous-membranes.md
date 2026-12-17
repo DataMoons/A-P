@@ -3,8 +3,8 @@ title: "Serous membranes"
 type: structure
 unit: Orientation
 chapter: 1
-updated: 2026-12-13
-tags: [orientation, body-cavities, serous-membranes, clinical]
+updated: 2026-12-17
+tags: [orientation, body-cavities, serous-membranes, clinical, tissues]
 ---
 
 ## In plain language
@@ -42,6 +42,8 @@ The ventral body cavity and the organs inside it are wrapped in a thin, slippery
 
 The pleural and peritoneal serosae are illustrated in Figure 4.14c, p. 142 (Chapter 4).
 
+**Tissue makeup (Ch. 4, pp. 121, 141–142).** Serous membranes are one of the three covering and lining membranes, which the book calls simple organs (p. 141). They are the moist membranes found in closed ventral body cavities, which are closed to the exterior. Each layer is a simple squamous epithelium called a **mesothelium** resting on a thin layer of areolar connective tissue ([[simple-epithelia]], [[loose-connective-tissue]]). Mesothelial cells add hyaluronic acid to fluid that filters from capillaries in the connective tissue, producing the thin, clear serous fluid (p. 142). Figure 4.14c says the peritoneum "surrounds the digestive organs" (Textbook, pp. 138–146). The three membrane types are compared in [[cutaneous-vs-mucous-vs-serous-membranes]].
+
 **Chapter summary (p. 21).** The walls of the ventral cavity and the surfaces of its organs are covered with the parietal and visceral serosae, which produce a thin fluid that decreases friction during organ functioning .
 
 ## Location & relationships
@@ -63,6 +65,7 @@ The pleural and peritoneal serosae are illustrated in Figure 4.14c, p. 142 (Chap
 - **Pleurisy and peritonitis (Homeostatic Imbalance 1.2, p. 19):** serous membranes become inflamed → their normally smooth surfaces roughen, so the layers stick together and drag across one another instead of sliding on serous fluid → excruciating pain. **Pleurisy** is inflammation of the pleurae; **peritonitis** is inflammation of the peritoneums (Textbook, pp. 18–19).
   - Signs to watch for (general nursing knowledge), pleurisy: sharp chest pain that worsens with deep breaths or coughing; shallow, rapid breathing; holding or splinting the painful side; a grating pleural friction rub heard over the chest.
   - Signs to watch for (general nursing knowledge), peritonitis: severe abdominal pain and tenderness; a rigid, boardlike abdomen with guarding; abdominal distension; fever; nausea or vomiting; lying very still with knees drawn up.
+- **Adhesions (Homeostatic Imbalance 4.3, p. 146):** after abdominal surgery, scar tissue can connect adjacent organs → the intestinal loops can't churn freely → blocked movement of intestinal contents (Textbook, pp. 138–146); see [[tissue-repair]].
 
 ## Common mix-ups
 - **Serous cavity vs. body cavity:** the serous cavity is only the slitlike potential space between the two serosal layers, filled with fluid, not the large body cavity itself (p. 19).
@@ -91,9 +94,14 @@ The pleural and peritoneal serosae are illustrated in Figure 4.14c, p. 142 (Chap
 
 ## Open questions
 - Figure 1.11b labels the space between the pericardial layers the "pericardial space with serous fluid"; the text calls the space the pericardial cavity (and the general space the serous cavity). Same space, different names.
-- The book (p. 19) refers to Figure 4.14c (p. 142) for the pleural and peritoneal serosae; Chapter 4 isn't in the wiki yet.
+- Peritoneum wording: Ch. 1 says the visceral peritoneum covers "most of the organs" of the abdominopelvic cavity (p. 19); Ch. 4's text says the peritoneum encloses the abdominopelvic viscera, and Figure 4.14c says it "surrounds the digestive organs" (p. 142). Both kept.
 
 ## Related pages
 - [[body-cavities]]
 - [[dorsal-vs-ventral-body-cavity]]
 - [[parietal-vs-visceral-serosa]]
+- [[cutaneous-membrane]]
+- [[mucous-membranes]]
+- [[epithelial-tissue]]
+- [[simple-epithelia]]
+- [[cutaneous-vs-mucous-vs-serous-membranes]]

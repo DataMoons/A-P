@@ -3,7 +3,7 @@ title: "Plasma membrane"
 type: structure
 unit: Cells
 chapter: 3
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [cell, plasma-membrane, fluid-mosaic-model, phospholipids, cholesterol, clinical]
 ---
 
@@ -47,6 +47,7 @@ The plasma membrane is the cell's outer skin: an extremely thin, oily, flexible 
 - Cytoskeleton filaments attach on the inner face; the glycocalyx and extracellular matrix lie on the outer face (Focus Figure 3.1, Figure 3.3e)
 - Own pages: [[membrane-proteins]], [[glycocalyx]], [[cell-junctions]]
 - Related: [[integral-vs-peripheral-proteins]], [[passive-vs-active-transport]], [[resting-membrane-potential]]
+- Ch. 9: a muscle fiber's plasma membrane is the sarcolemma. At each A band–I band junction it protrudes deep into the cell as a T tubule, whose lumen is continuous with the extracellular space, so membrane potential changes reach deep into the fiber (p. 288) (Textbook, pp. 279–293). See [[skeletal-muscle-fiber]].
 
 ## Function
 Focus Figure 3.1 (p. 65) lists four functions (Textbook, pp. 60–68):
@@ -111,3 +112,4 @@ Focus Figure 3.1 (p. 65) lists four functions (Textbook, pp. 60–68):
 - [[cilia-and-microvilli]]
 - [[cytoplasm]]
 - [[membrane-ion-channels]]
+- [[skeletal-muscle-fiber]]

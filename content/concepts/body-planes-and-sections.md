@@ -68,3 +68,5 @@ The summary adds that the body *or its organs* may be cut along planes .
 - [[anatomical-position-and-directional-terms]]
 - [[medical-imaging]]
 - [[sagittal-vs-frontal-vs-transverse-planes]]
+- [[synovial-joint-movements]]
+- [[flexion-vs-extension-vs-hyperextension]]

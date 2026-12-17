@@ -50,3 +50,5 @@ Look at the hand: drooping wrist = radial; can't make an "OK" pinch = median; cl
 - [[nerve-plexuses]]
 - [[radial-nerve]]
 - [[ulnar-nerve]]
+- [[hand-intrinsic-muscles]]
+- [[forearm-muscles]]

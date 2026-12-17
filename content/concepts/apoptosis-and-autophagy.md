@@ -3,7 +3,7 @@ title: "Apoptosis, autophagy, and proteasomes (cell cleanup)"
 type: concept
 unit: Cells
 chapter: 3
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [cell, autophagy, proteasomes, ubiquitin, apoptosis, cell-death]
 ---
 
@@ -97,3 +97,5 @@ Problems with autophagy may be related to many diseases, including neurodegenera
 - [[mitochondria]]
 - [[proteins]]
 - [[nervous-tissue-development]]
+- [[tissue-repair]]
+- [[cancer]]

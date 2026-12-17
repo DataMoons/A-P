@@ -3,7 +3,7 @@ title: "Vagus nerve (cranial nerve X)"
 type: structure
 unit: PNS
 chapter: 13
-updated: 2026-12-01
+updated: 2026-12-17
 tags: [cranial-nerves, nerves, parasympathetic, ans, clinical]
 ---
 
@@ -45,6 +45,7 @@ The vagus nerve is the "wanderer": the only cranial nerve that leaves the head a
 **Taste** (p. 580). The vagus carries taste from the few taste buds in the epiglottis and lower pharynx; VII and IX carry taste from the tongue. All three synapse in the solitary nucleus of the medulla, then the thalamus, then the gustatory cortex in the insula. See [[taste]].
 
 **Testing** (p. 505): tested with nerve IX (uvula position, gag and swallowing reflexes, speaking, and coughing).
+- Ch. 10: the pharyngeal plexus (branches of the vagus) supplies the superior, middle, and inferior pharyngeal constrictor muscles, which constrict the pharynx during swallowing and propel food to the esophagus by peristalsis (p. 339) (Textbook, pp. 339–353). See [[anterior-neck-and-throat-muscles]].
 
 ## Location & relationships
 - Attaches to the medulla oblongata (pp. 452–453); exits the skull through the jugular foramen with IX and XI (the accessory nerve's former "cranial rootlets" are now counted as part of the vagus, p. 506)
@@ -113,3 +114,4 @@ The vagus nerve is the "wanderer": the only cranial nerve that leaves the head a
 - [[sympathetic-vs-parasympathetic]]
 - [[taste]]
 - [[visceral-reflexes]]
+- [[anterior-neck-and-throat-muscles]]

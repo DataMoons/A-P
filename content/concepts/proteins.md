@@ -3,7 +3,7 @@ title: "Proteins"
 type: concept
 unit: Chemistry
 chapter: 2
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [biochemistry, organic-compounds, proteins, amino-acids]
 ---
 
@@ -47,6 +47,7 @@ The final shape, however complex, is **dictated by the primary structure**: the 
 - Everywhere in the body; collagen is in all connective tissue.
 - Catalytic proteins: [[enzymes]]. Built at the direction of DNA: [[nucleic-acids]].
 - Lipoproteins (lipid + protein) carry fats in blood: [[lipids]].
+- Ch. 4: collagen fibers, made mainly of the fibrous protein collagen, give connective tissue matrix high tensile strength; stress tests show they are stronger than steel fibers of the same size (p. 128) (Textbook, pp. 127–137). See [[collagen-vs-elastic-vs-reticular-fibers]].
 
 ## Function
 Figure 2.20, protein functions:
@@ -118,3 +119,7 @@ Structure levels: "**S**equence, **S**pirals and **S**heets, **S**hape, **S**ubu
 - [[membrane-proteins]]
 - [[ribosomes]]
 - [[apoptosis-and-autophagy]]
+- [[connective-tissue]]
+- [[collagen-vs-elastic-vs-reticular-fibers]]
+- [[sarcomere]]
+- [[skin-color]]

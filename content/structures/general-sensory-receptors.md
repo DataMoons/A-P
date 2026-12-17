@@ -3,7 +3,7 @@ title: "General sensory receptors (Table 13.1)"
 type: structure
 unit: PNS
 chapter: 13
-updated: 2026-11-19
+updated: 2026-12-17
 tags: [sensation, receptors, table-13-1]
 ---
 
@@ -46,6 +46,8 @@ Notes by receptor:
 From the epidermis down to tendons and joint capsules; proprioceptors sit in the musculoskeletal system.
 - Related: [[sensory-receptors]], [[phasic-vs-tonic-receptors]], [[sensory-processing]], [[pain]]
 - Own pages: [[muscle-spindle]], [[tendon-organ]]
+- Ch. 5: the skin's cutaneous receptors are exteroceptors (p. 164). Tactile epithelial cells (Merkel cells, at the epidermal-dermal junction) and tactile corpuscles (in dermal papillae) are different structures (pp. 153–154). Friction ridges on the fingertips enhance the vibrations the lamellar corpuscles detect (p. 155) (Textbook, pp. 150–160; pp. 161–168). See [[skin-functions]] and [[dermis]].
+- Ch. 8: synovial joint capsules have a rich supply of sensory nerve fibers; some detect pain, but most monitor joint position and stretch (p. 255) (Textbook, pp. 251–263). See [[synovial-joints]].
 
 ## Function
 Together they provide touch, pressure, vibration, temperature, pain, itch, and proprioception (the sense of body position and movement).
@@ -92,3 +94,8 @@ Together they provide touch, pressure, vibration, temperature, pain, itch, and p
 - [[accessory-eye-structures]]
 - [[cornea]]
 - [[equilibrium-pathway]]
+- [[dermis]]
+- [[hair-and-hair-follicles]]
+- [[skin-functions]]
+- [[epidermis]]
+- [[synovial-joints]]

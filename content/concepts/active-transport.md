@@ -102,3 +102,4 @@ Active transport is the cell pushing substances "uphill," from where there's les
 - [[salts-and-electrolytes]]
 - [[resting-membrane-potential]]
 - [[vesicular-transport]]
+- [[excitation-contraction-coupling]]

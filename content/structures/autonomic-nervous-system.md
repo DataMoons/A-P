@@ -3,7 +3,7 @@ title: "Autonomic nervous system (ANS)"
 type: structure
 unit: ANS
 chapter: 14
-updated: 2026-12-13
+updated: 2026-12-17
 tags: [ans, autonomic, motor, visceral]
 ---
 
@@ -49,6 +49,7 @@ The ANS is the motor subdivision of the [[peripheral-nervous-system]] that inner
 - Keeps the internal environment stable (homeostasis) by constantly adjusting visceral organs to signals streaming in from them
 - Shunts blood to areas that need it, speeds or slows heart rate, adjusts blood pressure and body temperature, and increases or decreases stomach secretions (p. 532)
 - Can either stimulate or inhibit its effectors, unlike the somatic system, which only stimulates
+- Ch. 5: sweating is regulated by a branch of the autonomic nervous system; myoepithelial cells around sweat gland secretory cells contract when the nervous system stimulates them (p. 161). The nervous system also constricts dermal blood vessels, which hold about 5% of the blood volume, to shunt blood to working muscles (p. 165) (Textbook, pp. 161–168). See [[sweat-glands]] and [[skin-functions]].
 
 ## Figures in the textbook
 - See textbook Figure 14.1, p. 532: where the ANS sits in the nervous system (PNS → motor division → ANS → sympathetic and parasympathetic divisions).
@@ -100,3 +101,7 @@ The ANS is the motor subdivision of the [[peripheral-nervous-system]] that inner
 - [[iris]]
 - [[vagus-nerve]]
 - [[nervous-system-organization]]
+- [[sweat-glands]]
+- [[smooth-muscle]]
+- [[unitary-vs-multiunit-smooth-muscle]]
+- [[skin-functions]]

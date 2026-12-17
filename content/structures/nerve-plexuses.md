@@ -3,7 +3,7 @@ title: "Nerve plexuses"
 type: structure
 unit: PNS
 chapter: 13
-updated: 2026-12-01
+updated: 2026-12-17
 tags: [spinal-nerves, plexus, clinical]
 ---
 
@@ -71,6 +71,9 @@ Smaller branches: dorsal scapular (rhomboids, levator scapulae), long thoracic (
 
 ### Joints: Hilton's law
 Any nerve serving a muscle that moves a joint also serves the joint and the skin over it. Example: the quadriceps, gracilis, and hamstrings cross the knee, so the femoral nerve (front) and branches of the sciatic and obturator nerves (back) also serve the knee joint (p. 517). The textbook groups the obturator with the back; the obturator nerve itself runs to the medial thigh (see the lumbar plexus above).
+- Ch. 10 (cervical plexus): the ansa cervicalis (C₁–C₃) supplies the sternohyoid, sternothyroid, and omohyoid; first cervical nerve fibers riding with the hypoglossal nerve supply the geniohyoid and thyrohyoid (p. 338) (Textbook, pp. 323–338). See [[anterior-neck-and-throat-muscles]].
+- Ch. 10 (brachial plexus branches): the long thoracic nerve (C₅–C₇) supplies the serratus anterior, and its paralysis makes the scapula's vertebral border "wing" away from the chest wall so the arm can't be raised (p. 350); the medial and lateral pectoral nerves (C₆–C₈) supply the pectoralis minor (p. 350); the dorsal scapular nerve supplies the rhomboids (C₄–C₅) and, with cervical nerves, the levator scapulae (C₃–C₅) (p. 352) (Textbook, pp. 339–353). See [[muscles-of-the-pectoral-girdle]].
+- Ch. 10 (sacral plexus): the pudendal nerve supplies the muscles of the urogenital diaphragm (including the external urethral sphincter) and the superficial perineal muscles (ischiocavernosus, bulbospongiosus, and superficial transverse perineal), and its inferior rectal branch helps supply the levator ani (p. 348) (Textbook, pp. 339–353). See [[pelvic-floor-and-perineum-muscles]].
 
 ## Location & relationships
 - Formed by ventral rami of [[spinal-nerves]]
@@ -144,3 +147,7 @@ Redistribute fibers so each limb muscle gets supply from more than one spinal ne
 - [[spinal-reflexes]]
 - [[tibial-nerve]]
 - [[ulnar-nerve]]
+- [[muscles-of-the-pectoral-girdle]]
+- [[pelvic-floor-and-perineum-muscles]]
+- [[hip-and-thigh-muscles]]
+- [[anterior-neck-and-throat-muscles]]
