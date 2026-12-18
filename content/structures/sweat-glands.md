@@ -4,7 +4,6 @@ type: structure
 unit: Integumentary
 chapter: 5
 updated: 2026-12-17
-tags: [integumentary, glands, sweat-glands, eccrine, apocrine, ceruminous, mammary, sudoriferous]
 ---
 
 ## In plain language

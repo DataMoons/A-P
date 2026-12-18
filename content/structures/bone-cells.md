@@ -4,7 +4,6 @@ type: structure
 unit: Skeletal
 chapter: 6
 updated: 2026-12-17
-tags: [skeletal, bone-cells, osteoprogenitor-cells, osteoblasts, osteocytes, bone-lining-cells, osteoclasts, osteoid]
 ---
 
 ## In plain language

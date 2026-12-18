@@ -4,7 +4,6 @@ type: structure
 unit: CNS
 chapter: 12
 updated: 2026-12-13
-tags: [brain, functional-system, limbic-system, emotion, memory, clinical]
 ---
 
 ## In plain language

@@ -4,7 +4,6 @@ type: comparison
 unit: Tissues
 chapter: 4
 updated: 2026-12-17
-tags: [tissues, glands, exocrine, endocrine, hormones]
 ---
 
 ## In plain language

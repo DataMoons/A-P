@@ -4,7 +4,6 @@ type: comparison
 unit: Muscular
 chapter: 9
 updated: 2026-12-17
-tags: [muscle, metabolism, aerobic-respiration, anaerobic-glycolysis, creatine-phosphate, atp]
 ---
 
 ## In plain language

@@ -4,7 +4,6 @@ type: concept
 unit: Cells
 chapter: 3
 updated: 2026-12-13
-tags: [cell, dna, replication, s-phase, nucleic-acids]
 ---
 
 ## In plain language

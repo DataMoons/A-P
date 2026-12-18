@@ -4,7 +4,6 @@ type: concept
 unit: Muscular
 chapter: 9
 updated: 2026-12-17
-tags: [muscle, skeletal-muscle, muscle-twitch, myogram, summation, tetanus, recruitment, size-principle, muscle-tone]
 ---
 
 ## In plain language

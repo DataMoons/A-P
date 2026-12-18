@@ -4,7 +4,6 @@ type: structure
 unit: CNS
 chapter: 12
 updated: 2026-12-01
-tags: [brain, diencephalon, thalamus, sensory, relay]
 ---
 
 ## In plain language

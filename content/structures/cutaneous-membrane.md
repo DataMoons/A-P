@@ -4,7 +4,6 @@ type: structure
 unit: Tissues
 chapter: 4
 updated: 2026-12-17
-tags: [tissues, membranes, cutaneous-membrane, skin]
 ---
 
 ## In plain language

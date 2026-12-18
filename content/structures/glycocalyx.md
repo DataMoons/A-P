@@ -4,7 +4,6 @@ type: structure
 unit: Cells
 chapter: 3
 updated: 2026-12-17
-tags: [cell, plasma-membrane, glycocalyx, cell-recognition, clinical]
 ---
 
 ## In plain language

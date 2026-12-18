@@ -4,7 +4,6 @@ type: structure
 unit: Nervous tissue
 chapter: 11
 updated: 2026-12-17
-tags: [nervous-tissue, neuroglia, astrocytes, microglia, ependymal-cells, oligodendrocytes, schwann-cells, satellite-cells]
 ---
 
 ## In plain language

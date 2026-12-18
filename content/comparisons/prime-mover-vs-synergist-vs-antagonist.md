@@ -4,7 +4,6 @@ type: comparison
 unit: Muscular
 chapter: 10
 updated: 2026-12-17
-tags: [muscular-system, prime-mover, agonist, antagonist, synergist, fixator]
 ---
 
 ## In plain language

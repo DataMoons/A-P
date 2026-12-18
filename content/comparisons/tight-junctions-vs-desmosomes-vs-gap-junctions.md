@@ -4,7 +4,6 @@ type: comparison
 unit: Cells
 chapter: 3
 updated: 2026-12-13
-tags: [cell, cell-junctions, tight-junctions, desmosomes, gap-junctions]
 ---
 
 ## In plain language

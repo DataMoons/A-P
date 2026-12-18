@@ -4,7 +4,6 @@ type: structure
 unit: PNS
 chapter: 13
 updated: 2026-12-17
-tags: [cranial-nerves, nerves, parasympathetic, ans, clinical]
 ---
 
 *Search terms: CN X*

@@ -4,7 +4,6 @@ type: concept
 unit: Orientation
 chapter: 1
 updated: 2026-12-13
-tags: [orientation, terminology, planes, sections, imaging]
 ---
 
 ## In plain language

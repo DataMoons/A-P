@@ -4,7 +4,6 @@ type: structure
 unit: Skeletal
 chapter: 7
 updated: 2026-12-17
-tags: [skeletal, skull, paranasal-sinuses, frontal-sinus, sphenoidal-sinus, ethmoidal-air-cells, maxillary-sinus, mastoid-air-cells]
 ---
 
 ## In plain language

@@ -4,7 +4,6 @@ type: comparison
 unit: Cells
 chapter: 3
 updated: 2026-12-17
-tags: [cell, growth, hyperplasia, hypertrophy, clinical]
 ---
 
 ## In plain language

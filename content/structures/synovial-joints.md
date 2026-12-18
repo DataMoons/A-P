@@ -4,7 +4,6 @@ type: structure
 unit: Joints
 chapter: 8
 updated: 2026-12-17
-tags: [joints, synovial-joints, diarthrosis, articular-cartilage, synovial-fluid, articular-capsule, menisci, bursae, tendon-sheaths, joint-stability]
 ---
 
 ## In plain language

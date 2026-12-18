@@ -4,7 +4,6 @@ type: structure
 unit: PNS
 chapter: 13
 updated: 2026-12-13
-tags: [overview]
 ---
 
 ## In plain language

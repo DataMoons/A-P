@@ -4,7 +4,6 @@ type: comparison
 unit: Joints
 chapter: 8
 updated: 2026-12-17
-tags: [joints, body-movements, special-movements, pronation, supination, radioulnar-joints]
 ---
 
 ## In plain language

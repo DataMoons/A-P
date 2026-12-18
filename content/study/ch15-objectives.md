@@ -1,7 +1,6 @@
 ---
 title: "Ch. 15 learning goals, answered"
 chapter: 15
-tags: [objectives, review]
 ---
 
 What you should be able to do after Chapter 15, each goal answered in a few lines with textbook pages. The [[ch15-study-questions|Ch. 15 review questions]] go into more detail.

@@ -4,7 +4,6 @@ type: structure
 unit: Orientation
 chapter: 1
 updated: 2026-12-17
-tags: [orientation, body-cavities, serous-membranes, clinical]
 ---
 
 ## In plain language

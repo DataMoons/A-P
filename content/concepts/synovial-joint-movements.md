@@ -4,7 +4,6 @@ type: concept
 unit: Joints
 chapter: 8
 updated: 2026-12-17
-tags: [joints, synovial-joints, body-movements, angular-movements, special-movements, plane-joint, hinge-joint, pivot-joint, condylar-joint, saddle-joint, ball-and-socket-joint]
 ---
 
 ## In plain language

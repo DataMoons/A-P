@@ -4,7 +4,6 @@ type: comparison
 unit: Skeletal
 chapter: 7
 updated: 2026-12-17
-tags: [skeletal, vertebral-column, curvatures, scoliosis, kyphosis, lordosis, clinical]
 ---
 
 ## In plain language

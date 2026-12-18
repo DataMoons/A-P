@@ -1,7 +1,6 @@
 ---
 title: "Ch. 12 lecture video outline"
 chapter: 12
-tags: [outline, lecture]
 ---
 
 A study outline that follows the topics of the Chapter 12 lecture video, in two parts (brain, then spinal cord), with textbook pages. Lines marked *check against the video* are places where the textbook alone can't say exactly how the lecture puts it. Lines marked *general knowledge* come from outside the textbook pages.

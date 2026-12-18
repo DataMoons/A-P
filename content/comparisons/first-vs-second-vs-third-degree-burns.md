@@ -4,7 +4,6 @@ type: comparison
 unit: Integumentary
 chapter: 5
 updated: 2026-12-17
-tags: [integumentary, burns, partial-thickness, full-thickness]
 ---
 
 ## In plain language

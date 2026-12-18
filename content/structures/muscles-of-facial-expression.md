@@ -4,7 +4,6 @@ type: structure
 unit: Muscular
 chapter: 10
 updated: 2026-12-17
-tags: [muscular-system, head, face, facial-expression, scalp, facial-nerve, cranial-nerve-vii]
 ---
 
 ## In plain language

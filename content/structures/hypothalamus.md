@@ -4,7 +4,6 @@ type: structure
 unit: CNS
 chapter: 12
 updated: 2026-12-13
-tags: [brain, diencephalon, hypothalamus, homeostasis, autonomic, endocrine, clinical]
 ---
 
 *Search terms: ADH*

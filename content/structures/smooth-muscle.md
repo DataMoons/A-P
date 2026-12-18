@@ -4,7 +4,6 @@ type: structure
 unit: Muscular
 chapter: 9
 updated: 2026-12-17
-tags: [muscular, smooth-muscle, calmodulin, dense-bodies, caveolae, varicosities, gap-junctions, stress-relaxation, unitary, multi-unit]
 ---
 
 ## In plain language

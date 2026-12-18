@@ -4,7 +4,6 @@ type: structure
 unit: Cells
 chapter: 3
 updated: 2026-12-13
-tags: [cell, nucleus, chromatin, chromosomes, dna, cell-division]
 ---
 
 ## In plain language

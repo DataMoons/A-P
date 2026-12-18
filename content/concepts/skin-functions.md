@@ -4,7 +4,6 @@ type: concept
 unit: Integumentary
 chapter: 5
 updated: 2026-12-17
-tags: [integumentary, skin-functions, protection, acid-mantle, thermoregulation, vitamin-d, cutaneous-sensation, blood-reservoir, excretion]
 ---
 
 ## In plain language

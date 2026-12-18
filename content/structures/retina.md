@@ -4,7 +4,6 @@ type: structure
 unit: Special senses
 chapter: 15
 updated: 2026-12-13
-tags: [eye, tunics, retina, photoreceptors, clinical]
 ---
 
 ## In plain language

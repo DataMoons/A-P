@@ -4,7 +4,6 @@ type: comparison
 unit: Nervous tissue
 chapter: 11
 updated: 2026-12-17
-tags: [nervous-tissue, neurons, dendrites, axon]
 ---
 
 ## In plain language

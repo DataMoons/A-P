@@ -4,7 +4,6 @@ type: structure
 unit: Cells
 chapter: 3
 updated: 2026-12-13
-tags: [cell, plasma-membrane, membrane-proteins, transport, signal-transduction]
 ---
 
 ## In plain language

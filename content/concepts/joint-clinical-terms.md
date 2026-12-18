@@ -4,7 +4,6 @@ type: concept
 unit: Joints
 chapter: 8
 updated: 2026-12-17
-tags: [joints, clinical, clinical-terms, ankylosing-spondylitis, chondromalacia-patellae, synovitis]
 ---
 
 ## In plain language

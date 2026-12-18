@@ -118,8 +118,9 @@ PAGE_OVERRIDES = {
     "Rods": "rods-vs-cones",
     "Cones": "rods-vs-cones",
 }
-DROP_TAGS = {"course-objective"}  # vault bookkeeping, meaningless on the site
-KEEP_KEYS = {"type", "unit", "chapter", "tags", "updated"}
+# No tags on the site: the vault keeps them, but published they made ~960 empty tag pages
+# that crowded out real pages in search, and a tag box that filled the phone screen.
+KEEP_KEYS = {"type", "unit", "chapter", "updated"}
 
 WIKILINK = re.compile(r"(!?)\[\[([^\]|#]+)(#[^\]|]*)?(?:\|([^\]]*))?\]\]")
 SRC_RANGE = re.compile(r"src-ch(\d+)-p(\d+)-(\d+)")
@@ -148,12 +149,6 @@ def parse_frontmatter(fm):
                 data[key] = []
             data[key].append(re.sub(r"^\s+-\s+", "", line).strip().strip('"'))
     return data
-
-
-def parse_tags(val):
-    if isinstance(val, list):
-        return val
-    return [t.strip() for t in val.strip("[]").split(",") if t.strip()]
 
 
 def pretty(slug):
@@ -360,9 +355,6 @@ def render_page(path, published, titles, aliases=()):
     for k in ["type", "unit", "chapter", "updated"]:
         if k in meta and meta[k]:
             lines.append(f"{k}: {meta[k]}")
-    tags = [t for t in parse_tags(meta.get("tags", [])) if t not in DROP_TAGS]
-    if tags:
-        lines.append("tags: [" + ", ".join(tags) + "]")
     lines.append("---")
     return "\n".join(lines) + "\n\n" + text, title, fm
 
@@ -530,7 +522,8 @@ def main():
     for slug, src in extra_pages.items():
         dest = CONTENT / src.relative_to(EXTRA)
         dest.parent.mkdir(parents=True, exist_ok=True)
-        dest.write_text(relink(src.read_text(encoding="utf-8"), published, titles), encoding="utf-8")
+        text = re.sub(r"\A(---\n(?:.*\n)*?)tags:.*\n", r"\1", src.read_text(encoding="utf-8"), count=1)
+        dest.write_text(relink(text, published, titles), encoding="utf-8")
 
     # 3. Quiz decks from the term lists (term names + definitions written for the wiki).
     QUIZ_DIR.mkdir(parents=True, exist_ok=True)
@@ -555,7 +548,7 @@ def main():
         quiz = QUIZ_TEMPLATE.read_text(encoding="utf-8").replace("__CH__", str(ch)).replace("__CARDS__", deck_js)
         (QUIZ_DIR / f"ch{ch}.html").write_text(quiz, encoding="utf-8")
         # Glossary page: the term list, with definitions written for this wiki.
-        g = ["---", f"title: \"Ch. {ch} terms\"", "tags: [terms, glossary]", "---", "",
+        g = ["---", f"title: \"Ch. {ch} terms\"", "---", "",
              f"Every term on the Ch. {ch} term list, defined in a line. "
              f'Quiz yourself on them with the <a href="../static/quiz/ch{ch}.html" data-router-ignore>Ch. {ch} quiz</a>.', ""]
         sec = None

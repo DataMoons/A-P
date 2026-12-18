@@ -4,7 +4,6 @@ type: structure
 unit: Cells
 chapter: 3
 updated: 2026-12-13
-tags: [cell, cytoplasm, cytosol, inclusions]
 ---
 
 ## In plain language

@@ -4,7 +4,6 @@ type: structure
 unit: Muscular
 chapter: 10
 updated: 2026-12-17
-tags: [muscular-system, skeletal-muscle, lower-limb, thigh, hamstrings, knee-flexion, hip-extension, sciatic-nerve]
 ---
 
 ## In plain language

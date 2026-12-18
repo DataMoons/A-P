@@ -4,7 +4,6 @@ type: comparison
 unit: ANS
 chapter: 14
 updated: 2026-12-13
-tags: [ANS, receptors, neurotransmitters]
 ---
 
 ## In plain language

@@ -4,7 +4,6 @@ type: structure
 unit: Joints
 chapter: 8
 updated: 2026-12-17
-tags: [joints, fibrous-joints, sutures, syndesmoses, gomphoses, synostosis]
 ---
 
 ## In plain language

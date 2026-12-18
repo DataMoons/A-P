@@ -4,7 +4,6 @@ type: concept
 unit: Special senses
 chapter: 15
 updated: 2026-11-30
-tags: [eye, vision, refraction, accommodation, clinical]
 ---
 
 ## In plain language

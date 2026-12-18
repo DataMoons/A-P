@@ -4,7 +4,6 @@ type: comparison
 unit: Skeletal
 chapter: 7
 updated: 2026-12-17
-tags: [skeletal, axial-skeleton, appendicular-skeleton, skeleton]
 ---
 
 ## In plain language

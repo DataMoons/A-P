@@ -4,7 +4,6 @@ type: concept
 unit: Cells
 chapter: 3
 updated: 2026-12-13
-tags: [cell, membrane-transport, osmosis, tonicity, osmolarity, aquaporins, clinical]
 ---
 
 *Search terms: AQPs, aquaporins*

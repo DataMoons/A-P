@@ -4,7 +4,6 @@ type: structure
 unit: Integumentary
 chapter: 5
 updated: 2026-12-17
-tags: [integumentary, glands, sebaceous-glands, oil-glands, sebum, holocrine, acne, seborrhea]
 ---
 
 ## In plain language

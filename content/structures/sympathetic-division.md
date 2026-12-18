@@ -4,7 +4,6 @@ type: structure
 unit: ANS
 chapter: 14
 updated: 2026-11-30
-tags: [ans, sympathetic, thoracolumbar, fight-or-flight]
 ---
 
 ## In plain language

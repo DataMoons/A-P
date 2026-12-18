@@ -1,7 +1,6 @@
 ---
 title: "Ch. 14 learning goals, answered"
 chapter: 14
-tags: [objectives, review]
 ---
 
 What you should be able to do after Chapter 14, each goal answered in a few lines with textbook pages. The [[ch14-study-questions|Ch. 14 review questions]] cover the same ground question by question.

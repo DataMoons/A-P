@@ -4,7 +4,6 @@ type: structure
 unit: Cells
 chapter: 3
 updated: 2026-12-17
-tags: [cell, cellular-extensions, cilia, flagella, microvilli]
 ---
 
 ## In plain language

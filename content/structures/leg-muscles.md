@@ -4,7 +4,6 @@ type: structure
 unit: Muscular
 chapter: 10
 updated: 2026-12-17
-tags: [muscular-system, skeletal-muscle, lower-limb, leg, ankle, foot-drop, calcaneal-tendon, triceps-surae, compartments]
 ---
 
 ## In plain language

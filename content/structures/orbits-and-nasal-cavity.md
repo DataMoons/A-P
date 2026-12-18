@@ -4,7 +4,6 @@ type: structure
 unit: Skeletal
 chapter: 7
 updated: 2026-12-17
-tags: [skeletal, skull, orbit, nasal-cavity, nasal-septum, conchae, meatuses]
 ---
 
 ## In plain language

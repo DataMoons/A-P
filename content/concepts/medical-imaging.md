@@ -4,7 +4,6 @@ type: concept
 unit: Orientation
 chapter: 1
 updated: 2026-12-17
-tags: [orientation, imaging, clinical, a-closer-look]
 ---
 
 *Search terms: CT, MRI, PET*

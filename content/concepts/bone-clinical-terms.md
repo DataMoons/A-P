@@ -4,7 +4,6 @@ type: concept
 unit: Skeletal
 chapter: 6
 updated: 2026-12-17
-tags: [skeletal, clinical-terms, achondroplasia, bony-spur, ostealgia, osteitis, osteogenesis-imperfecta, osteomyelitis, osteosarcoma, pathologic-fracture, traction]
 ---
 
 ## In plain language

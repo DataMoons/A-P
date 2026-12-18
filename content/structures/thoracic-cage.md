@@ -4,7 +4,6 @@ type: structure
 unit: Skeletal
 chapter: 7
 updated: 2026-12-17
-tags: [skeletal, axial-skeleton, thoracic-cage, sternum, ribs, costal-cartilage, landmarks, clinical]
 ---
 
 ## In plain language

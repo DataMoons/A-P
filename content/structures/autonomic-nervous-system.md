@@ -4,7 +4,6 @@ type: structure
 unit: ANS
 chapter: 14
 updated: 2026-12-17
-tags: [ans, autonomic, motor, visceral]
 ---
 
 ## In plain language

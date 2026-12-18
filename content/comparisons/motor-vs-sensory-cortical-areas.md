@@ -4,7 +4,6 @@ type: comparison
 unit: CNS
 chapter: 12
 updated: 2026-11-20
-tags: [brain, cortex]
 ---
 
 ## In plain language

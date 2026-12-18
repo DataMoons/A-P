@@ -4,7 +4,6 @@ type: comparison
 unit: Muscular
 chapter: 9
 updated: 2026-12-17
-tags: [muscular, smooth-muscle, unitary, visceral-muscle, multi-unit, gap-junctions]
 ---
 
 ## In plain language

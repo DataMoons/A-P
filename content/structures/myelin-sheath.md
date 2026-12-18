@@ -4,7 +4,6 @@ type: structure
 unit: Nervous tissue
 chapter: 11
 updated: 2026-12-13
-tags: [nervous-tissue, myelin, schwann-cells, oligodendrocytes, nodes-of-ranvier]
 ---
 
 ## In plain language

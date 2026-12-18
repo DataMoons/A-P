@@ -4,7 +4,6 @@ type: structure
 unit: Skeletal
 chapter: 6
 updated: 2026-12-17
-tags: [skeletal, bones, bone-classification, long-bone, periosteum, endosteum, bone-marrow, bone-markings, diaphysis, epiphysis]
 ---
 
 ## In plain language

@@ -4,7 +4,6 @@ type: structure
 unit: Skeletal
 chapter: 7
 updated: 2026-12-17
-tags: [skeletal, skull, facial-bones, mandible, maxilla, zygomatic-bone, nasal-bone, lacrimal-bone, palatine-bone, vomer, inferior-nasal-concha, cleft-palate]
 ---
 
 ## In plain language

@@ -4,7 +4,6 @@ type: structure
 unit: Tissues
 chapter: 4
 updated: 2026-12-17
-tags: [tissues, muscle-tissue, skeletal-muscle, cardiac-muscle, smooth-muscle]
 ---
 
 ## In plain language

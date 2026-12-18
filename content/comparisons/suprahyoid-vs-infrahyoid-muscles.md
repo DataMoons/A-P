@@ -4,7 +4,6 @@ type: comparison
 unit: Muscular
 chapter: 10
 updated: 2026-12-17
-tags: [muscular-system, neck, swallowing, hyoid, suprahyoid, infrahyoid]
 ---
 
 ## In plain language

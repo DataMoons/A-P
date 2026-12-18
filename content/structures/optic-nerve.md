@@ -4,7 +4,6 @@ type: structure
 unit: PNS
 chapter: 13
 updated: 2026-12-01
-tags: [cranial-nerves, eye, vision, visual-pathway, clinical]
 ---
 
 ## In plain language

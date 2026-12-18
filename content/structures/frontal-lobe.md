@@ -4,7 +4,6 @@ type: structure
 unit: CNS
 chapter: 12
 updated: 2026-11-21
-tags: [brain, cerebrum, lobes, motor, clinical]
 ---
 
 ## In plain language

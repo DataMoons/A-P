@@ -4,7 +4,6 @@ type: structure
 unit: Special senses
 chapter: 15
 updated: 2026-11-30
-tags: [eye, tunics, vascular-layer, choroid]
 ---
 
 ## In plain language

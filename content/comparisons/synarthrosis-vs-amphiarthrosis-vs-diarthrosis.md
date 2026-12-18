@@ -4,7 +4,6 @@ type: comparison
 unit: Joints
 chapter: 8
 updated: 2026-12-17
-tags: [joints, joint-classification, synarthrosis, amphiarthrosis, diarthrosis]
 ---
 
 ## In plain language

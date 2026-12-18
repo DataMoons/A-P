@@ -4,7 +4,6 @@ type: concept
 unit: Muscular
 chapter: 9
 updated: 2026-12-17
-tags: [muscle, skeletal-muscle, metabolism, atp, creatine-phosphate, glycolysis, aerobic-respiration, lactic-acid, muscle-fatigue, epoc]
 ---
 
 *Search terms: CP, creatine phosphate, EPOC, oxygen debt*

@@ -4,7 +4,6 @@ type: structure
 unit: Joints
 chapter: 8
 updated: 2026-12-17
-tags: [joints, synovial-joint, ball-and-socket, shoulder, glenohumeral-joint, rotator-cuff, dislocation]
 ---
 
 ## In plain language

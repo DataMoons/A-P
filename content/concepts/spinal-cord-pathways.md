@@ -4,7 +4,6 @@ type: concept
 unit: CNS
 chapter: 12
 updated: 2026-12-13
-tags: [spinal-cord, pathways, tracts, sensory, motor]
 ---
 
 ## In plain language

@@ -4,7 +4,6 @@ type: comparison
 unit: Muscular
 chapter: 10
 updated: 2026-12-17
-tags: [muscular, upper-limb, arm, elbow, biceps-brachii, triceps-brachii]
 ---
 
 ## In plain language

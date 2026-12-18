@@ -4,7 +4,6 @@ type: comparison
 unit: Muscular
 chapter: 9
 updated: 2026-12-17
-tags: [muscle, skeletal-muscle, connective-tissue-sheaths, epimysium, perimysium, endomysium, fascicle]
 ---
 
 ## In plain language

@@ -4,7 +4,6 @@ type: concept
 unit: Muscular
 chapter: 9
 updated: 2026-12-17
-tags: [muscle, skeletal-muscle, excitation-contraction-coupling, calcium, action-potential, cross-bridge-cycle, rigor-mortis]
 ---
 
 *Search terms: E-C coupling, EC coupling, Ca2+, SR, T tubule*

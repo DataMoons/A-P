@@ -1,7 +1,6 @@
 ---
 title: "Ch. 13 review questions"
 chapter: 13
-tags: [review, questions]
 ---
 
 Review questions for Chapter 13, answered from the textbook with page numbers. Anything from outside the textbook is marked *general knowledge*. Try each question before opening the answer. For a shorter pass, see [[ch13-objectives|Ch. 13 learning goals]].

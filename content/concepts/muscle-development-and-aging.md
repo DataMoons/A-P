@@ -4,7 +4,6 @@ type: concept
 unit: Muscular
 chapter: 9
 updated: 2026-12-17
-tags: [muscular, development, aging, myoblasts, satellite-cells, regeneration, sarcopenia, muscular-dystrophy, duchenne, anabolic-steroids, intermittent-claudication]
 ---
 
 ## In plain language

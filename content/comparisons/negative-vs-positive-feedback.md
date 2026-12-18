@@ -4,7 +4,6 @@ type: comparison
 unit: Orientation
 chapter: 1
 updated: 2026-12-13
-tags: [orientation, homeostasis, feedback]
 ---
 
 ## In plain language

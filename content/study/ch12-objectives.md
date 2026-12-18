@@ -1,7 +1,6 @@
 ---
 title: "Ch. 12 learning goals, answered"
 chapter: 12
-tags: [objectives, review]
 ---
 
 What you should be able to do after Chapter 12, each goal answered in a few lines with textbook pages. The [[ch12-study-questions|Ch. 12 review questions]] cover the same ground question by question. Lines marked *general knowledge* (sleep changes through life, memory mechanisms, and the engram) come from outside the textbook pages.

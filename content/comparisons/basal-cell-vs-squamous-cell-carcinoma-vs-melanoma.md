@@ -4,7 +4,6 @@ type: comparison
 unit: Integumentary
 chapter: 5
 updated: 2026-12-17
-tags: [integumentary, skin-cancer, basal-cell-carcinoma, squamous-cell-carcinoma, melanoma]
 ---
 
 ## In plain language

@@ -4,7 +4,6 @@ type: concept
 unit: Integumentary
 chapter: 5
 updated: 2026-12-17
-tags: [integumentary, skin-color, melanin, carotene, hemoglobin, cyanosis, jaundice, pallor, erythema]
 ---
 
 ## In plain language

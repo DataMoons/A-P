@@ -4,7 +4,6 @@ type: concept
 unit: Special senses
 chapter: 15
 updated: 2026-12-13
-tags: [special-senses, taste, chemoreceptors, pathway]
 ---
 
 ## In plain language

@@ -4,7 +4,6 @@ type: concept
 unit: Skeletal
 chapter: 6
 updated: 2026-12-17
-tags: [skeletal, ossification, osteogenesis, endochondral-ossification, intramembranous-ossification, primary-ossification-center, secondary-ossification-center, periosteal-bud]
 ---
 
 ## In plain language

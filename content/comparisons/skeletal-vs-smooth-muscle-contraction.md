@@ -4,7 +4,6 @@ type: comparison
 unit: Muscular
 chapter: 9
 updated: 2026-12-17
-tags: [muscular, smooth-muscle, skeletal-muscle, excitation-contraction-coupling, calmodulin, troponin, myosin-kinase]
 ---
 
 ## In plain language

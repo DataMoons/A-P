@@ -4,7 +4,6 @@ type: concept
 unit: Muscular
 chapter: 10
 updated: 2026-12-17
-tags: [muscular-system, levers, mechanical-advantage, biomechanics, fulcrum]
 ---
 
 ## In plain language

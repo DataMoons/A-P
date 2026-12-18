@@ -4,7 +4,6 @@ type: structure
 unit: Skeletal
 chapter: 7
 updated: 2026-12-17
-tags: [skeleton, appendicular-skeleton, upper-limb, humerus, radius, ulna, carpals, metacarpals, phalanges]
 ---
 
 ## In plain language

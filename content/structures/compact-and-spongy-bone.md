@@ -4,7 +4,6 @@ type: structure
 unit: Skeletal
 chapter: 6
 updated: 2026-12-17
-tags: [skeletal, compact-bone, spongy-bone, osteon, haversian-system, lamellae, canaliculi, trabeculae, osteoid, hydroxyapatite]
 ---
 
 ## In plain language

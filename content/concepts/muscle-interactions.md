@@ -4,7 +4,6 @@ type: concept
 unit: Muscular
 chapter: 10
 updated: 2026-12-17
-tags: [muscular-system, skeletal-muscle, prime-mover, agonist, antagonist, synergist, fixator, origin, insertion]
 ---
 
 ## In plain language

@@ -4,7 +4,6 @@ type: comparison
 unit: PNS
 chapter: 13
 updated: 2026-11-19
-tags: [cranial-nerves, eye]
 ---
 
 ## In plain language

@@ -4,7 +4,6 @@ type: comparison
 unit: Joints
 chapter: 8
 updated: 2026-12-17
-tags: [joints, bursae, tendon-sheaths, synovial-membrane, friction]
 ---
 
 ## In plain language

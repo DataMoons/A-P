@@ -1,7 +1,6 @@
 ---
 title: "Ch. 13 learning goals, answered"
 chapter: 13
-tags: [objectives, review]
 ---
 
 What you should be able to do after Chapter 13, each goal answered in a few lines with textbook pages. The [[ch13-study-questions|Ch. 13 review questions]] cover the same ground in more detail.

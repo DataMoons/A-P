@@ -4,7 +4,6 @@ type: comparison
 unit: Muscular
 chapter: 10
 updated: 2026-12-17
-tags: [muscular, muscles, thorax, breathing, intercostals]
 ---
 
 ## In plain language

@@ -4,7 +4,6 @@ type: concept
 unit: Tissues
 chapter: 4
 updated: 2026-12-17
-tags: [tissues, tissue-repair, inflammation, regeneration, fibrosis, granulation-tissue, clinical]
 ---
 
 ## In plain language

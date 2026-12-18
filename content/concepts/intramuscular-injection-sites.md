@@ -4,7 +4,6 @@ type: concept
 unit: Muscular
 chapter: 10
 updated: 2026-12-17
-tags: [muscular-system, clinical, intramuscular-injection, deltoid, gluteus-medius, gluteus-maximus, vastus-lateralis]
 ---
 
 *Search terms: IM injection*

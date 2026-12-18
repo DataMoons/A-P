@@ -4,7 +4,6 @@ type: structure
 unit: CNS
 chapter: 12
 updated: 2026-11-21
-tags: [brain, brain-stem, medulla, vital-centers, decussation, clinical]
 ---
 
 ## In plain language

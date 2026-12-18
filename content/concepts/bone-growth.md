@@ -4,7 +4,6 @@ type: concept
 unit: Skeletal
 chapter: 6
 updated: 2026-12-17
-tags: [skeletal, bone-growth, epiphyseal-plate, growth-plate, appositional-growth, interstitial-growth, growth-hormone, estrogen, epiphyseal-plate-closure]
 ---
 
 ## In plain language

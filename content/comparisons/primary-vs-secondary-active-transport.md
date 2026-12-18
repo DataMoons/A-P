@@ -4,7 +4,6 @@ type: comparison
 unit: Cells
 chapter: 3
 updated: 2026-12-13
-tags: [cell, membrane-transport, active-transport, sodium-potassium-pump, cotransport]
 ---
 
 ## In plain language
