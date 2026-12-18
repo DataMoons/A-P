@@ -4,7 +4,6 @@ type: structure
 unit: Joints
 chapter: 8
 updated: 2026-12-17
-tags: [joints, synovial-joint, knee, menisci, cruciate-ligaments, collateral-ligaments, acl, sports-injuries]
 ---
 
 *Search terms: ACL, MCL, PCL*

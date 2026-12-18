@@ -4,7 +4,6 @@ type: concept
 unit: Tissues
 chapter: 4
 updated: 2026-12-18
-tags: [tissues, clinical, clinical-terms]
 ---
 
 ## In plain language

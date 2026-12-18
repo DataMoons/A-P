@@ -4,7 +4,6 @@ type: comparison
 unit: Chemistry
 chapter: 2
 updated: 2026-12-13
-tags: [biochemistry, acids, bases, ph]
 ---
 
 ## In plain language

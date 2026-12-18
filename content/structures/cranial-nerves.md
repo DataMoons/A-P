@@ -4,7 +4,6 @@ type: structure
 unit: PNS
 chapter: 13
 updated: 2026-12-17
-tags: [cranial-nerves, nerves, clinical]
 ---
 
 *Search terms: CN I, CN II, CN III, CN IV, CN V, CN VI, CN VII, CN VIII, CN IX, CN X, CN XI, CN XII*

@@ -4,7 +4,6 @@ type: comparison
 unit: Cells
 chapter: 3
 updated: 2026-12-13
-tags: [cell, cellular-extensions, cilia, microvilli]
 ---
 
 ## In plain language

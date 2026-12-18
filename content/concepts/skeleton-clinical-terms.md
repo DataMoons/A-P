@@ -4,7 +4,6 @@ type: concept
 unit: Skeletal
 chapter: 7
 updated: 2026-12-18
-tags: [skeleton, clinical, clinical-terms]
 ---
 
 ## In plain language

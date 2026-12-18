@@ -4,7 +4,6 @@ type: structure
 unit: Tissues
 chapter: 4
 updated: 2026-12-17
-tags: [tissues, nervous-tissue, neurons, neuroglia]
 ---
 
 ## In plain language

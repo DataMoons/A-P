@@ -4,7 +4,6 @@ type: concept
 unit: Skeletal
 chapter: 6
 updated: 2026-12-17
-tags: [skeletal, bone-disorders, osteoporosis, osteomalacia, rickets, pagets-disease, vitamin-d, bisphosphonates, denosumab]
 ---
 
 ## In plain language

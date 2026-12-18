@@ -4,7 +4,6 @@ type: structure
 unit: Skeletal
 chapter: 7
 updated: 2026-12-17
-tags: [skeleton, appendicular-skeleton, pelvic-girdle, hip-bone, os-coxae, ilium, ischium, pubis, pelvis]
 ---
 
 ## In plain language

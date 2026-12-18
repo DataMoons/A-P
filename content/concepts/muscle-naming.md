@@ -4,7 +4,6 @@ type: concept
 unit: Muscular
 chapter: 10
 updated: 2026-12-17
-tags: [muscular-system, skeletal-muscle, muscle-names, word-roots]
 ---
 
 ## In plain language

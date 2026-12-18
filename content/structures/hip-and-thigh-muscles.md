@@ -4,7 +4,6 @@ type: structure
 unit: Muscular
 chapter: 10
 updated: 2026-12-17
-tags: [muscular-system, skeletal-muscle, lower-limb, hip, thigh, iliopsoas, gluteal-muscles, adductors, lateral-rotators, fascia-lata]
 ---
 
 ## In plain language

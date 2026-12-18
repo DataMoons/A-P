@@ -4,7 +4,6 @@ type: comparison
 unit: CNS
 chapter: 12
 updated: 2026-12-13
-tags: [brain, spinal-cord, gray-matter, white-matter]
 ---
 
 ## In plain language

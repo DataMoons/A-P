@@ -4,7 +4,6 @@ type: structure
 unit: CNS
 chapter: 12
 updated: 2026-11-21
-tags: [brain, cortex, motor, pyramidal-tract, clinical]
 ---
 
 ## In plain language

@@ -4,7 +4,6 @@ type: structure
 unit: CNS
 chapter: 12
 updated: 2026-11-20
-tags: [brain, cerebrum, cortex, clinical]
 ---
 
 ## In plain language

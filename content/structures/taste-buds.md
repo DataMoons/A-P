@@ -4,7 +4,6 @@ type: structure
 unit: Special senses
 chapter: 15
 updated: 2026-12-13
-tags: [special-senses, taste, chemoreceptors, tongue]
 ---
 
 ## In plain language

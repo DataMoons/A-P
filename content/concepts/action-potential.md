@@ -4,7 +4,6 @@ type: concept
 unit: Nervous tissue
 chapter: 11
 updated: 2026-12-17
-tags: [nervous-tissue, action-potential, nerve-impulse, membrane-potential, ion-channels]
 ---
 
 *Search terms: nerve impulse*

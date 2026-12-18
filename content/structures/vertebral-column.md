@@ -4,7 +4,6 @@ type: structure
 unit: Skeletal
 chapter: 7
 updated: 2026-12-17
-tags: [skeletal, axial-skeleton, vertebral-column, spine, curvatures, intervertebral-discs, ligaments, herniated-disc, clinical]
 ---
 
 ## In plain language

@@ -4,7 +4,6 @@ type: structure
 unit: CNS
 chapter: 12
 updated: 2026-12-17
-tags: [brain, cerebellum, coordination, balance, clinical]
 ---
 
 ## In plain language

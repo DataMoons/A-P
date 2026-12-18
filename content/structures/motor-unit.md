@@ -4,7 +4,6 @@ type: structure
 unit: Muscular
 chapter: 9
 updated: 2026-12-17
-tags: [muscle, skeletal-muscle, motor-unit, motor-neuron, recruitment, size-principle]
 ---
 
 ## In plain language

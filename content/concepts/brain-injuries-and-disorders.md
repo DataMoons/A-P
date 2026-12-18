@@ -4,7 +4,6 @@ type: concept
 unit: CNS
 chapter: 12
 updated: 2026-12-17
-tags: [clinical, brain-injury, stroke, degenerative-disease]
 ---
 
 *Search terms: CVA, stroke, TIA*

@@ -1,7 +1,6 @@
 ---
 title: "Ch. 15 review questions"
 chapter: 15
-tags: [review, questions]
 ---
 
 Review questions for Chapter 15, answered from the textbook with page numbers. Anything from outside the textbook is marked *general knowledge*. Try each question before opening the answer. For a shorter pass, see [[ch15-objectives|Ch. 15 learning goals]].

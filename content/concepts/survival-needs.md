@@ -4,7 +4,6 @@ type: concept
 unit: Orientation
 chapter: 1
 updated: 2026-12-13
-tags: [orientation, requirements-for-life, nutrients, body-temperature]
 ---
 
 ## In plain language

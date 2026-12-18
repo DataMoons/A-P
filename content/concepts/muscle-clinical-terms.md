@@ -4,7 +4,6 @@ type: concept
 unit: Muscular
 chapter: 9
 updated: 2026-12-17
-tags: [muscular, clinical-terms, fibromyalgia, hernia, myalgia, myopathy, myotonic-dystrophy, rice, spasm, cramp, strain, tetanus]
 ---
 
 *Search terms: DMD*

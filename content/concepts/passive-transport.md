@@ -4,7 +4,6 @@ type: concept
 unit: Cells
 chapter: 3
 updated: 2026-12-13
-tags: [cell, membrane-transport, diffusion, passive-transport, clinical]
 ---
 
 ## In plain language

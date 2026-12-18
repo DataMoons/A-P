@@ -4,7 +4,6 @@ type: concept
 unit: ANS
 chapter: 14
 updated: 2026-11-30
-tags: [ANS, hypothalamus, brain stem, control hierarchy]
 ---
 
 ## In plain language

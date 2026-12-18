@@ -4,7 +4,6 @@ type: comparison
 unit: Cells
 chapter: 3
 updated: 2026-12-13
-tags: [cell, membrane-transport, endocytosis, phagocytosis, pinocytosis]
 ---
 
 ## In plain language

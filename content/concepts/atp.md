@@ -4,7 +4,6 @@ type: concept
 unit: Chemistry
 chapter: 2
 updated: 2026-12-17
-tags: [biochemistry, energy, atp, metabolism]
 ---
 
 ## In plain language

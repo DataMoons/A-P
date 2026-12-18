@@ -4,7 +4,6 @@ type: structure
 unit: Muscular
 chapter: 10
 updated: 2026-12-17
-tags: [muscular-system, head, mastication, chewing, tongue, trigeminal-nerve, hypoglossal-nerve, cranial-nerve-v, cranial-nerve-xii]
 ---
 
 ## In plain language

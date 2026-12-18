@@ -4,7 +4,6 @@ type: structure
 unit: Cells
 chapter: 3
 updated: 2026-12-17
-tags: [cell, organelles, endoplasmic-reticulum, rough-er, smooth-er]
 ---
 
 ## In plain language

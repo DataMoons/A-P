@@ -4,7 +4,6 @@ type: structure
 unit: Integumentary
 chapter: 5
 updated: 2026-12-17
-tags: [integumentary, skin, dermis, papillary-dermis, reticular-dermis, cleavage-lines, flexure-lines, dermal-papillae]
 ---
 
 ## In plain language

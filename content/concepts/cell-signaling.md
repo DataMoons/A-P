@@ -4,7 +4,6 @@ type: concept
 unit: Cells
 chapter: 3
 updated: 2026-12-13
-tags: [cell, cell-adhesion-molecules, receptors, g-proteins, second-messengers]
 ---
 
 *Search terms: CAMs*

@@ -4,7 +4,6 @@ type: concept
 unit: Muscular
 chapter: 9
 updated: 2026-12-17
-tags: [muscle, skeletal-muscle, contractile-force, length-tension, fiber-types, load, velocity]
 ---
 
 ## In plain language

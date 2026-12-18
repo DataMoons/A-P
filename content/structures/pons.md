@@ -4,7 +4,6 @@ type: structure
 unit: CNS
 chapter: 12
 updated: 2026-12-01
-tags: [brain, brain-stem, pons, breathing, cerebellum]
 ---
 
 ## In plain language

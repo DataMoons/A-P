@@ -4,7 +4,6 @@ type: concept
 unit: Cells
 chapter: 3
 updated: 2026-12-13
-tags: [cell, protein-synthesis, genes, genetic-code, rna, dna]
 ---
 
 *Search terms: mRNA, tRNA, rRNA*

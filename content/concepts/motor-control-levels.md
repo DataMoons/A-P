@@ -4,7 +4,6 @@ type: concept
 unit: PNS
 chapter: 13
 updated: 2026-12-13
-tags: [motor, brain]
 ---
 
 *Search terms: CPGs*

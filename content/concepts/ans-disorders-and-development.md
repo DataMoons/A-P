@@ -4,7 +4,6 @@ type: concept
 unit: ANS
 chapter: 14
 updated: 2026-12-08
-tags: [ANS, clinical, development, aging, blood pressure]
 ---
 
 ## In plain language

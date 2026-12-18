@@ -4,7 +4,6 @@ type: concept
 unit: ANS
 chapter: 14
 updated: 2026-12-08
-tags: [ANS, reflexes, visceral sensory]
 ---
 
 ## In plain language

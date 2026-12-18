@@ -4,7 +4,6 @@ type: concept
 unit: Cells
 chapter: 3
 updated: 2026-12-13
-tags: [cell, organelles, endomembrane-system, vesicles]
 ---
 
 ## In plain language

@@ -4,7 +4,6 @@ type: comparison
 unit: PNS
 chapter: 13
 updated: 2026-11-19
-tags: [plexus, upper-limb, clinical]
 ---
 
 ## In plain language

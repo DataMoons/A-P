@@ -4,7 +4,6 @@ type: concept
 unit: Tissues
 chapter: 4
 updated: 2026-12-17
-tags: [tissues, cancer, neoplasm, oncogenes, metastasis, clinical]
 ---
 
 ## In plain language

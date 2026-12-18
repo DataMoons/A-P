@@ -4,7 +4,6 @@ type: comparison
 unit: Joints
 chapter: 8
 updated: 2026-12-17
-tags: [joints, clinical, sprain, dislocation, subluxation, ligaments]
 ---
 
 ## In plain language

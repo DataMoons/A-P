@@ -4,7 +4,6 @@ type: comparison
 unit: Skeletal
 chapter: 6
 updated: 2026-12-17
-tags: [skeletal, bone-disorders, osteoporosis, osteomalacia, rickets]
 ---
 
 ## In plain language

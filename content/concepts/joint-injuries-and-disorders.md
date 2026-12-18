@@ -4,7 +4,6 @@ type: concept
 unit: Joints
 chapter: 8
 updated: 2026-12-17
-tags: [joints, clinical, sprain, dislocation, cartilage-tear, bursitis, tendonitis, arthritis, osteoarthritis, rheumatoid-arthritis, gout, lyme-disease, joint-replacement]
 ---
 
 *Search terms: OA*

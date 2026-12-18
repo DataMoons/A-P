@@ -4,7 +4,6 @@ type: comparison
 unit: PNS
 chapter: 13
 updated: 2026-12-13
-tags: [pain, nerve-fibers]
 ---
 
 ## In plain language

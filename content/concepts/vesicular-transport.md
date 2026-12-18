@@ -4,7 +4,6 @@ type: concept
 unit: Cells
 chapter: 3
 updated: 2026-12-17
-tags: [cell, membrane-transport, vesicles, endocytosis, exocytosis]
 ---
 
 ## In plain language

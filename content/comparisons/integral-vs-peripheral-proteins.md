@@ -4,7 +4,6 @@ type: comparison
 unit: Cells
 chapter: 3
 updated: 2026-12-13
-tags: [cell, plasma-membrane, membrane-proteins]
 ---
 
 ## In plain language

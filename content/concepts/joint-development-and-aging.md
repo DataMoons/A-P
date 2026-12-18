@@ -4,7 +4,6 @@ type: concept
 unit: Joints
 chapter: 8
 updated: 2026-12-17
-tags: [joints, development, aging, embryology, exercise, osteoarthritis]
 ---
 
 ## In plain language

@@ -4,7 +4,6 @@ type: concept
 unit: Orientation
 chapter: 1
 updated: 2026-12-17
-tags: [orientation, homeostasis, feedback, control-systems, clinical]
 ---
 
 ## In plain language

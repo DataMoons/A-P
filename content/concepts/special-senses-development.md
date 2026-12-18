@@ -4,7 +4,6 @@ type: concept
 unit: Special senses
 chapter: 15
 updated: 2026-11-30
-tags: [development, aging, special-senses, clinical]
 ---
 
 ## In plain language

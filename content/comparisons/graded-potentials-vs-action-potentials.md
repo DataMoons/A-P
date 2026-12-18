@@ -4,7 +4,6 @@ type: comparison
 unit: Nervous tissue
 chapter: 11
 updated: 2026-12-13
-tags: [nervous-tissue, membrane-potential, graded-potential, action-potential]
 ---
 
 ## In plain language

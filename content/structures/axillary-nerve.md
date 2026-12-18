@@ -4,7 +4,6 @@ type: structure
 unit: PNS
 chapter: 13
 updated: 2026-11-21
-tags: [spinal-nerves, plexus, upper-limb]
 ---
 
 ## In plain language

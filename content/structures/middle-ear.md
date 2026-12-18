@@ -4,7 +4,6 @@ type: structure
 unit: Special senses
 chapter: 15
 updated: 2026-12-17
-tags: [special-senses, ear, hearing, ossicles]
 ---
 
 ## In plain language

@@ -4,7 +4,6 @@ type: concept
 unit: Chemistry
 chapter: 2
 updated: 2026-12-13
-tags: [biochemistry, proteins, enzymes, catalysts, metabolism]
 ---
 
 ## In plain language

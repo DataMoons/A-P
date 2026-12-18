@@ -4,7 +4,6 @@ type: concept
 unit: Muscular
 chapter: 9
 updated: 2026-12-17
-tags: [muscle, contraction, sliding-filament-model, cross-bridges, sarcomere, actin, myosin]
 ---
 
 ## In plain language

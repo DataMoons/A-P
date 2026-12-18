@@ -4,7 +4,6 @@ type: concept
 unit: Special senses
 chapter: 15
 updated: 2026-12-13
-tags: [eye, retina, vision, rhodopsin, signaling]
 ---
 
 ## In plain language

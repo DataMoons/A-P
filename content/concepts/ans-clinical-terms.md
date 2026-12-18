@@ -4,7 +4,6 @@ type: concept
 unit: ANS
 chapter: 14
 updated: 2026-12-13
-tags: [clinical, vocabulary, ANS]
 ---
 
 ## In plain language

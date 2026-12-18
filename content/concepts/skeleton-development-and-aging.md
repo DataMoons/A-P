@@ -4,7 +4,6 @@ type: concept
 unit: Skeletal
 chapter: 7
 updated: 2026-12-17
-tags: [skeleton, development, aging, fontanelles, cleft-palate, spinal-curvatures, developmental-dysplasia-of-the-hip]
 ---
 
 ## In plain language

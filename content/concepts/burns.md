@@ -4,7 +4,6 @@ type: concept
 unit: Integumentary
 chapter: 5
 updated: 2026-12-17
-tags: [integumentary, burns, rule-of-nines, partial-thickness, full-thickness, skin-graft, sepsis]
 ---
 
 ## In plain language

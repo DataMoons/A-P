@@ -4,7 +4,6 @@ type: concept
 unit: Chemistry
 chapter: 2
 updated: 2026-12-17
-tags: [biochemistry, organic-compounds, lipids, fats, cell-membrane]
 ---
 
 ## In plain language

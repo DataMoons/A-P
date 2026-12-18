@@ -4,7 +4,6 @@ type: concept
 unit: Chemistry
 chapter: 2
 updated: 2026-12-17
-tags: [biochemistry, organic-compounds, nucleic-acids, dna, rna, genetics]
 ---
 
 ## In plain language

@@ -4,7 +4,6 @@ type: structure
 unit: Integumentary
 chapter: 5
 updated: 2026-12-17
-tags: [integumentary, skin, epidermis, dermis, hypodermis, subcutaneous-tissue]
 ---
 
 ## In plain language

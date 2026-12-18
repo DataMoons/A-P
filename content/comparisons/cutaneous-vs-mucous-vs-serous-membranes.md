@@ -4,7 +4,6 @@ type: comparison
 unit: Tissues
 chapter: 4
 updated: 2026-12-17
-tags: [tissues, membranes, cutaneous-membrane, mucous-membranes, serous-membranes]
 ---
 
 ## In plain language

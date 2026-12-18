@@ -4,7 +4,6 @@ type: structure
 unit: Special senses
 chapter: 15
 updated: 2026-12-17
-tags: [eye, accessory-structures, tears]
 ---
 
 ## In plain language

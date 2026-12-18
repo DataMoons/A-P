@@ -4,7 +4,6 @@ type: structure
 unit: Nervous tissue
 chapter: 11
 updated: 2026-12-13
-tags: [nervous-tissue, synapse, neurotransmitters, neuron-signaling]
 ---
 
 ## In plain language

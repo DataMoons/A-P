@@ -4,7 +4,6 @@ type: structure
 unit: Skeletal
 chapter: 7
 updated: 2026-12-17
-tags: [skeletal, skull, cranium, frontal-bone, parietal-bone, occipital-bone, temporal-bone, sphenoid-bone, ethmoid-bone, mastoiditis]
 ---
 
 ## In plain language

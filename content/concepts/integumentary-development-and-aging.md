@@ -4,7 +4,6 @@ type: concept
 unit: Integumentary
 chapter: 5
 updated: 2026-12-17
-tags: [integumentary, development, aging, lanugo, vernix-caseosa, milia, wrinkling]
 ---
 
 ## In plain language

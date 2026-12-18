@@ -4,7 +4,6 @@ type: structure
 unit: PNS
 chapter: 13
 updated: 2026-12-17
-tags: [motor, synapse]
 ---
 
 *Search terms: NMJ, ACh, AChE, end plate potential, EPP*

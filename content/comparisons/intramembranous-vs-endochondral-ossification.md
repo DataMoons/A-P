@@ -4,7 +4,6 @@ type: comparison
 unit: Skeletal
 chapter: 6
 updated: 2026-12-17
-tags: [skeletal, ossification, intramembranous-ossification, endochondral-ossification]
 ---
 
 ## In plain language

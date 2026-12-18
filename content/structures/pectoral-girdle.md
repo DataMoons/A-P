@@ -4,7 +4,6 @@ type: structure
 unit: Skeletal
 chapter: 7
 updated: 2026-12-17
-tags: [skeletal, appendicular-skeleton, pectoral-girdle, shoulder-girdle, clavicle, scapula, bone-markings, clinical]
 ---
 
 ## In plain language

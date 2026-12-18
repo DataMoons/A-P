@@ -4,7 +4,6 @@ type: concept
 unit: CNS
 chapter: 12
 updated: 2026-11-20
-tags: [brain, summary, table]
 ---
 
 ## In plain language

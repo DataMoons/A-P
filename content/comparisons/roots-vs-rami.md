@@ -4,7 +4,6 @@ type: comparison
 unit: PNS
 chapter: 13
 updated: 2026-11-30
-tags: [spinal-nerves]
 ---
 
 ## In plain language

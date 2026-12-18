@@ -4,7 +4,6 @@ type: concept
 unit: CNS
 chapter: 12
 updated: 2026-12-01
-tags: [spinal-cord, clinical, paralysis, injury]
 ---
 
 ## In plain language

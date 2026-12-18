@@ -1,6 +1,5 @@
 ---
 title: "Ch. 13 terms"
-tags: [terms, glossary]
 ---
 
 Every term on the Ch. 13 term list, defined in a line. Quiz yourself on them with the <a href="../static/quiz/ch13.html" data-router-ignore>Ch. 13 quiz</a>.

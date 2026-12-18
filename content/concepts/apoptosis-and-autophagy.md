@@ -4,7 +4,6 @@ type: concept
 unit: Cells
 chapter: 3
 updated: 2026-12-17
-tags: [cell, autophagy, proteasomes, ubiquitin, apoptosis, cell-death]
 ---
 
 ## In plain language

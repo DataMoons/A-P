@@ -4,7 +4,6 @@ type: structure
 unit: PNS
 chapter: 13
 updated: 2026-11-21
-tags: [receptors, proprioceptors, reflexes]
 ---
 
 ## In plain language

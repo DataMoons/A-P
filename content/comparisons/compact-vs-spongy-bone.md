@@ -4,7 +4,6 @@ type: comparison
 unit: Skeletal
 chapter: 6
 updated: 2026-12-17
-tags: [skeletal, compact-bone, spongy-bone, osteon, trabeculae]
 ---
 
 ## In plain language

@@ -4,7 +4,6 @@ type: comparison
 unit: Tissues
 chapter: 4
 updated: 2026-12-17
-tags: [tissues, connective-tissue, cartilage, hyaline-cartilage, elastic-cartilage, fibrocartilage]
 ---
 
 ## In plain language

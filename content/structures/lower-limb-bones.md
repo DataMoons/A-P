@@ -4,7 +4,6 @@ type: structure
 unit: Skeletal
 chapter: 7
 updated: 2026-12-17
-tags: [skeleton, appendicular-skeleton, lower-limb, femur, patella, tibia, fibula, tarsals, metatarsals, phalanges, arches-of-the-foot]
 ---
 
 ## In plain language

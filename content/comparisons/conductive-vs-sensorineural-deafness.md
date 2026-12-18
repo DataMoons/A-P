@@ -4,7 +4,6 @@ type: comparison
 unit: Special senses
 chapter: 15
 updated: 2026-11-30
-tags: [ear, hearing, clinical, special-senses]
 ---
 
 ## In plain language

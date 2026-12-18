@@ -4,7 +4,6 @@ type: comparison
 unit: Muscular
 chapter: 9
 updated: 2026-12-17
-tags: [muscle, skeletal-muscle, fiber-types, slow-oxidative, fast-oxidative, fast-glycolytic, myoglobin]
 ---
 
 ## In plain language

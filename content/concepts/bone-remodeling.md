@@ -4,7 +4,6 @@ type: concept
 unit: Skeletal
 chapter: 6
 updated: 2026-12-17
-tags: [skeletal, bone-remodeling, bone-resorption, bone-deposition, calcium-homeostasis, parathyroid-hormone, calcitonin, rank-l, wolffs-law, hypocalcemia, hypercalcemia]
 ---
 
 *Search terms: PTH*

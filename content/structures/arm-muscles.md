@@ -4,7 +4,6 @@ type: structure
 unit: Muscular
 chapter: 10
 updated: 2026-12-17
-tags: [muscular, upper-limb, shoulder, elbow, arm, muscle-gallery]
 ---
 
 ## In plain language

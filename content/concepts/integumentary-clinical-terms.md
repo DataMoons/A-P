@@ -4,7 +4,6 @@ type: concept
 unit: Integumentary
 chapter: 5
 updated: 2026-12-17
-tags: [integumentary, clinical-terms, albinism, alopecia, decubitus-ulcer, eczema, impetigo, psoriasis, vitiligo, scleroderma]
 ---
 
 ## In plain language

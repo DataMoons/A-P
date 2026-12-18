@@ -4,7 +4,6 @@ type: concept
 unit: Muscular
 chapter: 9
 updated: 2026-12-17
-tags: [muscle, muscle-tissue, excitability, contractility, extensibility, elasticity, muscle-functions]
 ---
 
 ## In plain language

@@ -4,7 +4,6 @@ type: structure
 unit: Integumentary
 chapter: 5
 updated: 2026-12-17
-tags: [integumentary, hair, hair-follicle, arrector-pili, vellus, terminal-hair, baldness, hirsutism]
 ---
 
 ## In plain language

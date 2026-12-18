@@ -4,7 +4,6 @@ type: concept
 unit: Nervous tissue
 chapter: 11
 updated: 2026-12-13
-tags: [nervous-tissue, neurotransmitters, dopamine, addiction, pharmacology, clinical]
 ---
 
 *Search terms: MDMA, VTA*

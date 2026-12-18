@@ -4,7 +4,6 @@ type: concept
 unit: Cells
 chapter: "3, 11"
 updated: 2026-12-17
-tags: [cell, membrane-potential, ions, potassium, sodium-potassium-pump, nervous-tissue]
 ---
 
 *Search terms: RMP, Na+/K+ pump*
