@@ -7,6 +7,8 @@ updated: 2026-12-13
 tags: [cell, cell-adhesion-molecules, receptors, g-proteins, second-messengers]
 ---
 
+*Search terms: CAMs*
+
 ## In plain language
 Cells need to stick to things, recognize each other, and take orders from chemical messengers such as hormones. Two families of membrane molecules do this. **Cell adhesion molecules (CAMs)** are sticky "Velcro" and sensors. **Membrane receptors** are docking sites for messengers. Many receptors pass the message inward through a relay protein, the **G protein**, which sets off a chain of enzymes inside the cell that multiplies the signal.
 

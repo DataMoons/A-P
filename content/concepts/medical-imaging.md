@@ -7,6 +7,8 @@ updated: 2026-12-17
 tags: [orientation, imaging, clinical, a-closer-look]
 ---
 
+*Search terms: CT, MRI, PET*
+
 ## In plain language
 Medical imaging lets clinicians see inside the body without cutting it open. Each method uses a different signal (X rays, magnets and radio waves, radioactive tracers, or sound), so each is good at showing some tissues and poor at others, and each has its own drawbacks such as radiation, cost, or blurry pictures.
 

@@ -1,9 +1,9 @@
 ---
-title: "Ch. 7 Related Clinical Terms"
+title: "Skeleton clinical terms"
 type: concept
 unit: Skeletal
 chapter: 7
-updated: 2026-12-17
+updated: 2026-12-18
 tags: [skeleton, clinical, clinical-terms]
 ---
 

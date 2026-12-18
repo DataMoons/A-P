@@ -7,6 +7,8 @@ updated: 2026-12-13
 tags: [cell, membrane-transport, active-transport, sodium-potassium-pump, cotransport]
 ---
 
+*Search terms: Na+/K+ pump, Na-K pump, Na+/K+ ATPase, sodium-potassium pump*
+
 ## In plain language
 Active transport is the cell pushing substances "uphill," from where there's less to where there's more, which takes energy. In primary active transport, a pump spends ATP directly; the star example is the sodium-potassium pump, which throws three sodium ions out and brings two potassium ions in for every ATP. In secondary active transport, the cell lets sodium rush back in "downhill" and uses that rush to drag another substance, like glucose, in with it, like water from a dam turning a turbine.
 

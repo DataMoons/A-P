@@ -7,6 +7,8 @@ updated: 2026-12-17
 tags: [cranial-nerves, nerves, parasympathetic, ans, clinical]
 ---
 
+*Search terms: CN X*
+
 ## In plain language
 The vagus nerve is the "wanderer": the only cranial nerve that leaves the head and neck. It runs from the brain stem down through the neck into the chest and abdomen, reaching the heart, lungs, and most of the digestive tract. It is the main "rest-and-digest" nerve: it slows the heart, narrows the airways, and gets digestion going. It also moves the muscles of the throat and voice box, so damage can cause hoarseness and trouble swallowing, and it carries information back to the brain from the organs it serves.
 

@@ -7,6 +7,8 @@ updated: 2026-12-13
 tags: [higher-mental-functions, memory, hippocampus, clinical]
 ---
 
+*Search terms: STM, LTM, LTP*
+
 ## In plain language
 Memory is how the brain stores information and gets it back later. Most of what your senses pick up is never kept. A small slice goes into short-term memory, which holds only a handful of items for a little while, like a phone number you'll forget once you dial it. Some of that moves into long-term memory, which has room for practically everything, but needs time to "set."
 

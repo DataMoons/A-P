@@ -7,6 +7,8 @@ updated: 2026-12-17
 tags: [muscle, skeletal-muscle, metabolism, atp, creatine-phosphate, glycolysis, aerobic-respiration, lactic-acid, muscle-fatigue, epoc]
 ---
 
+*Search terms: CP, creatine phosphate, EPOC, oxygen debt*
+
 ## In plain language
 Muscles run only on ATP, but they keep just a few seconds' worth on hand. So they constantly rebuild it three ways. First and fastest, a backup molecule (creatine phosphate) hands its phosphate to ADP. Next, the cell splits glucose without oxygen (anaerobic glycolysis): quick but wasteful, and it makes lactic acid. For anything longer, mitochondria burn glucose, fatty acids, and other fuels with oxygen (aerobic respiration): slow but huge payoff. Eventually a hard-working muscle fatigues, and after exercise the body breathes extra oxygen (EPOC) to restock everything.
 

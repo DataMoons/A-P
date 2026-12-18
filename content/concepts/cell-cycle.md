@@ -7,6 +7,8 @@ updated: 2026-12-13
 tags: [cell, cell-cycle, interphase, cell-division, checkpoints]
 ---
 
+*Search terms: Cdks*
+
 ## In plain language
 A cell's life runs in a loop. Most of the time it is in interphase: doing its normal job, growing, and, when it is going to divide, copying its DNA and getting ready. Then comes the short mitotic (M) phase, when the nucleus splits (mitosis) and the cytoplasm splits (cytokinesis), giving two identical daughter cells that start the loop again. Checkpoints along the way act like inspection stations that can stop the cycle if something is wrong.
 

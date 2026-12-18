@@ -7,6 +7,8 @@ updated: 2026-12-13
 tags: [cell, protein-synthesis, genes, genetic-code, rna, dna]
 ---
 
+*Search terms: mRNA, tRNA, rRNA*
+
 ## In plain language
 DNA holds the recipes (genes) for every protein, but it stays locked in the nucleus while proteins are built out in the cytoplasm. So the cell makes a working copy of one recipe in messenger RNA (transcription), sends it out to a ribosome, and there transfer RNAs bring the right amino acids in the right order to build the protein (translation). The order is spelled out three bases at a time.
 

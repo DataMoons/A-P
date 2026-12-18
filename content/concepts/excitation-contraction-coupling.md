@@ -7,6 +7,8 @@ updated: 2026-12-17
 tags: [muscle, skeletal-muscle, excitation-contraction-coupling, calcium, action-potential, cross-bridge-cycle, rigor-mortis]
 ---
 
+*Search terms: E-C coupling, EC coupling, Ca2+, SR, T tubule*
+
 ## In plain language
 A nerve signal can't grab the muscle's protein filaments directly. Instead, the electrical signal that sweeps over a muscle fiber dives down into the fiber through little tunnels (T tubules) and tells the fiber's internal calcium store (the sarcoplasmic reticulum) to open its gates. Calcium floods out, unlocks the binding spots on the thin filaments, and the myosin heads can grab on and pull. Excitation-contraction coupling is that link: electrical "excitation" on the outside, "contraction" of the filaments inside, and calcium as the go-between. When the signal stops, pumps put the calcium back and the muscle relaxes.
 

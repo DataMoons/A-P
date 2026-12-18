@@ -7,6 +7,8 @@ updated: 2026-12-01
 tags: [higher-mental-functions, eeg, sleep, clinical]
 ---
 
+*Search terms: EEG, REM, NREM*
+
 ## In plain language
 The brain is always electrically active, even during sleep and coma. Electrodes on the scalp can record this activity as wavy lines called brain waves; the recording is an EEG. Faster waves mean a more alert brain, slower waves mean a calmer or sleeping brain, and no waves at all (a flat EEG) is a sign of brain death.
 

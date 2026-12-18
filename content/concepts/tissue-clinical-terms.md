@@ -1,9 +1,9 @@
 ---
-title: "Ch. 4 Related Clinical Terms"
+title: "Tissue clinical terms"
 type: concept
 unit: Tissues
 chapter: 4
-updated: 2026-12-17
+updated: 2026-12-18
 tags: [tissues, clinical, clinical-terms]
 ---
 

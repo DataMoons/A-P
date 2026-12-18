@@ -7,6 +7,8 @@ updated: 2026-11-30
 tags: [eye, vision, pathway, optic-nerve, optic-chiasma, clinical]
 ---
 
+*Search terms: LGN*
+
 ## In plain language
 Signals leave each eye through the optic nerve. Where the two optic nerves meet (the optic chiasma), the fibers from the inner half of each eye cross to the other side. After that, each side of the brain gets everything from the opposite half of what you're looking at. The signals stop at a relay station in the thalamus and then fan out to the visual cortex at the back of the brain, where you actually "see." Some fibers branch off to control eye movements, pupil size, and your daily body clock.
 

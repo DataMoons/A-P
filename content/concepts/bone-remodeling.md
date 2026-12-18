@@ -7,6 +7,8 @@ updated: 2026-12-17
 tags: [skeletal, bone-remodeling, bone-resorption, bone-deposition, calcium-homeostasis, parathyroid-hormone, calcitonin, rank-l, wolffs-law, hypocalcemia, hypercalcemia]
 ---
 
+*Search terms: PTH*
+
 ## In plain language
 Your skeleton is rebuilt bit by bit all your life. Osteoclasts dig out old bone and osteoblasts fill the hole with new bone; together this is **bone remodeling**. About 5–10% of the skeleton is replaced each year. Two things steer it. Hormones, mainly **parathyroid hormone (PTH)**, decide *whether and when* bone is broken down, to keep blood calcium steady. Mechanical stress (muscle pull and gravity) decides *where*, so bone gets stronger where it is used (Wolff's law) (pp. 188–190).
 

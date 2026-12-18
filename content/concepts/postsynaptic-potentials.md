@@ -7,6 +7,8 @@ updated: 2026-12-13
 tags: [nervous-tissue, synapses, EPSP, IPSP, summation, neurophysiology]
 ---
 
+*Search terms: EPSP, IPSP, LTP*
+
 ## In plain language
 When one neuron "talks" to another at a chemical synapse, the message isn't an action potential right away. It's a small, local voltage change in the receiving neuron. An **excitatory** one nudges the neuron toward firing ("Fire!"); an **inhibitory** one pushes it away ("Don't fire!"). A single excitatory nudge cannot make the neuron fire. The receiving neuron adds up thousands of these nudges at the start of its axon, and it fires only if the total reaches threshold.
 

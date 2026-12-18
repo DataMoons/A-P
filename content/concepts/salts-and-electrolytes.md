@@ -7,6 +7,8 @@ updated: 2026-12-17
 tags: [biochemistry, inorganic-compounds, electrolytes, ions]
 ---
 
+*Search terms: Na+, K+, Cl-, Ca2+, NaCl*
+
 ## In plain language
 A salt is a compound made of positive and negative ions, like table salt (sodium chloride). In water, salts fall apart into their ions. Ions carry electric charge, so the solution can conduct electricity; anything that does this is called an electrolyte. The body depends on these ions for nerve signals, muscle contraction, hard bones, oxygen transport, and enzyme activity.
 

@@ -29,6 +29,10 @@ CONTENT = REPO / "content"
 EXTRA = REPO / "site-extra"
 QUIZ_DIR = REPO / "quartz" / "static" / "quiz"
 QUIZ_TEMPLATE = REPO / "scripts" / "quiz-template.html"
+# Abbreviations and typed-out forms (Na+/K+ for Na⁺/K⁺) that site search should find,
+# keyed by "folder/slug". Each page gets a "Search terms" line at the top, where the
+# search index weighs it most. Site-only: the vault pages are not changed.
+SEARCH_ALIASES = REPO / "scripts" / "search-aliases.json"
 
 PAGE_FOLDERS = ["concepts", "structures", "comparisons"]
 # Never published, whatever their frontmatter says: condensed textbook chapters
@@ -315,7 +319,7 @@ def first_h1(body):
     return m.group(1).strip() if m else None
 
 
-def render_page(path, published, titles):
+def render_page(path, published, titles, aliases=()):
     fm_raw, body = split_frontmatter(path.read_text(encoding="utf-8"))
     fm = parse_frontmatter(fm_raw)
     title = first_h1(body) or pretty(path.stem)
@@ -344,6 +348,8 @@ def render_page(path, published, titles):
         out_secs.append(("Related pages", [f"- [[{r}]]" for r in related]))
 
     text = "\n".join(pre).strip("\n") + "\n\n"
+    if aliases:
+        text = f"*Search terms: {', '.join(aliases)}*\n\n" + text
     for head, lines in out_secs:
         text += f"## {head}\n" + "\n".join(lines).strip("\n") + "\n\n"
     text = relink(text, published, titles)
@@ -508,9 +514,13 @@ def main():
     if CONTENT.exists():
         shutil.rmtree(CONTENT)
     CONTENT.mkdir()
+    aliases = json.loads(SEARCH_ALIASES.read_text(encoding="utf-8")) if SEARCH_ALIASES.exists() else {}
+    for key in aliases:
+        if key.split("/", 1)[-1] not in pages:
+            print(f"warning: search-aliases.json names {key}, which isn't published", file=sys.stderr)
     by_chapter = {}
     for slug, (folder, path, chs) in pages.items():
-        text, title, _ = render_page(path, published, titles)
+        text, title, _ = render_page(path, published, titles, aliases.get(f"{folder}/{slug}", ()))
         dest = CONTENT / folder / f"{slug}.md"
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(text, encoding="utf-8")

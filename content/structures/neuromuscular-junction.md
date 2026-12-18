@@ -7,6 +7,8 @@ updated: 2026-12-17
 tags: [motor, synapse]
 ---
 
+*Search terms: NMJ, ACh, AChE, end plate potential, EPP*
+
 ## In plain language
 The neuromuscular junction is the spot where a motor nerve meets a skeletal muscle fiber and tells it to contract. The nerve ending doesn't touch the muscle; it releases a chemical messenger, acetylcholine (ACh), across a tiny gap. The muscle picks up the ACh, an electrical signal sweeps along the muscle fiber, and the fiber contracts. An enzyme then clears the ACh away so the muscle doesn't keep contracting.
 

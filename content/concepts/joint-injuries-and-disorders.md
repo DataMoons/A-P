@@ -7,6 +7,8 @@ updated: 2026-12-17
 tags: [joints, clinical, sprain, dislocation, cartilage-tear, bursitis, tendonitis, arthritis, osteoarthritis, rheumatoid-arthritis, gout, lyme-disease, joint-replacement]
 ---
 
+*Search terms: OA*
+
 ## In plain language
 Joints are strong, but they can be hurt by forces that the bones themselves could take. That is the price of being flexible. Joint problems come from three main sources: injury (torn cartilage, sprained ligaments, dislocated bones), inflammation (bursitis, tendonitis, rheumatoid arthritis, gout, Lyme disease), and wear over time (osteoarthritis). Cartilage and ligaments have a poor blood supply, so they heal slowly or not at all.
 

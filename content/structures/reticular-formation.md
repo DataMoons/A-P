@@ -7,6 +7,8 @@ updated: 2026-12-01
 tags: [brain, functional-system, brain-stem, consciousness, clinical]
 ---
 
+*Search terms: RAS*
+
 ## In plain language
 The reticular formation is a loose network of nerve cells running through the core of the whole brain stem. Part of it, the reticular activating system (RAS), keeps the cerebral cortex awake and alert and acts as a filter, letting only new, important, or strong sensations reach awareness. Another part helps control muscle movement and automatic body functions like heart rate and breathing.
 

@@ -7,6 +7,8 @@ updated: 2026-12-17
 tags: [clinical, brain-injury, stroke, degenerative-disease]
 ---
 
+*Search terms: CVA, stroke, TIA*
+
 ## In plain language
 The brain can be hurt in three main ways: a blow to the head (traumatic brain injury), a blocked or burst blood vessel (stroke), or a slow disease that kills brain cells over years (degenerative disorders such as Alzheimer's, Parkinson's, and Huntington's). Because brain cells mostly don't come back, the damage can be long-lasting, but some function can return as healthy neurons take over.
 

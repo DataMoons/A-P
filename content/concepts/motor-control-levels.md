@@ -7,6 +7,8 @@ updated: 2026-12-13
 tags: [motor, brain]
 ---
 
+*Search terms: CPGs*
+
 ## In plain language
 Movement is run like a company. The spinal cord is the work crew doing routine jobs (reflexes, walking rhythms). The motor cortex and brain stem are managers passing orders down. At the top, the cerebellum and basal nuclei are the planners, quietly setting up movements before you're even aware of deciding.
 

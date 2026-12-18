@@ -7,6 +7,8 @@ updated: 2026-12-17
 tags: [tissues, connective-tissue, extracellular-matrix, ground-substance, fibers, mesenchyme]
 ---
 
+*Search terms: ECM, GAGs*
+
 ## In plain language
 Connective tissue is the body's support and packing material. Unlike the other tissue types, it is mostly *not* cells: its cells sit spread out in a large amount of nonliving material they make themselves, called the extracellular matrix. That matrix can be soft and runny (blood plasma), soft and squishy (the packing around organs), rope-tough (tendons), springy (cartilage), or rock-hard (bone). Connective tissue binds and supports, protects, insulates, stores fuel, and carries substances around the body.
 

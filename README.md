@@ -10,6 +10,7 @@ The public study site built from the A&P Obsidian vault, with [Quartz](https://q
 | `site-extra/` | Hand-written pages copied into `content/` (study pages written in our own words). |
 | `scripts/build_content.py` | Copies chapters from the vault, with the rules below. |
 | `scripts/quiz-template.html` | The quiz page; the build fills in each chapter's terms. |
+| `scripts/search-aliases.json` | Abbreviations (ACh, NMJ) and typed-out ion forms (Na+/K+ pump) for search. The build adds a "Search terms" line to the top of each listed page. |
 | `quartz/static/quiz/` | Generated quiz pages (served at `/static/quiz/chNN`). |
 | `quartz.config.yaml` | Quartz settings (extends Quartz's defaults). |
 | `quartz/styles/custom.scss` | Styles for the home page. |

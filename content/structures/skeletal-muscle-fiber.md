@@ -7,6 +7,8 @@ updated: 2026-12-17
 tags: [muscle, skeletal-muscle, muscle-fiber, myofibril, sarcoplasmic-reticulum, t-tubules, triad, muscular-dystrophy]
 ---
 
+*Search terms: SR, T tubule, sarcoplasmic reticulum*
+
 ## In plain language
 A skeletal muscle fiber is one skeletal muscle cell. It is huge: long and cylindrical, with many nuclei, because it forms when hundreds of embryonic cells fuse. Inside, it is packed with rod-shaped myofibrils, the parts that actually contract. Two tube systems wrap the myofibrils. The sarcoplasmic reticulum stores calcium, the "go" signal for contraction. The T tubules are tunnels of the cell membrane that carry the electrical signal deep inside, so every myofibril gets the message at the same moment.
 

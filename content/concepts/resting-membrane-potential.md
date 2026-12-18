@@ -7,6 +7,8 @@ updated: 2026-12-17
 tags: [cell, membrane-potential, ions, potassium, sodium-potassium-pump, nervous-tissue]
 ---
 
+*Search terms: RMP, Na+/K+ pump*
+
 ## In plain language
 Every cell is a tiny battery. Right at the membrane, the inside is a little negative compared with the outside. That happens mainly because potassium ions (K⁺) leak out of the cell while the big negatively charged proteins stay behind. The sodium-potassium pump keeps this battery charged. Nerve and muscle cells use quick changes in this voltage to send signals.
 

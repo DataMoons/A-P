@@ -7,6 +7,8 @@ updated: 2026-12-17
 tags: [muscular, clinical-terms, fibromyalgia, hernia, myalgia, myopathy, myotonic-dystrophy, rice, spasm, cramp, strain, tetanus]
 ---
 
+*Search terms: DMD*
+
 ## In plain language
 The book's list of muscle-related clinical terms at the end of Chapter 9. Some are general words (myalgia = muscle pain; myopathy = any muscle disease), some are injuries (strain, the "pulled muscle," treated with RICE), some are involuntary contractions (spasm, cramp, tic), and some are diseases (fibromyalgia, myofascial pain syndrome, myotonic dystrophy, the infection tetanus). Hernia is here because weak or unfused muscle lets an organ push through the body wall.
 
