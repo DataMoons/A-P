@@ -7,6 +7,8 @@ updated: 2026-12-13
 tags: [nervous-tissue, action-potential, myelin, saltatory-conduction, nerve-fibers, clinical]
 ---
 
+*Search terms: MS, multiple sclerosis*
+
 ## In plain language
 Not every nerve fiber sends its message at the same speed. Thick, myelin-wrapped fibers are the express lanes: the signal skips from gap to gap in the myelin and arrives fast. Thin fibers with no myelin are the slow local roads. Fast fibers handle things like keeping your balance; slow fibers serve internal organs, where a short delay doesn't matter. When myelin is destroyed, as in multiple sclerosis, signals slow down and can stop.
 

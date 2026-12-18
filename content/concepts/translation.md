@@ -7,6 +7,8 @@ updated: 2026-12-13
 tags: [cell, protein-synthesis, translation, ribosome, trna, genetic-code]
 ---
 
+*Search terms: SRP, tRNA*
+
 ## In plain language
 Translation is building a protein from an mRNA message. A ribosome clamps onto the mRNA and reads it three bases (one codon) at a time. Transfer RNAs, each carrying one amino acid, match their anticodons to the codons, and the ribosome links their amino acids into a chain. A stop codon ends the job and the new protein is released.
 

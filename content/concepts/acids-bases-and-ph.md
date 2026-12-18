@@ -7,6 +7,8 @@ updated: 2026-12-13
 tags: [biochemistry, inorganic-compounds, acids, bases, ph, acid-base-balance]
 ---
 
+*Search terms: H+, OH-*
+
 ## In plain language
 Acids give off hydrogen ions (H⁺); bases soak them up. pH is a number from 0 to 14 that tells how many free hydrogen ions a solution has: 7 is neutral, lower is acidic, higher is basic (alkaline). Each step on the scale is a tenfold change. Mixing an acid and a base makes water and a salt, which "neutralizes" the solution. Blood has to stay very close to pH 7.4, because the body's proteins and enzymes only work in a narrow pH range.
 

@@ -7,6 +7,8 @@ updated: 2026-11-30
 tags: [clinical, vocabulary, special-senses]
 ---
 
+*Search terms: ARMD, AMD*
+
 ## In plain language
 The chapter's "Related Clinical Terms" box: words for eye and ear problems, eye and ear specialists, and two quick screening tests (Weber's test and otoacoustic emissions).
 

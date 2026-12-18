@@ -7,6 +7,8 @@ updated: 2026-12-13
 tags: [brain, diencephalon, hypothalamus, homeostasis, autonomic, endocrine, clinical]
 ---
 
+*Search terms: ADH*
+
 ## In plain language
 The hypothalamus is a small region at the base of the brain, just below the thalamus, with the pituitary gland hanging from it on a stalk. Despite its size, it is the body's main control center for automatic functions: it runs the autonomic nervous system, sets body temperature, controls hunger and thirst, times the sleep cycle, turns emotions into body reactions, and steers the hormone system.
 

@@ -7,6 +7,8 @@ updated: 2026-12-17
 tags: [joints, synovial-joint, knee, menisci, cruciate-ligaments, collateral-ligaments, acl, sports-injuries]
 ---
 
+*Search terms: ACL, MCL, PCL*
+
 ## In plain language
 The knee is the largest and most complex joint in the body. It is really three joints sharing one joint space: the kneecap (patella) gliding on the end of the thigh bone, and the inner and outer halves of the thigh bone resting on the shin bone (tibia). Two C-shaped cartilage pads (menisci) deepen the shallow top of the tibia and absorb shock. The capsule covers only the sides and back; in front, the patellar ligament and its side straps take over. Two ligaments cross inside the joint in an X (the cruciate ligaments) to stop the bones sliding forward and back, and two side ligaments (the collaterals) stop sideways bending. Because the knee depends so much on ligaments and muscles rather than bone shape, and carries the body's weight, it is the joint most often hurt in sports.
 

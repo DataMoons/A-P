@@ -7,6 +7,8 @@ updated: 2026-12-13
 tags: [nervous-tissue, neurotransmitters, neuromodulators, pharmacology, clinical]
 ---
 
+*Search terms: ACh, AChE, GABA*
+
 ## In plain language
 Neurotransmitters are the chemical "words" neurons use to talk across a synapse. There are more than 50 of them. The book sorts them two ways: by what they're made of (their chemical family) and by what they do (excite or inhibit, and act fast and directly or slowly through a middleman). The big idea: the same neurotransmitter can excite one cell and inhibit another, because **the receptor decides the effect**.
 

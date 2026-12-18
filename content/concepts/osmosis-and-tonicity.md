@@ -7,6 +7,8 @@ updated: 2026-12-13
 tags: [cell, membrane-transport, osmosis, tonicity, osmolarity, aquaporins, clinical]
 ---
 
+*Search terms: AQPs, aquaporins*
+
 ## In plain language
 Osmosis is water moving across a membrane toward the side with more dissolved stuff (where water is, in effect, less concentrated). Cells hold onto many particles that can't leave, so if you change what's outside, water rushes in or out. Tonicity describes what a solution does to a cell's size: an isotonic solution leaves it alone, a hypertonic one shrivels it, and a hypotonic one swells it, sometimes until it bursts.
 

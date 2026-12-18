@@ -7,6 +7,8 @@ updated: 2026-12-17
 tags: [muscular-system, clinical, intramuscular-injection, deltoid, gluteus-medius, gluteus-maximus, vastus-lateralis]
 ---
 
+*Search terms: IM injection*
+
 ## In plain language
 Some medicines are injected straight into a big muscle. Chapter 10 points out the muscles commonly used: the deltoid in the shoulder, two spots in the buttock (the gluteus maximus and the gluteus medius), and the vastus lateralis on the outer thigh. Where to inject depends on how much muscle is there and on what lies underneath; the big sciatic nerve runs under the gluteus maximus, so the gluteus medius spot is considered safer. Babies have small buttock and arm muscles, so the outer thigh is used for them.
 

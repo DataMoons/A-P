@@ -7,6 +7,8 @@ updated: 2026-12-13
 tags: [membrane-potential, ion-channels, ohms-law, electrochemical-gradient, gated-channels]
 ---
 
+*Search terms: Na+ channel, K+ channel, voltage-gated channel*
+
 ## In plain language
 A neuron's membrane works like a battery with tiny doors. The "battery" is the slight separation of positive and negative ions across the membrane. The "doors" are ion channels: protein tunnels that let only certain ions through. Some doors are always open (leakage channels). Others open only when a chemical binds, when the voltage changes, or when the membrane is physically pushed. When a door opens, ions rush through in whatever direction their concentration and charge push them, and that flow of ions is the electrical current neurons use to signal.
 

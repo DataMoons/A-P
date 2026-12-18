@@ -1,0 +1,184 @@
+{
+  "concepts/action-potential": [
+    "nerve impulse"
+  ],
+  "concepts/resting-membrane-potential": [
+    "RMP",
+    "Na+/K+ pump"
+  ],
+  "concepts/active-transport": [
+    "Na+/K+ pump",
+    "Na-K pump",
+    "Na+/K+ ATPase",
+    "sodium-potassium pump"
+  ],
+  "concepts/neurotransmitters": [
+    "ACh",
+    "AChE",
+    "GABA"
+  ],
+  "structures/neuromuscular-junction": [
+    "NMJ",
+    "ACh",
+    "AChE",
+    "end plate potential",
+    "EPP"
+  ],
+  "concepts/ans-neurotransmitters-and-receptors": [
+    "ACh",
+    "nicotinic",
+    "muscarinic"
+  ],
+  "concepts/postsynaptic-potentials": [
+    "EPSP",
+    "IPSP",
+    "LTP"
+  ],
+  "concepts/excitation-contraction-coupling": [
+    "E-C coupling",
+    "EC coupling",
+    "Ca2+",
+    "SR",
+    "T tubule"
+  ],
+  "structures/skeletal-muscle-fiber": [
+    "SR",
+    "T tubule",
+    "sarcoplasmic reticulum"
+  ],
+  "concepts/muscle-metabolism": [
+    "CP",
+    "creatine phosphate",
+    "EPOC",
+    "oxygen debt"
+  ],
+  "concepts/salts-and-electrolytes": [
+    "Na+",
+    "K+",
+    "Cl-",
+    "Ca2+",
+    "NaCl"
+  ],
+  "concepts/acids-bases-and-ph": [
+    "H+",
+    "OH-"
+  ],
+  "concepts/membrane-ion-channels": [
+    "Na+ channel",
+    "K+ channel",
+    "voltage-gated channel"
+  ],
+  "structures/hypothalamus": [
+    "ADH"
+  ],
+  "concepts/brain-injuries-and-disorders": [
+    "CVA",
+    "stroke",
+    "TIA"
+  ],
+  "concepts/memory": [
+    "STM",
+    "LTM",
+    "LTP"
+  ],
+  "structures/reticular-formation": [
+    "RAS"
+  ],
+  "concepts/brain-waves-and-sleep": [
+    "EEG",
+    "REM",
+    "NREM"
+  ],
+  "concepts/conduction-velocity": [
+    "MS",
+    "multiple sclerosis"
+  ],
+  "structures/knee-joint": [
+    "ACL",
+    "MCL",
+    "PCL"
+  ],
+  "concepts/joint-injuries-and-disorders": [
+    "OA"
+  ],
+  "concepts/bone-remodeling": [
+    "PTH"
+  ],
+  "structures/connective-tissue": [
+    "ECM",
+    "GAGs"
+  ],
+  "concepts/cell-signaling": [
+    "CAMs"
+  ],
+  "concepts/intramuscular-injection-sites": [
+    "IM injection"
+  ],
+  "concepts/translation": [
+    "SRP",
+    "tRNA"
+  ],
+  "concepts/protein-synthesis": [
+    "mRNA",
+    "tRNA",
+    "rRNA"
+  ],
+  "concepts/visual-pathway": [
+    "LGN"
+  ],
+  "concepts/special-senses-clinical-terms": [
+    "ARMD",
+    "AMD"
+  ],
+  "concepts/muscle-clinical-terms": [
+    "DMD"
+  ],
+  "concepts/skin-cancer": [
+    "ABCDE"
+  ],
+  "concepts/abdominopelvic-regions-and-quadrants": [
+    "RUQ",
+    "LUQ",
+    "RLQ",
+    "LLQ"
+  ],
+  "concepts/medical-imaging": [
+    "CT",
+    "MRI",
+    "PET"
+  ],
+  "concepts/osmosis-and-tonicity": [
+    "AQPs",
+    "aquaporins"
+  ],
+  "concepts/cell-cycle": [
+    "Cdks"
+  ],
+  "concepts/drugs-of-abuse-and-reward": [
+    "MDMA",
+    "VTA"
+  ],
+  "concepts/nervous-tissue-development": [
+    "NGF"
+  ],
+  "concepts/motor-control-levels": [
+    "CPGs"
+  ],
+  "structures/cranial-nerves": [
+    "CN I",
+    "CN II",
+    "CN III",
+    "CN IV",
+    "CN V",
+    "CN VI",
+    "CN VII",
+    "CN VIII",
+    "CN IX",
+    "CN X",
+    "CN XI",
+    "CN XII"
+  ],
+  "structures/vagus-nerve": [
+    "CN X"
+  ]
+}

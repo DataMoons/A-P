@@ -7,6 +7,8 @@ updated: 2026-12-13
 tags: [orientation, terminology, abdominopelvic-regions]
 ---
 
+*Search terms: RUQ, LUQ, RLQ, LLQ*
+
 ## In plain language
 The abdominopelvic cavity holds many organs, so it is mapped into smaller areas to say where an organ is. The simple map, used by medical personnel, draws one horizontal and one vertical line that cross at the belly button, making four quadrants. The detailed map, used mainly by anatomists, draws a tic-tac-toe grid over the abdomen to make nine regions.
 

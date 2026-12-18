@@ -7,6 +7,8 @@ updated: 2026-12-13
 tags: [nervous-tissue, development, embryology, growth-cone, synapse-formation]
 ---
 
+*Search terms: NGF*
+
 ## In plain language
 Neurons are born in the embryo's neural tube, mostly during the second month. First the cells multiply, then the young neurons (neuroblasts) crawl to where they belong, and finally each one grows an axon toward its target. The axon's tip, the **growth cone**, feels its way along like an amoeba, following chemical "this way," "go away," and "stop here" signs. Neurons that fail to hook up properly die; in fact, perhaps two-thirds of the neurons an embryo makes die around birth. Later, learning keeps the useful synapses and prunes the rest.
 

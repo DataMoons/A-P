@@ -7,6 +7,8 @@ updated: 2026-12-13
 tags: [ANS, neurotransmitters, receptors, pharmacology, clinical]
 ---
 
+*Search terms: ACh, nicotinic, muscarinic*
+
 ## In plain language
 The autonomic nervous system uses just two main chemical messengers: acetylcholine (ACh) and norepinephrine (NE). The same messenger can speed one organ up and slow another down, because what happens depends on the *receptor* (the "lock") on the target cell, not the messenger (the "key"). Many common drugs work by copying or blocking these messengers at their receptors.
 

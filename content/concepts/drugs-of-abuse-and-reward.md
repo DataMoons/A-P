@@ -7,6 +7,8 @@ updated: 2026-12-13
 tags: [nervous-tissue, neurotransmitters, dopamine, addiction, pharmacology, clinical]
 ---
 
+*Search terms: MDMA, VTA*
+
 ## In plain language
 The brain rewards us with pleasure for things that help us and our species survive. That reward system runs on **dopamine**. Drugs of abuse are chemical look-alikes or meddlers that hijack it. They give a big rush, but the brain fights back by making less of its own dopamine and fewer receptors, so the user ends up unable to feel pleasure without the drug, and the cycle of addiction begins.
 

@@ -7,6 +7,8 @@ updated: 2026-12-17
 tags: [integumentary, skin-cancer, basal-cell-carcinoma, squamous-cell-carcinoma, melanoma, abcd-rule, uv-radiation]
 ---
 
+*Search terms: ABCDE*
+
 ## In plain language
 Skin cancer is the most common cancer: about one in five people will get it. Its single biggest risk factor is UV light from the sun or tanning beds, which damages the DNA in skin cells. The three main kinds are named for the cells they start in: **basal cell carcinoma** (most common, least dangerous), **squamous cell carcinoma** (second most common), and **melanoma** (rare but the deadliest). Catching melanoma early is the key to surviving it; the **ABCD(E) rule** helps spot suspicious moles.
 

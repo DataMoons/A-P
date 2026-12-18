@@ -7,6 +7,8 @@ updated: 2026-12-17
 tags: [nervous-tissue, action-potential, nerve-impulse, membrane-potential, ion-channels]
 ---
 
+*Search terms: nerve impulse*
+
 ## In plain language
 An action potential is the nerve impulse: a quick, all-or-nothing flip in an axon's voltage. Sodium gates swing open, Na⁺ rushes in, and the inside briefly turns positive. Then the sodium gates shut, potassium gates open, K⁺ rushes out, and the inside turns negative again, even overshooting a little. The whole thing takes a few milliseconds. Each flip triggers the next patch of axon, so the signal travels the full length of the axon without fading, like a line of falling dominoes.
 

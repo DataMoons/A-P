@@ -7,6 +7,8 @@ updated: 2026-12-17
 tags: [cranial-nerves, nerves, clinical]
 ---
 
+*Search terms: CN I, CN II, CN III, CN IV, CN V, CN VI, CN VII, CN VIII, CN IX, CN X, CN XI, CN XII*
+
 ## In plain language
 Twelve pairs of nerves come straight off the brain instead of the spinal cord. They handle the senses of the head (smell, sight, taste, hearing, balance), move the eyes, face, jaw, tongue, and neck, and one of them (the vagus) wanders down to the heart, lungs, and gut. Nurses test them as part of a neurological exam.
 
